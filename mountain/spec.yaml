@@ -1,0 +1,2336 @@
+ground:
+  size:
+  - 900.0
+  - 900.0
+  color:
+  - 0.22
+  - 0.34
+  - 0.16
+sky:
+  color:
+  - 0.76
+  - 0.83
+  - 0.91
+  zenith:
+  - 0.4
+  - 0.57
+  - 0.83
+  strength: 0.6
+sun:
+  elevation_deg: 40.0
+  azimuth_deg: 60.0
+  strength: 2.0
+spawn:
+  position:
+  - -52.8
+  - 0.0
+  - 29.8
+  yaw_deg: 90.0
+objects:
+- id: road_1
+  kind: path
+  position:
+  - -134.12
+  - -6.0
+  - 0.0
+  size:
+  - 241.35
+  - 887.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -251.3
+    - -446.0
+  - - -247.98
+    - -402.0
+  - - -236.12
+    - -358.0
+  - - -218.56
+    - -314.0
+  - - -198.08
+    - -270.0
+  - - -176.43
+    - -226.0
+  - - -154.05
+    - -182.0
+  - - -130.55
+    - -138.0
+  - - -105.64
+    - -94.0
+  - - -80.08
+    - -50.0
+  - - -55.88
+    - -6.0
+  - - -35.85
+    - 38.0
+  - - -22.51
+    - 82.0
+  - - -16.95
+    - 126.0
+  - - -18.25
+    - 170.0
+  - - -23.72
+    - 214.0
+  - - -29.87
+    - 258.0
+  - - -33.66
+    - 302.0
+  - - -33.41
+    - 346.0
+  - - -29.05
+    - 390.0
+  - - -21.47
+    - 434.0
+  width: 7.0
+  surface: asphalt
+- id: house_1
+  kind: building
+  position:
+  - -50.1
+  - 37.97
+  - 0.0
+  size:
+  - 12.28
+  - 7.46
+  - 6.2
+  yaw_deg: 10.2
+  color:
+  - 0.84
+  - 0.8
+  - 0.72
+  style: house
+  roof_color: &id001
+  - 0.52
+  - 0.36
+  - 0.28
+- id: house_2
+  kind: building
+  position:
+  - -43.12
+  - 61.77
+  - 0.0
+  size:
+  - 11.34
+  - 7.72
+  - 6.2
+  yaw_deg: -2.3
+  color:
+  - 0.86
+  - 0.84
+  - 0.8
+  style: house
+  roof_color: &id002
+  - 0.3
+  - 0.31
+  - 0.34
+- id: house_3
+  kind: building
+  position:
+  - -13.9
+  - 60.87
+  - 0.0
+  size:
+  - 12.26
+  - 7.36
+  - 6.2
+  yaw_deg: -3.2
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color: *id001
+- id: house_4
+  kind: building
+  position:
+  - -38.55
+  - 81.63
+  - 0.0
+  size:
+  - 12.35
+  - 7.94
+  - 3.2
+  yaw_deg: 11.7
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color: *id001
+- id: house_5
+  kind: building
+  position:
+  - -7.14
+  - 80.05
+  - 0.0
+  size:
+  - 12.94
+  - 7.93
+  - 3.2
+  yaw_deg: 4.4
+  color:
+  - 0.84
+  - 0.8
+  - 0.72
+  style: house
+  roof_color: *id002
+- id: house_6
+  kind: building
+  position:
+  - -3.95
+  - 105.82
+  - 0.0
+  size:
+  - 12.11
+  - 8.18
+  - 9.2
+  yaw_deg: -0.1
+  color:
+  - 0.7
+  - 0.72
+  - 0.74
+  style: house
+  roof_color: &id003
+  - 0.45
+  - 0.3
+  - 0.22
+- id: house_7
+  kind: building
+  position:
+  - -33.97
+  - 125.98
+  - 0.0
+  size:
+  - 12.14
+  - 8.99
+  - 3.2
+  yaw_deg: 0.6
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color: *id003
+- id: house_8
+  kind: building
+  position:
+  - -32.59
+  - 163.52
+  - 0.0
+  size:
+  - 11.34
+  - 8.16
+  - 6.2
+  yaw_deg: -6.6
+  color:
+  - 0.82
+  - 0.74
+  - 0.66
+  style: house
+  roof_color: *id003
+- id: house_9
+  kind: building
+  position:
+  - -4.06
+  - 168.87
+  - 0.0
+  size:
+  - 9.21
+  - 7.93
+  - 9.2
+  yaw_deg: 11.6
+  color:
+  - 0.7
+  - 0.72
+  - 0.74
+  style: house
+  roof_color: *id003
+- id: house_10
+  kind: building
+  position:
+  - -5.13
+  - 184.88
+  - 0.0
+  size:
+  - 11.56
+  - 7.84
+  - 6.2
+  yaw_deg: -9.3
+  color:
+  - 0.84
+  - 0.8
+  - 0.72
+  style: house
+  roof_color: *id001
+- id: house_11
+  kind: building
+  position:
+  - -38.5
+  - 209.06
+  - 0.0
+  size:
+  - 11.9
+  - 8.11
+  - 6.2
+  yaw_deg: 1.9
+  color:
+  - 0.7
+  - 0.72
+  - 0.74
+  style: house
+  roof_color: *id001
+- id: house_12
+  kind: building
+  position:
+  - -8.07
+  - 207.29
+  - 0.0
+  size:
+  - 11.56
+  - 8.38
+  - 6.2
+  yaw_deg: 6.8
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color: *id003
+- id: house_13
+  kind: building
+  position:
+  - -42.34
+  - 228.32
+  - 0.0
+  size:
+  - 10.28
+  - 8.14
+  - 6.2
+  yaw_deg: 1.3
+  color:
+  - 0.84
+  - 0.8
+  - 0.72
+  style: house
+  roof_color: *id001
+- id: house_14
+  kind: building
+  position:
+  - -11.62
+  - 229.64
+  - 0.0
+  size:
+  - 9.02
+  - 7.26
+  - 6.2
+  yaw_deg: 7.4
+  color:
+  - 0.74
+  - 0.7
+  - 0.66
+  style: house
+  roof_color: *id002
+- id: barn_1
+  kind: building
+  position:
+  - -61.06
+  - 140.0
+  - 0.0
+  size:
+  - 22.0
+  - 12.0
+  - 7.0
+  yaw_deg: 0.0
+  color:
+  - 0.8
+  - 0.78
+  - 0.72
+  style: hall
+- id: plot_1
+  kind: patch
+  position:
+  - -76.91
+  - 70.0
+  - 0.0
+  size:
+  - 18.0
+  - 26.0
+  - 0.15
+  yaw_deg: 5.3
+  color:
+  - 0.3
+  - 0.42
+  - 0.18
+  surface: soil
+- id: plot_2
+  kind: patch
+  position:
+  - -68.72
+  - 120.0
+  - 0.0
+  size:
+  - 18.0
+  - 26.0
+  - 0.15
+  yaw_deg: 6.5
+  color:
+  - 0.3
+  - 0.42
+  - 0.18
+  surface: soil
+- id: plot_3
+  kind: patch
+  position:
+  - -66.28
+  - 190.0
+  - 0.0
+  size:
+  - 18.0
+  - 26.0
+  - 0.15
+  yaw_deg: -4.5
+  color:
+  - 0.5
+  - 0.42
+  - 0.26
+  surface: soil
+- id: car_1
+  kind: car
+  position:
+  - -29.23
+  - 216.11
+  - 0.1
+  size:
+  - 4.3
+  - 1.8
+  - 1.5
+  yaw_deg: 89.2
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_2
+  kind: car
+  position:
+  - -24.0
+  - 175.7
+  - 0.1
+  size:
+  - 4.34
+  - 1.8
+  - 1.5
+  yaw_deg: 96.6
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_3
+  kind: car
+  position:
+  - -24.2
+  - 177.64
+  - 0.1
+  size:
+  - 4.27
+  - 1.8
+  - 1.5
+  yaw_deg: 94.3
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_4
+  kind: car
+  position:
+  - -24.04
+  - 176.09
+  - 0.1
+  size:
+  - 4.72
+  - 1.8
+  - 1.5
+  yaw_deg: 97.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: car_5
+  kind: car
+  position:
+  - -22.26
+  - 152.76
+  - 0.1
+  size:
+  - 4.79
+  - 1.8
+  - 1.5
+  yaw_deg: 94.3
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_6
+  kind: car
+  position:
+  - -22.5
+  - 157.23
+  - 0.1
+  size:
+  - 4.68
+  - 1.8
+  - 1.5
+  yaw_deg: 90.6
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_7
+  kind: car
+  position:
+  - -30.29
+  - 71.13
+  - 0.1
+  size:
+  - 4.69
+  - 1.8
+  - 1.5
+  yaw_deg: 89.3
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_8
+  kind: car
+  position:
+  - -21.92
+  - 140.25
+  - 0.1
+  size:
+  - 4.18
+  - 1.8
+  - 1.5
+  yaw_deg: 90.1
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_9
+  kind: car
+  position:
+  - -27.09
+  - 201.09
+  - 0.1
+  size:
+  - 4.52
+  - 1.8
+  - 1.5
+  yaw_deg: 90.2
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: mast_1
+  kind: mast
+  position:
+  - 200.0
+  - -82.4
+  - 0.0
+  size:
+  - 5.0
+  - 5.0
+  - 38.0
+  yaw_deg: 0.0
+  color:
+  - 0.8
+  - 0.2
+  - 0.15
+- id: hut_1
+  kind: building
+  position:
+  - 191.0
+  - -88.4
+  - 0.0
+  size:
+  - 7.0
+  - 5.0
+  - 3.2
+  yaw_deg: 0.0
+  color:
+  - 0.72
+  - 0.7
+  - 0.66
+  style: house
+  roof_color:
+  - 0.5
+  - 0.2
+  - 0.16
+- id: trail_1
+  kind: path
+  position:
+  - 96.73
+  - 32.3
+  - 0.0
+  size:
+  - 200.54
+  - 237.4
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.45
+  - 0.36
+  - 0.26
+  points:
+  - - -2.54
+    - 150.0
+  - - 63.6
+    - 125.86
+  - - 52.85
+    - 34.7
+  - - 144.62
+    - 32.9
+  - - 133.86
+    - -58.26
+  - - 196.0
+    - -85.4
+  width: 2.0
+  surface: soil
+  grade: false
+- id: forest_1
+  kind: forest
+  position:
+  - 0.0
+  - 0.0
+  - 0.0
+  size:
+  - 890.0
+  - 890.0
+  - 15.0
+  yaw_deg: 0.0
+  color:
+  - 0.1
+  - 0.22
+  - 0.13
+  style: conifer
+  count: 9500
+  patchy: 0.45
+  coarse: 1.6
+  margin: 4.0
+- id: valley_trees_1
+  kind: forest
+  position:
+  - -47.27
+  - 100.0
+  - 0.0
+  size:
+  - 240.0
+  - 620.0
+  - 10.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 420
+  patchy: 0.6
+  margin: 5.0
+  max_slope: 0.45
+- id: shrubs_1
+  kind: forest
+  position:
+  - 0.0
+  - 0.0
+  - 0.0
+  size:
+  - 880.0
+  - 880.0
+  - 1.6
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.32
+  - 0.14
+  style: bush
+  count: 1500
+  patchy: 0.6
+  coarse: 1.6
+  margin: 3.0
+- id: rock_1
+  kind: rock
+  position:
+  - -123.64
+  - 253.56
+  - -1.34
+  size:
+  - 7.33
+  - 6.71
+  - 2.91
+  yaw_deg: 12.1
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_2
+  kind: rock
+  position:
+  - 402.01
+  - -251.23
+  - -1.18
+  size:
+  - 5.42
+  - 5.92
+  - 2.9
+  yaw_deg: 28.9
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_3
+  kind: rock
+  position:
+  - 271.24
+  - -351.17
+  - -0.82
+  size:
+  - 5.26
+  - 4.09
+  - 2.5
+  yaw_deg: 1.7
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_4
+  kind: rock
+  position:
+  - -415.7
+  - 284.88
+  - -0.63
+  size:
+  - 2.68
+  - 3.15
+  - 1.92
+  yaw_deg: 141.2
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_5
+  kind: rock
+  position:
+  - -169.35
+  - -314.82
+  - -0.5
+  size:
+  - 2.73
+  - 2.52
+  - 1.79
+  yaw_deg: 14.9
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_6
+  kind: rock
+  position:
+  - 224.45
+  - 156.36
+  - -0.91
+  size:
+  - 4.7
+  - 4.57
+  - 1.89
+  yaw_deg: 90.7
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_7
+  kind: rock
+  position:
+  - -76.04
+  - 154.03
+  - -0.37
+  size:
+  - 1.66
+  - 1.84
+  - 0.75
+  yaw_deg: 87.6
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_8
+  kind: rock
+  position:
+  - -378.94
+  - 28.67
+  - -0.78
+  size:
+  - 3.9
+  - 3.9
+  - 1.86
+  yaw_deg: 165.7
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_9
+  kind: rock
+  position:
+  - -16.74
+  - -342.14
+  - -0.94
+  size:
+  - 5.88
+  - 4.68
+  - 2.78
+  yaw_deg: 160.4
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_10
+  kind: rock
+  position:
+  - 291.13
+  - 155.28
+  - -0.33
+  size:
+  - 1.71
+  - 1.64
+  - 0.99
+  yaw_deg: 30.5
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_11
+  kind: rock
+  position:
+  - -0.07
+  - 144.53
+  - -1.13
+  size:
+  - 7.08
+  - 5.64
+  - 3.94
+  yaw_deg: 54.0
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_12
+  kind: rock
+  position:
+  - 96.31
+  - 0.84
+  - -1.13
+  size:
+  - 4.95
+  - 5.67
+  - 2.67
+  yaw_deg: 129.0
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_13
+  kind: rock
+  position:
+  - 192.63
+  - -232.65
+  - -1.15
+  size:
+  - 7.25
+  - 5.73
+  - 3.77
+  yaw_deg: 83.1
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_14
+  kind: rock
+  position:
+  - -380.8
+  - -231.98
+  - -1.14
+  size:
+  - 7.76
+  - 5.71
+  - 2.66
+  yaw_deg: 6.6
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_15
+  kind: rock
+  position:
+  - -129.66
+  - 378.7
+  - -0.54
+  size:
+  - 3.66
+  - 2.69
+  - 1.92
+  yaw_deg: 151.2
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_16
+  kind: rock
+  position:
+  - 422.17
+  - 151.18
+  - -0.52
+  size:
+  - 2.74
+  - 2.59
+  - 1.45
+  yaw_deg: 119.7
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_17
+  kind: rock
+  position:
+  - -126.09
+  - 198.99
+  - -0.33
+  size:
+  - 1.55
+  - 1.66
+  - 0.81
+  yaw_deg: 30.7
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_18
+  kind: rock
+  position:
+  - 214.47
+  - 323.34
+  - -0.4
+  size:
+  - 2.19
+  - 2.02
+  - 0.81
+  yaw_deg: 44.6
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_19
+  kind: rock
+  position:
+  - -305.66
+  - 165.45
+  - -1.22
+  size:
+  - 7.96
+  - 6.1
+  - 3.11
+  yaw_deg: 73.7
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_20
+  kind: rock
+  position:
+  - -231.46
+  - 140.66
+  - -0.55
+  size:
+  - 3.48
+  - 2.76
+  - 1.62
+  yaw_deg: 99.1
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_21
+  kind: rock
+  position:
+  - 319.82
+  - 364.76
+  - -0.59
+  size:
+  - 3.68
+  - 2.97
+  - 1.51
+  yaw_deg: 1.9
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_22
+  kind: rock
+  position:
+  - 301.69
+  - -266.0
+  - -0.61
+  size:
+  - 3.75
+  - 3.05
+  - 2.26
+  yaw_deg: 69.9
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_23
+  kind: rock
+  position:
+  - 185.73
+  - -89.26
+  - -0.32
+  size:
+  - 1.81
+  - 1.6
+  - 0.75
+  yaw_deg: 37.8
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_24
+  kind: rock
+  position:
+  - -79.16
+  - 123.9
+  - -0.54
+  size:
+  - 2.52
+  - 2.71
+  - 1.7
+  yaw_deg: 49.3
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_25
+  kind: rock
+  position:
+  - 52.18
+  - 149.54
+  - -0.64
+  size:
+  - 4.27
+  - 3.19
+  - 2.51
+  yaw_deg: 7.1
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_26
+  kind: rock
+  position:
+  - -373.71
+  - -336.06
+  - -0.84
+  size:
+  - 4.12
+  - 4.2
+  - 2.91
+  yaw_deg: 177.4
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_27
+  kind: rock
+  position:
+  - -40.1
+  - -194.41
+  - -0.54
+  size:
+  - 3.65
+  - 2.71
+  - 1.97
+  yaw_deg: 158.2
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_28
+  kind: rock
+  position:
+  - 429.73
+  - -40.53
+  - -1.12
+  size:
+  - 5.62
+  - 5.61
+  - 2.56
+  yaw_deg: 124.7
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_29
+  kind: rock
+  position:
+  - -111.14
+  - 34.11
+  - -0.92
+  size:
+  - 4.37
+  - 4.62
+  - 1.89
+  yaw_deg: 133.9
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_30
+  kind: rock
+  position:
+  - 224.5
+  - 227.72
+  - -0.66
+  size:
+  - 3.3
+  - 3.3
+  - 2.15
+  yaw_deg: 66.7
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_31
+  kind: rock
+  position:
+  - 211.3
+  - 16.84
+  - -0.88
+  size:
+  - 5.78
+  - 4.41
+  - 1.97
+  yaw_deg: 37.9
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_32
+  kind: rock
+  position:
+  - 19.89
+  - 303.66
+  - -1.31
+  size:
+  - 8.69
+  - 6.55
+  - 3.14
+  yaw_deg: 56.9
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_33
+  kind: rock
+  position:
+  - -217.57
+  - -234.52
+  - -0.5
+  size:
+  - 2.21
+  - 2.48
+  - 1.8
+  yaw_deg: 94.1
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_34
+  kind: rock
+  position:
+  - 405.74
+  - 107.47
+  - -1.13
+  size:
+  - 7.71
+  - 5.67
+  - 3.51
+  yaw_deg: 41.5
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_35
+  kind: rock
+  position:
+  - -79.81
+  - -49.39
+  - -0.48
+  size:
+  - 2.7
+  - 2.39
+  - 1.69
+  yaw_deg: 58.8
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_36
+  kind: rock
+  position:
+  - -408.46
+  - -342.94
+  - -0.7
+  size:
+  - 3.22
+  - 3.51
+  - 2.06
+  yaw_deg: 174.3
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_37
+  kind: rock
+  position:
+  - -230.19
+  - -126.47
+  - -0.96
+  size:
+  - 4.32
+  - 4.81
+  - 3.6
+  yaw_deg: 176.8
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_38
+  kind: rock
+  position:
+  - -418.86
+  - -92.0
+  - -1.19
+  size:
+  - 4.82
+  - 5.94
+  - 3.7
+  yaw_deg: 145.5
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_39
+  kind: rock
+  position:
+  - 389.85
+  - -265.33
+  - -1.32
+  size:
+  - 7.64
+  - 6.6
+  - 4.59
+  yaw_deg: 41.0
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_40
+  kind: rock
+  position:
+  - -387.99
+  - -17.56
+  - -1.38
+  size:
+  - 6.57
+  - 6.9
+  - 5.47
+  yaw_deg: 176.9
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_41
+  kind: rock
+  position:
+  - -24.87
+  - -39.03
+  - -1.34
+  size:
+  - 5.45
+  - 6.69
+  - 4.23
+  yaw_deg: 31.0
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_42
+  kind: rock
+  position:
+  - 209.63
+  - -7.81
+  - -0.98
+  size:
+  - 5.05
+  - 4.88
+  - 3.66
+  yaw_deg: 148.6
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_43
+  kind: rock
+  position:
+  - -408.26
+  - 56.33
+  - -0.54
+  size:
+  - 3.65
+  - 2.69
+  - 2.06
+  yaw_deg: 142.5
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_44
+  kind: rock
+  position:
+  - 146.03
+  - 343.29
+  - -0.57
+  size:
+  - 2.79
+  - 2.86
+  - 2.19
+  yaw_deg: 117.3
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_45
+  kind: rock
+  position:
+  - -179.04
+  - 297.55
+  - -1.03
+  size:
+  - 4.16
+  - 5.15
+  - 3.99
+  yaw_deg: 133.0
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_46
+  kind: rock
+  position:
+  - 199.48
+  - -357.94
+  - -0.32
+  size:
+  - 1.34
+  - 1.59
+  - 1.12
+  yaw_deg: 6.8
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_47
+  kind: rock
+  position:
+  - -182.73
+  - -148.78
+  - -0.75
+  size:
+  - 3.64
+  - 3.75
+  - 1.65
+  yaw_deg: 93.3
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_48
+  kind: rock
+  position:
+  - -372.55
+  - -85.1
+  - -0.61
+  size:
+  - 2.61
+  - 3.07
+  - 1.34
+  yaw_deg: 131.7
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_49
+  kind: rock
+  position:
+  - -365.56
+  - 1.46
+  - -0.98
+  size:
+  - 6.61
+  - 4.91
+  - 3.16
+  yaw_deg: 140.9
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_50
+  kind: rock
+  position:
+  - 318.62
+  - -331.08
+  - -0.36
+  size:
+  - 2.3
+  - 1.79
+  - 0.91
+  yaw_deg: 85.3
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_51
+  kind: rock
+  position:
+  - -154.42
+  - -294.33
+  - -0.73
+  size:
+  - 3.96
+  - 3.66
+  - 2.67
+  yaw_deg: 40.2
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_52
+  kind: rock
+  position:
+  - -342.77
+  - 89.79
+  - -1.25
+  size:
+  - 6.56
+  - 6.25
+  - 3.23
+  yaw_deg: 158.4
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_53
+  kind: rock
+  position:
+  - 287.9
+  - -402.76
+  - -0.42
+  size:
+  - 2.44
+  - 2.12
+  - 1.18
+  yaw_deg: 88.3
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_54
+  kind: rock
+  position:
+  - -76.27
+  - -329.91
+  - -1.14
+  size:
+  - 7.6
+  - 5.7
+  - 3.67
+  yaw_deg: 54.9
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_55
+  kind: rock
+  position:
+  - 170.64
+  - -182.86
+  - -0.42
+  size:
+  - 2.44
+  - 2.1
+  - 1.33
+  yaw_deg: 160.7
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_56
+  kind: rock
+  position:
+  - -72.66
+  - -320.22
+  - -0.93
+  size:
+  - 3.86
+  - 4.63
+  - 2.36
+  yaw_deg: 175.3
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_57
+  kind: rock
+  position:
+  - -108.75
+  - -120.15
+  - -1.36
+  size:
+  - 5.79
+  - 6.78
+  - 4.8
+  yaw_deg: 131.6
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_58
+  kind: rock
+  position:
+  - 357.41
+  - -318.39
+  - -0.8
+  size:
+  - 4.08
+  - 3.98
+  - 1.61
+  yaw_deg: 30.0
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_59
+  kind: rock
+  position:
+  - -309.6
+  - -369.23
+  - -1.07
+  size:
+  - 6.57
+  - 5.36
+  - 2.98
+  yaw_deg: 147.6
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_60
+  kind: rock
+  position:
+  - 285.82
+  - 290.91
+  - -0.53
+  size:
+  - 2.67
+  - 2.63
+  - 1.21
+  yaw_deg: 7.8
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_61
+  kind: rock
+  position:
+  - 419.43
+  - 54.82
+  - -1.03
+  size:
+  - 5.82
+  - 5.16
+  - 2.63
+  yaw_deg: 2.8
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_62
+  kind: rock
+  position:
+  - -176.68
+  - -70.37
+  - -0.36
+  size:
+  - 1.74
+  - 1.82
+  - 1.38
+  yaw_deg: 12.3
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_63
+  kind: rock
+  position:
+  - 84.53
+  - -69.7
+  - -1.08
+  size:
+  - 6.25
+  - 5.4
+  - 3.03
+  yaw_deg: 179.8
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_64
+  kind: rock
+  position:
+  - 240.18
+  - -58.16
+  - -1.23
+  size:
+  - 7.81
+  - 6.17
+  - 4.9
+  yaw_deg: 78.1
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_65
+  kind: rock
+  position:
+  - -255.88
+  - -1.86
+  - -1.02
+  size:
+  - 5.44
+  - 5.1
+  - 2.24
+  yaw_deg: 90.0
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_66
+  kind: rock
+  position:
+  - -387.28
+  - -385.94
+  - -1.05
+  size:
+  - 5.01
+  - 5.27
+  - 4.02
+  yaw_deg: 161.5
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_67
+  kind: rock
+  position:
+  - 219.37
+  - -329.03
+  - -0.55
+  size:
+  - 3.03
+  - 2.75
+  - 1.72
+  yaw_deg: 83.0
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_68
+  kind: rock
+  position:
+  - -428.95
+  - -280.99
+  - -1.32
+  size:
+  - 6.9
+  - 6.59
+  - 3.99
+  yaw_deg: 165.5
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_69
+  kind: rock
+  position:
+  - -230.43
+  - -78.58
+  - -1.02
+  size:
+  - 4.85
+  - 5.09
+  - 2.9
+  yaw_deg: 137.5
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_70
+  kind: rock
+  position:
+  - 256.81
+  - 204.01
+  - -1.18
+  size:
+  - 4.75
+  - 5.88
+  - 2.53
+  yaw_deg: 106.9
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_71
+  kind: rock
+  position:
+  - 203.39
+  - -384.77
+  - -0.75
+  size:
+  - 4.26
+  - 3.76
+  - 2.03
+  yaw_deg: 3.8
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_72
+  kind: rock
+  position:
+  - 39.31
+  - 65.44
+  - -0.92
+  size:
+  - 4.17
+  - 4.61
+  - 2.42
+  yaw_deg: 6.0
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_73
+  kind: rock
+  position:
+  - 29.79
+  - -246.82
+  - -0.85
+  size:
+  - 5.68
+  - 4.24
+  - 2.49
+  yaw_deg: 48.1
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_74
+  kind: rock
+  position:
+  - 162.12
+  - 218.99
+  - -0.59
+  size:
+  - 3.33
+  - 2.96
+  - 2.08
+  yaw_deg: 29.0
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_75
+  kind: rock
+  position:
+  - 181.41
+  - -174.08
+  - -0.75
+  size:
+  - 4.28
+  - 3.75
+  - 2.97
+  yaw_deg: 42.8
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_76
+  kind: rock
+  position:
+  - -192.6
+  - 426.4
+  - -0.39
+  size:
+  - 1.86
+  - 1.97
+  - 1.33
+  yaw_deg: 86.3
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_77
+  kind: rock
+  position:
+  - 249.36
+  - -271.12
+  - -1.19
+  size:
+  - 5.79
+  - 5.94
+  - 2.74
+  yaw_deg: 101.1
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_78
+  kind: rock
+  position:
+  - -211.81
+  - -102.86
+  - -1.26
+  size:
+  - 8.24
+  - 6.32
+  - 4.25
+  yaw_deg: 101.2
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_79
+  kind: rock
+  position:
+  - -416.41
+  - -132.65
+  - -1.15
+  size:
+  - 7.25
+  - 5.75
+  - 2.31
+  yaw_deg: 79.8
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_80
+  kind: rock
+  position:
+  - 164.12
+  - 75.41
+  - -0.79
+  size:
+  - 3.86
+  - 3.94
+  - 2.34
+  yaw_deg: 5.7
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_81
+  kind: rock
+  position:
+  - 351.99
+  - -384.89
+  - -0.51
+  size:
+  - 3.48
+  - 2.53
+  - 1.59
+  yaw_deg: 23.7
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_82
+  kind: rock
+  position:
+  - -222.45
+  - -44.52
+  - -0.42
+  size:
+  - 1.68
+  - 2.09
+  - 0.88
+  yaw_deg: 11.0
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_83
+  kind: rock
+  position:
+  - -208.09
+  - 88.62
+  - -0.5
+  size:
+  - 2.75
+  - 2.52
+  - 1.36
+  yaw_deg: 84.6
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_84
+  kind: rock
+  position:
+  - -10.09
+  - -189.04
+  - -0.99
+  size:
+  - 6.73
+  - 4.95
+  - 3.19
+  yaw_deg: 169.3
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_85
+  kind: rock
+  position:
+  - 3.37
+  - 31.03
+  - -0.72
+  size:
+  - 3.8
+  - 3.58
+  - 2.11
+  yaw_deg: 178.6
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_86
+  kind: rock
+  position:
+  - -11.8
+  - 139.79
+  - -1.14
+  size:
+  - 4.89
+  - 5.72
+  - 2.36
+  yaw_deg: 74.1
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_87
+  kind: rock
+  position:
+  - -255.56
+  - -51.17
+  - -0.54
+  size:
+  - 3.06
+  - 2.7
+  - 1.55
+  yaw_deg: 39.3
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_88
+  kind: rock
+  position:
+  - 209.06
+  - 400.34
+  - -0.61
+  size:
+  - 3.4
+  - 3.05
+  - 1.65
+  yaw_deg: 164.8
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_89
+  kind: rock
+  position:
+  - -231.11
+  - -415.01
+  - -1.29
+  size:
+  - 8.04
+  - 6.47
+  - 3.81
+  yaw_deg: 7.8
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_90
+  kind: rock
+  position:
+  - -148.85
+  - -18.47
+  - -0.92
+  size:
+  - 4.26
+  - 4.62
+  - 2.47
+  yaw_deg: 24.3
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_91
+  kind: rock
+  position:
+  - -269.25
+  - -272.59
+  - -0.75
+  size:
+  - 4.28
+  - 3.75
+  - 2.72
+  yaw_deg: 27.0
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_92
+  kind: rock
+  position:
+  - 326.73
+  - -221.97
+  - -0.34
+  size:
+  - 1.98
+  - 1.69
+  - 1.28
+  yaw_deg: 169.8
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_93
+  kind: rock
+  position:
+  - -5.23
+  - 397.16
+  - -1.3
+  size:
+  - 7.04
+  - 6.49
+  - 4.31
+  yaw_deg: 132.9
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_94
+  kind: rock
+  position:
+  - 267.53
+  - -375.65
+  - -0.74
+  size:
+  - 3.0
+  - 3.7
+  - 1.55
+  yaw_deg: 81.3
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_95
+  kind: rock
+  position:
+  - -320.76
+  - -400.92
+  - -1.39
+  size:
+  - 5.99
+  - 6.93
+  - 5.03
+  yaw_deg: 84.0
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_96
+  kind: rock
+  position:
+  - -57.07
+  - 27.72
+  - -1.0
+  size:
+  - 4.42
+  - 5.0
+  - 3.87
+  yaw_deg: 167.1
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_97
+  kind: rock
+  position:
+  - 236.82
+  - -53.01
+  - -0.97
+  size:
+  - 4.0
+  - 4.84
+  - 2.69
+  yaw_deg: 117.7
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_98
+  kind: rock
+  position:
+  - 109.86
+  - 302.37
+  - -0.52
+  size:
+  - 3.54
+  - 2.59
+  - 1.08
+  yaw_deg: 23.2
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_99
+  kind: rock
+  position:
+  - 267.27
+  - -417.01
+  - -1.39
+  size:
+  - 8.4
+  - 6.95
+  - 3.53
+  yaw_deg: 78.1
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_100
+  kind: rock
+  position:
+  - -346.76
+  - -19.63
+  - -0.46
+  size:
+  - 2.87
+  - 2.29
+  - 1.79
+  yaw_deg: 97.8
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_101
+  kind: rock
+  position:
+  - -68.69
+  - 267.35
+  - -1.31
+  size:
+  - 6.44
+  - 6.56
+  - 4.47
+  yaw_deg: 172.0
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_102
+  kind: rock
+  position:
+  - 133.81
+  - -329.65
+  - -1.26
+  size:
+  - 5.6
+  - 6.31
+  - 3.45
+  yaw_deg: 47.1
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_103
+  kind: rock
+  position:
+  - -107.93
+  - 253.9
+  - -0.48
+  size:
+  - 2.56
+  - 2.41
+  - 1.37
+  yaw_deg: 149.6
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_104
+  kind: rock
+  position:
+  - -57.39
+  - -86.77
+  - -0.54
+  size:
+  - 3.1
+  - 2.72
+  - 1.93
+  yaw_deg: 47.4
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_105
+  kind: rock
+  position:
+  - 194.18
+  - -233.03
+  - -0.5
+  size:
+  - 2.11
+  - 2.49
+  - 1.22
+  yaw_deg: 67.8
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_106
+  kind: rock
+  position:
+  - -184.69
+  - -33.87
+  - -1.02
+  size:
+  - 6.19
+  - 5.1
+  - 2.05
+  yaw_deg: 37.2
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_107
+  kind: rock
+  position:
+  - 125.58
+  - 363.84
+  - -0.44
+  size:
+  - 2.51
+  - 2.2
+  - 1.01
+  yaw_deg: 172.4
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_108
+  kind: rock
+  position:
+  - 418.17
+  - 216.23
+  - -0.91
+  size:
+  - 5.84
+  - 4.56
+  - 3.37
+  yaw_deg: 55.7
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_109
+  kind: rock
+  position:
+  - 348.52
+  - 16.03
+  - -0.48
+  size:
+  - 2.04
+  - 2.39
+  - 1.41
+  yaw_deg: 0.7
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_110
+  kind: rock
+  position:
+  - 226.11
+  - -164.9
+  - -1.23
+  size:
+  - 7.95
+  - 6.16
+  - 3.56
+  yaw_deg: 174.7
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+terrain:
+  style: mountain
+  amplitude: 320.0
+  scale: 150.0
+  seed: 51
+  water_level: 1.2
+  palette: alpine
+  treeline: 150.0
+  basins:
+  - x: -240.00078043167537
+    y: -300
+    rx: 46
+    ry: 120
+    depth: 7.0
+    z: 1.0
+backdrop:
+  style: mountain
+  seed: 51
+  haze: 2600.0
+budget:
+  lo: 3300000
+  mid: 900000
+  hd: 300000
+title: 山地
+about: 山谷：谷底有水库、公路和一个小村，两侧是针叶林的山坡，林线以上是岩石和积雪；一条之字形小路通到立着信号塔的山顶。900 米见方，高差约 250 米。

@@ -1,0 +1,11560 @@
+ground:
+  size:
+  - 500.0
+  - 500.0
+  color:
+  - 0.3
+  - 0.31
+  - 0.3
+sky:
+  color:
+  - 0.76
+  - 0.83
+  - 0.91
+  zenith:
+  - 0.4
+  - 0.57
+  - 0.83
+  strength: 0.6
+sun:
+  elevation_deg: 52.0
+  azimuth_deg: 40.0
+  strength: 2.0
+spawn:
+  position:
+  - 0.0
+  - -40.0
+  - 40.0
+  yaw_deg: 90.0
+objects:
+- id: road_1
+  kind: road
+  position:
+  - -223.0
+  - -190.0
+  - 0.0
+  size:
+  - 54.0
+  - 12.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_1
+  kind: forest
+  position:
+  - -223.0
+  - -198.7
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 6.83
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_1
+  kind: lamp
+  position:
+  - -242.0
+  - -196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_2
+  kind: lamp
+  position:
+  - -214.0
+  - -196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: street_trees_2
+  kind: forest
+  position:
+  - -223.0
+  - -181.3
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 6.64
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_3
+  kind: lamp
+  position:
+  - -242.0
+  - -183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_4
+  kind: lamp
+  position:
+  - -214.0
+  - -183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_1
+  kind: car
+  position:
+  - -214.56
+  - -185.35
+  - 0.1
+  size:
+  - 4.5
+  - 1.77
+  - 1.69
+  yaw_deg: 180.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: road_2
+  kind: road
+  position:
+  - -130.5
+  - -190.0
+  - 0.0
+  size:
+  - 107.0
+  - 12.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_3
+  kind: forest
+  position:
+  - -130.5
+  - -198.7
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 8.12
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_5
+  kind: lamp
+  position:
+  - -176.0
+  - -196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_6
+  kind: lamp
+  position:
+  - -148.0
+  - -196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_7
+  kind: lamp
+  position:
+  - -120.0
+  - -196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_8
+  kind: lamp
+  position:
+  - -92.0
+  - -196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_2
+  kind: car
+  position:
+  - -175.0
+  - -194.65
+  - 0.1
+  size:
+  - 4.68
+  - 1.81
+  - 1.45
+  yaw_deg: 0.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: car_3
+  kind: car
+  position:
+  - -162.18
+  - -194.65
+  - 0.1
+  size:
+  - 4.74
+  - 1.85
+  - 1.68
+  yaw_deg: 0.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_4
+  kind: car
+  position:
+  - -114.55
+  - -194.65
+  - 0.1
+  size:
+  - 4.89
+  - 1.82
+  - 1.55
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_5
+  kind: car
+  position:
+  - -100.22
+  - -194.65
+  - 0.1
+  size:
+  - 4.6
+  - 1.88
+  - 1.5
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_6
+  kind: car
+  position:
+  - -93.85
+  - -194.65
+  - 0.1
+  size:
+  - 4.24
+  - 1.81
+  - 1.45
+  yaw_deg: 0.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: street_trees_4
+  kind: forest
+  position:
+  - -130.5
+  - -181.3
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 7.31
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_9
+  kind: lamp
+  position:
+  - -176.0
+  - -183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_10
+  kind: lamp
+  position:
+  - -148.0
+  - -183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_11
+  kind: lamp
+  position:
+  - -120.0
+  - -183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_12
+  kind: lamp
+  position:
+  - -92.0
+  - -183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_7
+  kind: car
+  position:
+  - -146.36
+  - -185.35
+  - 0.1
+  size:
+  - 4.74
+  - 1.87
+  - 1.54
+  yaw_deg: 180.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_8
+  kind: car
+  position:
+  - -127.59
+  - -185.35
+  - 0.1
+  size:
+  - 4.82
+  - 1.9
+  - 1.62
+  yaw_deg: 180.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_9
+  kind: car
+  position:
+  - -121.51
+  - -185.35
+  - 0.1
+  size:
+  - 4.83
+  - 1.82
+  - 1.69
+  yaw_deg: 180.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: road_3
+  kind: road
+  position:
+  - 0.0
+  - -190.0
+  - 0.0
+  size:
+  - 110.0
+  - 12.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_5
+  kind: forest
+  position:
+  - 0.0
+  - -198.7
+  - 0.26
+  size:
+  - 98.0
+  - 1.2
+  - 7.87
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_13
+  kind: lamp
+  position:
+  - -47.0
+  - -196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_14
+  kind: lamp
+  position:
+  - -19.0
+  - -196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_15
+  kind: lamp
+  position:
+  - 9.0
+  - -196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_16
+  kind: lamp
+  position:
+  - 37.0
+  - -196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_10
+  kind: car
+  position:
+  - -12.16
+  - -194.65
+  - 0.1
+  size:
+  - 4.18
+  - 1.75
+  - 1.53
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_11
+  kind: car
+  position:
+  - -6.05
+  - -194.65
+  - 0.1
+  size:
+  - 4.34
+  - 1.89
+  - 1.52
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_12
+  kind: car
+  position:
+  - 0.88
+  - -194.65
+  - 0.1
+  size:
+  - 4.26
+  - 1.86
+  - 1.63
+  yaw_deg: 0.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: car_13
+  kind: car
+  position:
+  - 8.07
+  - -194.65
+  - 0.1
+  size:
+  - 4.15
+  - 1.86
+  - 1.45
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_14
+  kind: car
+  position:
+  - 20.92
+  - -194.65
+  - 0.1
+  size:
+  - 4.35
+  - 1.89
+  - 1.49
+  yaw_deg: 0.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_15
+  kind: car
+  position:
+  - 28.34
+  - -194.65
+  - 0.1
+  size:
+  - 4.51
+  - 1.86
+  - 1.69
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_16
+  kind: car
+  position:
+  - 41.92
+  - -194.65
+  - 0.1
+  size:
+  - 4.36
+  - 1.78
+  - 1.42
+  yaw_deg: 0.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: street_trees_6
+  kind: forest
+  position:
+  - 0.0
+  - -181.3
+  - 0.26
+  size:
+  - 98.0
+  - 1.2
+  - 6.65
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_17
+  kind: lamp
+  position:
+  - -47.0
+  - -183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_18
+  kind: lamp
+  position:
+  - -19.0
+  - -183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_19
+  kind: lamp
+  position:
+  - 9.0
+  - -183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_20
+  kind: lamp
+  position:
+  - 37.0
+  - -183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_17
+  kind: car
+  position:
+  - -46.0
+  - -185.35
+  - 0.1
+  size:
+  - 4.71
+  - 1.82
+  - 1.59
+  yaw_deg: 180.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: car_18
+  kind: car
+  position:
+  - -24.96
+  - -185.35
+  - 0.1
+  size:
+  - 10.82
+  - 2.5
+  - 3.0
+  yaw_deg: 180.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: road_4
+  kind: road
+  position:
+  - 130.5
+  - -190.0
+  - 0.0
+  size:
+  - 107.0
+  - 12.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_7
+  kind: forest
+  position:
+  - 130.5
+  - -198.7
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 7.87
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_21
+  kind: lamp
+  position:
+  - 85.0
+  - -196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_22
+  kind: lamp
+  position:
+  - 113.0
+  - -196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_23
+  kind: lamp
+  position:
+  - 141.0
+  - -196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_24
+  kind: lamp
+  position:
+  - 169.0
+  - -196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_19
+  kind: car
+  position:
+  - 146.67
+  - -194.65
+  - 0.1
+  size:
+  - 4.66
+  - 1.78
+  - 1.5
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_20
+  kind: car
+  position:
+  - 166.81
+  - -194.65
+  - 0.1
+  size:
+  - 4.26
+  - 1.84
+  - 1.48
+  yaw_deg: 0.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: street_trees_8
+  kind: forest
+  position:
+  - 130.5
+  - -181.3
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 7.42
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_25
+  kind: lamp
+  position:
+  - 85.0
+  - -183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_26
+  kind: lamp
+  position:
+  - 113.0
+  - -183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_27
+  kind: lamp
+  position:
+  - 141.0
+  - -183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_28
+  kind: lamp
+  position:
+  - 169.0
+  - -183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_21
+  kind: car
+  position:
+  - 99.94
+  - -185.35
+  - 0.1
+  size:
+  - 4.27
+  - 1.8
+  - 1.59
+  yaw_deg: 180.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_22
+  kind: car
+  position:
+  - 144.46
+  - -185.35
+  - 0.1
+  size:
+  - 4.76
+  - 1.83
+  - 1.41
+  yaw_deg: 180.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: road_5
+  kind: road
+  position:
+  - 223.0
+  - -190.0
+  - 0.0
+  size:
+  - 54.0
+  - 12.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_9
+  kind: forest
+  position:
+  - 223.0
+  - -198.7
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 6.65
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_29
+  kind: lamp
+  position:
+  - 204.0
+  - -196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_30
+  kind: lamp
+  position:
+  - 232.0
+  - -196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_23
+  kind: car
+  position:
+  - 219.24
+  - -194.65
+  - 0.1
+  size:
+  - 4.52
+  - 1.83
+  - 1.55
+  yaw_deg: 0.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_24
+  kind: car
+  position:
+  - 225.47
+  - -194.65
+  - 0.1
+  size:
+  - 4.61
+  - 1.75
+  - 1.64
+  yaw_deg: 0.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_25
+  kind: car
+  position:
+  - 231.74
+  - -194.65
+  - 0.1
+  size:
+  - 4.39
+  - 1.8
+  - 1.45
+  yaw_deg: 0.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: street_trees_10
+  kind: forest
+  position:
+  - 223.0
+  - -181.3
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 6.56
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_31
+  kind: lamp
+  position:
+  - 204.0
+  - -183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_32
+  kind: lamp
+  position:
+  - 232.0
+  - -183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_26
+  kind: car
+  position:
+  - 217.84
+  - -185.35
+  - 0.1
+  size:
+  - 4.44
+  - 1.8
+  - 1.47
+  yaw_deg: 180.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: road_6
+  kind: road
+  position:
+  - -223.0
+  - -66.0
+  - 0.0
+  size:
+  - 54.0
+  - 22.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_11
+  kind: forest
+  position:
+  - -223.0
+  - -79.7
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 8.23
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_33
+  kind: lamp
+  position:
+  - -242.0
+  - -77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_34
+  kind: lamp
+  position:
+  - -214.0
+  - -77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_27
+  kind: car
+  position:
+  - -215.01
+  - -75.65
+  - 0.1
+  size:
+  - 4.27
+  - 1.82
+  - 1.61
+  yaw_deg: 0.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: street_trees_12
+  kind: forest
+  position:
+  - -223.0
+  - -52.3
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 7.71
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_35
+  kind: lamp
+  position:
+  - -242.0
+  - -54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_36
+  kind: lamp
+  position:
+  - -214.0
+  - -54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_28
+  kind: car
+  position:
+  - -234.03
+  - -56.35
+  - 0.1
+  size:
+  - 4.53
+  - 1.88
+  - 1.46
+  yaw_deg: 180.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: road_7
+  kind: road
+  position:
+  - -130.5
+  - -66.0
+  - 0.0
+  size:
+  - 107.0
+  - 22.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_13
+  kind: forest
+  position:
+  - -130.5
+  - -79.7
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 7.22
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_37
+  kind: lamp
+  position:
+  - -176.0
+  - -77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_38
+  kind: lamp
+  position:
+  - -148.0
+  - -77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_39
+  kind: lamp
+  position:
+  - -120.0
+  - -77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_40
+  kind: lamp
+  position:
+  - -92.0
+  - -77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_29
+  kind: car
+  position:
+  - -175.0
+  - -75.65
+  - 0.1
+  size:
+  - 10.35
+  - 2.5
+  - 3.0
+  yaw_deg: 0.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: car_30
+  kind: car
+  position:
+  - -126.22
+  - -75.65
+  - 0.1
+  size:
+  - 4.25
+  - 1.87
+  - 1.47
+  yaw_deg: 0.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_31
+  kind: car
+  position:
+  - -113.13
+  - -75.65
+  - 0.1
+  size:
+  - 4.57
+  - 1.87
+  - 1.62
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_32
+  kind: car
+  position:
+  - -99.05
+  - -75.65
+  - 0.1
+  size:
+  - 4.57
+  - 1.84
+  - 1.7
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: street_trees_14
+  kind: forest
+  position:
+  - -130.5
+  - -52.3
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 8.03
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_41
+  kind: lamp
+  position:
+  - -176.0
+  - -54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_42
+  kind: lamp
+  position:
+  - -148.0
+  - -54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_43
+  kind: lamp
+  position:
+  - -120.0
+  - -54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_44
+  kind: lamp
+  position:
+  - -92.0
+  - -54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_33
+  kind: car
+  position:
+  - -103.47
+  - -56.35
+  - 0.1
+  size:
+  - 4.85
+  - 1.77
+  - 1.59
+  yaw_deg: 180.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_34
+  kind: car
+  position:
+  - -96.7
+  - -56.35
+  - 0.1
+  size:
+  - 4.5
+  - 1.75
+  - 1.67
+  yaw_deg: 180.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: road_8
+  kind: road
+  position:
+  - 0.0
+  - -66.0
+  - 0.0
+  size:
+  - 110.0
+  - 22.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_15
+  kind: forest
+  position:
+  - 0.0
+  - -79.7
+  - 0.26
+  size:
+  - 98.0
+  - 1.2
+  - 7.02
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_45
+  kind: lamp
+  position:
+  - -47.0
+  - -77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_46
+  kind: lamp
+  position:
+  - -19.0
+  - -77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_47
+  kind: lamp
+  position:
+  - 9.0
+  - -77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_48
+  kind: lamp
+  position:
+  - 37.0
+  - -77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_35
+  kind: car
+  position:
+  - -5.0
+  - -75.65
+  - 0.1
+  size:
+  - 4.21
+  - 1.81
+  - 1.53
+  yaw_deg: 0.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_36
+  kind: car
+  position:
+  - 37.15
+  - -75.65
+  - 0.1
+  size:
+  - 10.04
+  - 2.5
+  - 3.0
+  yaw_deg: 0.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: street_trees_16
+  kind: forest
+  position:
+  - 0.0
+  - -52.3
+  - 0.26
+  size:
+  - 98.0
+  - 1.2
+  - 6.9
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_49
+  kind: lamp
+  position:
+  - -47.0
+  - -54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_50
+  kind: lamp
+  position:
+  - -19.0
+  - -54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_51
+  kind: lamp
+  position:
+  - 9.0
+  - -54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_52
+  kind: lamp
+  position:
+  - 37.0
+  - -54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_37
+  kind: car
+  position:
+  - -46.0
+  - -56.35
+  - 0.1
+  size:
+  - 4.22
+  - 1.83
+  - 1.45
+  yaw_deg: 180.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_38
+  kind: car
+  position:
+  - -39.06
+  - -56.35
+  - 0.1
+  size:
+  - 4.66
+  - 1.78
+  - 1.41
+  yaw_deg: 180.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_39
+  kind: car
+  position:
+  - 15.87
+  - -56.35
+  - 0.1
+  size:
+  - 4.75
+  - 1.82
+  - 1.41
+  yaw_deg: 180.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: road_9
+  kind: road
+  position:
+  - 130.5
+  - -66.0
+  - 0.0
+  size:
+  - 107.0
+  - 22.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_17
+  kind: forest
+  position:
+  - 130.5
+  - -79.7
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 8.33
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_53
+  kind: lamp
+  position:
+  - 85.0
+  - -77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_54
+  kind: lamp
+  position:
+  - 113.0
+  - -77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_55
+  kind: lamp
+  position:
+  - 141.0
+  - -77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_56
+  kind: lamp
+  position:
+  - 169.0
+  - -77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_40
+  kind: car
+  position:
+  - 125.34
+  - -75.65
+  - 0.1
+  size:
+  - 4.76
+  - 1.83
+  - 1.43
+  yaw_deg: 0.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_41
+  kind: car
+  position:
+  - 138.76
+  - -75.65
+  - 0.1
+  size:
+  - 4.59
+  - 1.82
+  - 1.63
+  yaw_deg: 0.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: street_trees_18
+  kind: forest
+  position:
+  - 130.5
+  - -52.3
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 7.56
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_57
+  kind: lamp
+  position:
+  - 85.0
+  - -54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_58
+  kind: lamp
+  position:
+  - 113.0
+  - -54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_59
+  kind: lamp
+  position:
+  - 141.0
+  - -54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_60
+  kind: lamp
+  position:
+  - 169.0
+  - -54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_42
+  kind: car
+  position:
+  - 154.87
+  - -56.35
+  - 0.1
+  size:
+  - 4.6
+  - 1.79
+  - 1.48
+  yaw_deg: 180.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: road_10
+  kind: road
+  position:
+  - 223.0
+  - -66.0
+  - 0.0
+  size:
+  - 54.0
+  - 22.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_19
+  kind: forest
+  position:
+  - 223.0
+  - -79.7
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_61
+  kind: lamp
+  position:
+  - 204.0
+  - -77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_62
+  kind: lamp
+  position:
+  - 232.0
+  - -77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_43
+  kind: car
+  position:
+  - 238.15
+  - -75.65
+  - 0.1
+  size:
+  - 4.46
+  - 1.86
+  - 1.41
+  yaw_deg: 0.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: street_trees_20
+  kind: forest
+  position:
+  - 223.0
+  - -52.3
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 7.52
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_63
+  kind: lamp
+  position:
+  - 204.0
+  - -54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_64
+  kind: lamp
+  position:
+  - 232.0
+  - -54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_44
+  kind: car
+  position:
+  - 225.38
+  - -56.35
+  - 0.1
+  size:
+  - 4.66
+  - 1.88
+  - 1.69
+  yaw_deg: 180.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: road_11
+  kind: road
+  position:
+  - -223.0
+  - 66.0
+  - 0.0
+  size:
+  - 54.0
+  - 22.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_21
+  kind: forest
+  position:
+  - -223.0
+  - 52.3
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 7.56
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_65
+  kind: lamp
+  position:
+  - -242.0
+  - 54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_66
+  kind: lamp
+  position:
+  - -214.0
+  - 54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_45
+  kind: car
+  position:
+  - -227.81
+  - 56.35
+  - 0.1
+  size:
+  - 4.23
+  - 1.9
+  - 1.41
+  yaw_deg: 0.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_46
+  kind: car
+  position:
+  - -214.71
+  - 56.35
+  - 0.1
+  size:
+  - 4.65
+  - 1.78
+  - 1.44
+  yaw_deg: 0.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_47
+  kind: car
+  position:
+  - -207.78
+  - 56.35
+  - 0.1
+  size:
+  - 4.18
+  - 1.89
+  - 1.49
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: street_trees_22
+  kind: forest
+  position:
+  - -223.0
+  - 79.7
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 7.95
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_67
+  kind: lamp
+  position:
+  - -242.0
+  - 77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_68
+  kind: lamp
+  position:
+  - -214.0
+  - 77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_48
+  kind: car
+  position:
+  - -226.42
+  - 75.65
+  - 0.1
+  size:
+  - 4.28
+  - 1.87
+  - 1.63
+  yaw_deg: 180.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_49
+  kind: car
+  position:
+  - -218.92
+  - 75.65
+  - 0.1
+  size:
+  - 4.83
+  - 1.82
+  - 1.61
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: road_12
+  kind: road
+  position:
+  - -130.5
+  - 66.0
+  - 0.0
+  size:
+  - 107.0
+  - 22.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_23
+  kind: forest
+  position:
+  - -130.5
+  - 52.3
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 6.67
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_69
+  kind: lamp
+  position:
+  - -176.0
+  - 54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_70
+  kind: lamp
+  position:
+  - -148.0
+  - 54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_71
+  kind: lamp
+  position:
+  - -120.0
+  - 54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_72
+  kind: lamp
+  position:
+  - -92.0
+  - 54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_50
+  kind: car
+  position:
+  - -148.76
+  - 56.35
+  - 0.1
+  size:
+  - 4.21
+  - 1.85
+  - 1.59
+  yaw_deg: 0.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_51
+  kind: car
+  position:
+  - -134.01
+  - 56.35
+  - 0.1
+  size:
+  - 4.89
+  - 1.88
+  - 1.64
+  yaw_deg: 0.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_52
+  kind: car
+  position:
+  - -126.88
+  - 56.35
+  - 0.1
+  size:
+  - 4.71
+  - 1.78
+  - 1.42
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_53
+  kind: car
+  position:
+  - -95.4
+  - 56.35
+  - 0.1
+  size:
+  - 4.29
+  - 1.8
+  - 1.49
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: street_trees_24
+  kind: forest
+  position:
+  - -130.5
+  - 79.7
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 7.87
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_73
+  kind: lamp
+  position:
+  - -176.0
+  - 77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_74
+  kind: lamp
+  position:
+  - -148.0
+  - 77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_75
+  kind: lamp
+  position:
+  - -120.0
+  - 77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_76
+  kind: lamp
+  position:
+  - -92.0
+  - 77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_54
+  kind: car
+  position:
+  - -133.11
+  - 75.65
+  - 0.1
+  size:
+  - 4.31
+  - 1.86
+  - 1.53
+  yaw_deg: 180.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_55
+  kind: car
+  position:
+  - -112.49
+  - 75.65
+  - 0.1
+  size:
+  - 4.87
+  - 1.78
+  - 1.56
+  yaw_deg: 180.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: road_13
+  kind: road
+  position:
+  - 0.0
+  - 66.0
+  - 0.0
+  size:
+  - 110.0
+  - 22.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_25
+  kind: forest
+  position:
+  - 0.0
+  - 52.3
+  - 0.26
+  size:
+  - 98.0
+  - 1.2
+  - 7.87
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_77
+  kind: lamp
+  position:
+  - -47.0
+  - 54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_78
+  kind: lamp
+  position:
+  - -19.0
+  - 54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_79
+  kind: lamp
+  position:
+  - 9.0
+  - 54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_80
+  kind: lamp
+  position:
+  - 37.0
+  - 54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_56
+  kind: car
+  position:
+  - -32.96
+  - 56.35
+  - 0.1
+  size:
+  - 4.4
+  - 1.78
+  - 1.6
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_57
+  kind: car
+  position:
+  - 7.89
+  - 56.35
+  - 0.1
+  size:
+  - 4.87
+  - 1.79
+  - 1.46
+  yaw_deg: 0.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_58
+  kind: car
+  position:
+  - 41.04
+  - 56.35
+  - 0.1
+  size:
+  - 4.76
+  - 1.84
+  - 1.45
+  yaw_deg: 0.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: street_trees_26
+  kind: forest
+  position:
+  - 0.0
+  - 79.7
+  - 0.26
+  size:
+  - 98.0
+  - 1.2
+  - 7.11
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_81
+  kind: lamp
+  position:
+  - -47.0
+  - 77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_82
+  kind: lamp
+  position:
+  - -19.0
+  - 77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_83
+  kind: lamp
+  position:
+  - 9.0
+  - 77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_84
+  kind: lamp
+  position:
+  - 37.0
+  - 77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_59
+  kind: car
+  position:
+  - -38.53
+  - 75.65
+  - 0.1
+  size:
+  - 4.4
+  - 1.84
+  - 1.45
+  yaw_deg: 180.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_60
+  kind: car
+  position:
+  - -19.44
+  - 75.65
+  - 0.1
+  size:
+  - 4.19
+  - 1.81
+  - 1.6
+  yaw_deg: 180.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: road_14
+  kind: road
+  position:
+  - 130.5
+  - 66.0
+  - 0.0
+  size:
+  - 107.0
+  - 22.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_27
+  kind: forest
+  position:
+  - 130.5
+  - 52.3
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 7.32
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_85
+  kind: lamp
+  position:
+  - 85.0
+  - 54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_86
+  kind: lamp
+  position:
+  - 113.0
+  - 54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_87
+  kind: lamp
+  position:
+  - 141.0
+  - 54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_88
+  kind: lamp
+  position:
+  - 169.0
+  - 54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_61
+  kind: car
+  position:
+  - 141.25
+  - 56.35
+  - 0.1
+  size:
+  - 4.73
+  - 1.86
+  - 1.48
+  yaw_deg: 0.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_62
+  kind: car
+  position:
+  - 154.76
+  - 56.35
+  - 0.1
+  size:
+  - 4.5
+  - 1.85
+  - 1.5
+  yaw_deg: 0.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: street_trees_28
+  kind: forest
+  position:
+  - 130.5
+  - 79.7
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 6.9
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_89
+  kind: lamp
+  position:
+  - 85.0
+  - 77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_90
+  kind: lamp
+  position:
+  - 113.0
+  - 77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_91
+  kind: lamp
+  position:
+  - 141.0
+  - 77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_92
+  kind: lamp
+  position:
+  - 169.0
+  - 77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_63
+  kind: car
+  position:
+  - 172.72
+  - 75.65
+  - 0.1
+  size:
+  - 4.32
+  - 1.9
+  - 1.68
+  yaw_deg: 180.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: road_15
+  kind: road
+  position:
+  - 223.0
+  - 66.0
+  - 0.0
+  size:
+  - 54.0
+  - 22.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_29
+  kind: forest
+  position:
+  - 223.0
+  - 52.3
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 8.09
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_93
+  kind: lamp
+  position:
+  - 204.0
+  - 54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_94
+  kind: lamp
+  position:
+  - 232.0
+  - 54.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: street_trees_30
+  kind: forest
+  position:
+  - 223.0
+  - 79.7
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 7.43
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_95
+  kind: lamp
+  position:
+  - 204.0
+  - 77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_96
+  kind: lamp
+  position:
+  - 232.0
+  - 77.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_64
+  kind: car
+  position:
+  - 231.01
+  - 75.65
+  - 0.1
+  size:
+  - 4.82
+  - 1.84
+  - 1.65
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: road_16
+  kind: road
+  position:
+  - -223.0
+  - 190.0
+  - 0.0
+  size:
+  - 54.0
+  - 12.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_31
+  kind: forest
+  position:
+  - -223.0
+  - 181.3
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 8.46
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_97
+  kind: lamp
+  position:
+  - -242.0
+  - 183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_98
+  kind: lamp
+  position:
+  - -214.0
+  - 183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: street_trees_32
+  kind: forest
+  position:
+  - -223.0
+  - 198.7
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 7.83
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_99
+  kind: lamp
+  position:
+  - -242.0
+  - 196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_100
+  kind: lamp
+  position:
+  - -214.0
+  - 196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_65
+  kind: car
+  position:
+  - -220.37
+  - 194.65
+  - 0.1
+  size:
+  - 4.48
+  - 1.79
+  - 1.68
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: road_17
+  kind: road
+  position:
+  - -130.5
+  - 190.0
+  - 0.0
+  size:
+  - 107.0
+  - 12.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_33
+  kind: forest
+  position:
+  - -130.5
+  - 181.3
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 7.46
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_101
+  kind: lamp
+  position:
+  - -176.0
+  - 183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_102
+  kind: lamp
+  position:
+  - -148.0
+  - 183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_103
+  kind: lamp
+  position:
+  - -120.0
+  - 183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_104
+  kind: lamp
+  position:
+  - -92.0
+  - 183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_66
+  kind: car
+  position:
+  - -155.13
+  - 185.35
+  - 0.1
+  size:
+  - 4.33
+  - 1.85
+  - 1.48
+  yaw_deg: 0.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_67
+  kind: car
+  position:
+  - -141.32
+  - 185.35
+  - 0.1
+  size:
+  - 4.37
+  - 1.83
+  - 1.66
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_68
+  kind: car
+  position:
+  - -108.19
+  - 185.35
+  - 0.1
+  size:
+  - 10.42
+  - 2.5
+  - 3.0
+  yaw_deg: 0.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: street_trees_34
+  kind: forest
+  position:
+  - -130.5
+  - 198.7
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 6.8
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_105
+  kind: lamp
+  position:
+  - -176.0
+  - 196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_106
+  kind: lamp
+  position:
+  - -148.0
+  - 196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_107
+  kind: lamp
+  position:
+  - -120.0
+  - 196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_108
+  kind: lamp
+  position:
+  - -92.0
+  - 196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_69
+  kind: car
+  position:
+  - -168.22
+  - 194.65
+  - 0.1
+  size:
+  - 4.86
+  - 1.9
+  - 1.53
+  yaw_deg: 180.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_70
+  kind: car
+  position:
+  - -161.58
+  - 194.65
+  - 0.1
+  size:
+  - 4.31
+  - 1.8
+  - 1.65
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_71
+  kind: car
+  position:
+  - -101.46
+  - 194.65
+  - 0.1
+  size:
+  - 4.75
+  - 1.87
+  - 1.66
+  yaw_deg: 180.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: road_18
+  kind: road
+  position:
+  - 0.0
+  - 190.0
+  - 0.0
+  size:
+  - 110.0
+  - 12.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_35
+  kind: forest
+  position:
+  - 0.0
+  - 181.3
+  - 0.26
+  size:
+  - 98.0
+  - 1.2
+  - 6.95
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_109
+  kind: lamp
+  position:
+  - -47.0
+  - 183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_110
+  kind: lamp
+  position:
+  - -19.0
+  - 183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_111
+  kind: lamp
+  position:
+  - 9.0
+  - 183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_112
+  kind: lamp
+  position:
+  - 37.0
+  - 183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_72
+  kind: car
+  position:
+  - -46.0
+  - 185.35
+  - 0.1
+  size:
+  - 4.34
+  - 1.83
+  - 1.5
+  yaw_deg: 0.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: car_73
+  kind: car
+  position:
+  - 28.27
+  - 185.35
+  - 0.1
+  size:
+  - 4.44
+  - 1.84
+  - 1.44
+  yaw_deg: 0.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: street_trees_36
+  kind: forest
+  position:
+  - 0.0
+  - 198.7
+  - 0.26
+  size:
+  - 98.0
+  - 1.2
+  - 7.12
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_113
+  kind: lamp
+  position:
+  - -47.0
+  - 196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_114
+  kind: lamp
+  position:
+  - -19.0
+  - 196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_115
+  kind: lamp
+  position:
+  - 9.0
+  - 196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_116
+  kind: lamp
+  position:
+  - 37.0
+  - 196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_74
+  kind: car
+  position:
+  - -31.88
+  - 194.65
+  - 0.1
+  size:
+  - 4.39
+  - 1.81
+  - 1.62
+  yaw_deg: 180.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: road_19
+  kind: road
+  position:
+  - 130.5
+  - 190.0
+  - 0.0
+  size:
+  - 107.0
+  - 12.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_37
+  kind: forest
+  position:
+  - 130.5
+  - 181.3
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 8.28
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_117
+  kind: lamp
+  position:
+  - 85.0
+  - 183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_118
+  kind: lamp
+  position:
+  - 113.0
+  - 183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_119
+  kind: lamp
+  position:
+  - 141.0
+  - 183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_120
+  kind: lamp
+  position:
+  - 169.0
+  - 183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_75
+  kind: car
+  position:
+  - 86.0
+  - 185.35
+  - 0.1
+  size:
+  - 4.37
+  - 1.89
+  - 1.4
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_76
+  kind: car
+  position:
+  - 99.88
+  - 185.35
+  - 0.1
+  size:
+  - 4.26
+  - 1.86
+  - 1.44
+  yaw_deg: 0.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_77
+  kind: car
+  position:
+  - 113.49
+  - 185.35
+  - 0.1
+  size:
+  - 11.09
+  - 2.5
+  - 3.0
+  yaw_deg: 0.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_78
+  kind: car
+  position:
+  - 133.99
+  - 185.35
+  - 0.1
+  size:
+  - 4.58
+  - 1.82
+  - 1.5
+  yaw_deg: 0.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: street_trees_38
+  kind: forest
+  position:
+  - 130.5
+  - 198.7
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 6.82
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_121
+  kind: lamp
+  position:
+  - 85.0
+  - 196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_122
+  kind: lamp
+  position:
+  - 113.0
+  - 196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_123
+  kind: lamp
+  position:
+  - 141.0
+  - 196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_124
+  kind: lamp
+  position:
+  - 169.0
+  - 196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: road_20
+  kind: road
+  position:
+  - 223.0
+  - 190.0
+  - 0.0
+  size:
+  - 54.0
+  - 12.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_39
+  kind: forest
+  position:
+  - 223.0
+  - 181.3
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 7.1
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_125
+  kind: lamp
+  position:
+  - 204.0
+  - 183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_126
+  kind: lamp
+  position:
+  - 232.0
+  - 183.1
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_79
+  kind: car
+  position:
+  - 212.2
+  - 185.35
+  - 0.1
+  size:
+  - 4.6
+  - 1.88
+  - 1.54
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: street_trees_40
+  kind: forest
+  position:
+  - 223.0
+  - 198.7
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 8.33
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_127
+  kind: lamp
+  position:
+  - 204.0
+  - 196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_128
+  kind: lamp
+  position:
+  - 232.0
+  - 196.9
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: -90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_80
+  kind: car
+  position:
+  - 205.0
+  - 194.65
+  - 0.1
+  size:
+  - 4.22
+  - 1.79
+  - 1.64
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_81
+  kind: car
+  position:
+  - 218.58
+  - 194.65
+  - 0.1
+  size:
+  - 4.78
+  - 1.81
+  - 1.65
+  yaw_deg: 180.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_82
+  kind: car
+  position:
+  - 224.74
+  - 194.65
+  - 0.1
+  size:
+  - 4.84
+  - 1.84
+  - 1.63
+  yaw_deg: 180.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: road_21
+  kind: road
+  position:
+  - -190.0
+  - -223.0
+  - 0.0
+  size:
+  - 54.0
+  - 12.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_41
+  kind: forest
+  position:
+  - -198.7
+  - -223.0
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 8.24
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_129
+  kind: lamp
+  position:
+  - -196.9
+  - -242.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_130
+  kind: lamp
+  position:
+  - -196.9
+  - -214.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_83
+  kind: car
+  position:
+  - -194.65
+  - -241.0
+  - 0.1
+  size:
+  - 4.88
+  - 1.79
+  - 1.48
+  yaw_deg: 90.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: street_trees_42
+  kind: forest
+  position:
+  - -181.3
+  - -223.0
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 7.88
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_131
+  kind: lamp
+  position:
+  - -183.1
+  - -242.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_132
+  kind: lamp
+  position:
+  - -183.1
+  - -214.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: road_22
+  kind: road
+  position:
+  - -190.0
+  - -130.5
+  - 0.0
+  size:
+  - 107.0
+  - 12.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_43
+  kind: forest
+  position:
+  - -198.7
+  - -130.5
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 6.97
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_133
+  kind: lamp
+  position:
+  - -196.9
+  - -176.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_134
+  kind: lamp
+  position:
+  - -196.9
+  - -148.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_135
+  kind: lamp
+  position:
+  - -196.9
+  - -120.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_136
+  kind: lamp
+  position:
+  - -196.9
+  - -92.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_84
+  kind: car
+  position:
+  - -194.65
+  - -175.0
+  - 0.1
+  size:
+  - 4.16
+  - 1.82
+  - 1.61
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_85
+  kind: car
+  position:
+  - -194.65
+  - -141.61
+  - 0.1
+  size:
+  - 4.77
+  - 1.84
+  - 1.55
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_86
+  kind: car
+  position:
+  - -194.65
+  - -135.28
+  - 0.1
+  size:
+  - 4.44
+  - 1.86
+  - 1.52
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_87
+  kind: car
+  position:
+  - -194.65
+  - -115.36
+  - 0.1
+  size:
+  - 4.89
+  - 1.75
+  - 1.45
+  yaw_deg: 90.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_88
+  kind: car
+  position:
+  - -194.65
+  - -101.79
+  - 0.1
+  size:
+  - 4.14
+  - 1.82
+  - 1.48
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_89
+  kind: car
+  position:
+  - -194.65
+  - -94.62
+  - 0.1
+  size:
+  - 4.22
+  - 1.76
+  - 1.56
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: street_trees_44
+  kind: forest
+  position:
+  - -181.3
+  - -130.5
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 6.98
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_137
+  kind: lamp
+  position:
+  - -183.1
+  - -176.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_138
+  kind: lamp
+  position:
+  - -183.1
+  - -148.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_139
+  kind: lamp
+  position:
+  - -183.1
+  - -120.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_140
+  kind: lamp
+  position:
+  - -183.1
+  - -92.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_90
+  kind: car
+  position:
+  - -185.35
+  - -175.0
+  - 0.1
+  size:
+  - 4.45
+  - 1.82
+  - 1.61
+  yaw_deg: 270.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_91
+  kind: car
+  position:
+  - -185.35
+  - -104.14
+  - 0.1
+  size:
+  - 4.23
+  - 1.79
+  - 1.64
+  yaw_deg: 270.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: road_23
+  kind: road
+  position:
+  - -190.0
+  - 0.0
+  - 0.0
+  size:
+  - 110.0
+  - 12.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_45
+  kind: forest
+  position:
+  - -198.7
+  - 0.0
+  - 0.26
+  size:
+  - 98.0
+  - 1.2
+  - 7.49
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_141
+  kind: lamp
+  position:
+  - -196.9
+  - -47.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_142
+  kind: lamp
+  position:
+  - -196.9
+  - -19.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_143
+  kind: lamp
+  position:
+  - -196.9
+  - 9.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_144
+  kind: lamp
+  position:
+  - -196.9
+  - 37.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_92
+  kind: car
+  position:
+  - -194.65
+  - -32.52
+  - 0.1
+  size:
+  - 4.69
+  - 1.81
+  - 1.43
+  yaw_deg: 90.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_93
+  kind: car
+  position:
+  - -194.65
+  - -12.88
+  - 0.1
+  size:
+  - 4.52
+  - 1.76
+  - 1.69
+  yaw_deg: 90.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_94
+  kind: car
+  position:
+  - -194.65
+  - 0.88
+  - 0.1
+  size:
+  - 4.14
+  - 1.78
+  - 1.41
+  yaw_deg: 90.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: street_trees_46
+  kind: forest
+  position:
+  - -181.3
+  - 0.0
+  - 0.26
+  size:
+  - 98.0
+  - 1.2
+  - 7.25
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_145
+  kind: lamp
+  position:
+  - -183.1
+  - -47.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_146
+  kind: lamp
+  position:
+  - -183.1
+  - -19.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_147
+  kind: lamp
+  position:
+  - -183.1
+  - 9.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_148
+  kind: lamp
+  position:
+  - -183.1
+  - 37.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_95
+  kind: car
+  position:
+  - -185.35
+  - -39.29
+  - 0.1
+  size:
+  - 4.83
+  - 1.77
+  - 1.7
+  yaw_deg: 270.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_96
+  kind: car
+  position:
+  - -185.35
+  - -33.18
+  - 0.1
+  size:
+  - 4.18
+  - 1.82
+  - 1.65
+  yaw_deg: 270.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_97
+  kind: car
+  position:
+  - -185.35
+  - 32.57
+  - 0.1
+  size:
+  - 4.52
+  - 1.86
+  - 1.63
+  yaw_deg: 270.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: road_24
+  kind: road
+  position:
+  - -190.0
+  - 130.5
+  - 0.0
+  size:
+  - 107.0
+  - 12.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_47
+  kind: forest
+  position:
+  - -198.7
+  - 130.5
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 7.77
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_149
+  kind: lamp
+  position:
+  - -196.9
+  - 85.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_150
+  kind: lamp
+  position:
+  - -196.9
+  - 113.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_151
+  kind: lamp
+  position:
+  - -196.9
+  - 141.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_152
+  kind: lamp
+  position:
+  - -196.9
+  - 169.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_98
+  kind: car
+  position:
+  - -194.65
+  - 86.0
+  - 0.1
+  size:
+  - 4.47
+  - 1.84
+  - 1.6
+  yaw_deg: 90.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_99
+  kind: car
+  position:
+  - -194.65
+  - 99.78
+  - 0.1
+  size:
+  - 4.21
+  - 1.76
+  - 1.57
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_100
+  kind: car
+  position:
+  - -194.65
+  - 154.31
+  - 0.1
+  size:
+  - 4.11
+  - 1.85
+  - 1.44
+  yaw_deg: 90.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_101
+  kind: car
+  position:
+  - -194.65
+  - 161.32
+  - 0.1
+  size:
+  - 4.45
+  - 1.83
+  - 1.66
+  yaw_deg: 90.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: street_trees_48
+  kind: forest
+  position:
+  - -181.3
+  - 130.5
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 8.16
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_153
+  kind: lamp
+  position:
+  - -183.1
+  - 85.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_154
+  kind: lamp
+  position:
+  - -183.1
+  - 113.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_155
+  kind: lamp
+  position:
+  - -183.1
+  - 141.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_156
+  kind: lamp
+  position:
+  - -183.1
+  - 169.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_102
+  kind: car
+  position:
+  - -185.35
+  - 86.0
+  - 0.1
+  size:
+  - 4.36
+  - 1.9
+  - 1.46
+  yaw_deg: 270.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_103
+  kind: car
+  position:
+  - -185.35
+  - 112.62
+  - 0.1
+  size:
+  - 4.18
+  - 1.8
+  - 1.68
+  yaw_deg: 270.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_104
+  kind: car
+  position:
+  - -185.35
+  - 132.74
+  - 0.1
+  size:
+  - 4.73
+  - 1.88
+  - 1.6
+  yaw_deg: 270.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_105
+  kind: car
+  position:
+  - -185.35
+  - 153.1
+  - 0.1
+  size:
+  - 4.6
+  - 1.75
+  - 1.46
+  yaw_deg: 270.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: road_25
+  kind: road
+  position:
+  - -190.0
+  - 223.0
+  - 0.0
+  size:
+  - 54.0
+  - 12.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_49
+  kind: forest
+  position:
+  - -198.7
+  - 223.0
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 8.14
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_157
+  kind: lamp
+  position:
+  - -196.9
+  - 204.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_158
+  kind: lamp
+  position:
+  - -196.9
+  - 232.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: street_trees_50
+  kind: forest
+  position:
+  - -181.3
+  - 223.0
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 8.09
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_159
+  kind: lamp
+  position:
+  - -183.1
+  - 204.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_160
+  kind: lamp
+  position:
+  - -183.1
+  - 232.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: road_26
+  kind: road
+  position:
+  - -66.0
+  - -223.0
+  - 0.0
+  size:
+  - 54.0
+  - 22.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_51
+  kind: forest
+  position:
+  - -79.7
+  - -223.0
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 7.92
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_161
+  kind: lamp
+  position:
+  - -77.9
+  - -242.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_162
+  kind: lamp
+  position:
+  - -77.9
+  - -214.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_106
+  kind: car
+  position:
+  - -75.65
+  - -241.0
+  - 0.1
+  size:
+  - 4.78
+  - 1.84
+  - 1.44
+  yaw_deg: 90.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: street_trees_52
+  kind: forest
+  position:
+  - -52.3
+  - -223.0
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 8.38
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_163
+  kind: lamp
+  position:
+  - -54.1
+  - -242.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_164
+  kind: lamp
+  position:
+  - -54.1
+  - -214.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_107
+  kind: car
+  position:
+  - -56.35
+  - -234.29
+  - 0.1
+  size:
+  - 4.14
+  - 1.89
+  - 1.64
+  yaw_deg: 270.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: road_27
+  kind: road
+  position:
+  - -66.0
+  - -130.5
+  - 0.0
+  size:
+  - 107.0
+  - 22.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_53
+  kind: forest
+  position:
+  - -79.7
+  - -130.5
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 8.48
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_165
+  kind: lamp
+  position:
+  - -77.9
+  - -176.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_166
+  kind: lamp
+  position:
+  - -77.9
+  - -148.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_167
+  kind: lamp
+  position:
+  - -77.9
+  - -120.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_168
+  kind: lamp
+  position:
+  - -77.9
+  - -92.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_108
+  kind: car
+  position:
+  - -75.65
+  - -140.37
+  - 0.1
+  size:
+  - 4.25
+  - 1.8
+  - 1.67
+  yaw_deg: 90.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_109
+  kind: car
+  position:
+  - -75.65
+  - -86.44
+  - 0.1
+  size:
+  - 4.76
+  - 1.82
+  - 1.49
+  yaw_deg: 90.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: street_trees_54
+  kind: forest
+  position:
+  - -52.3
+  - -130.5
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 8.42
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_169
+  kind: lamp
+  position:
+  - -54.1
+  - -176.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_170
+  kind: lamp
+  position:
+  - -54.1
+  - -148.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_171
+  kind: lamp
+  position:
+  - -54.1
+  - -120.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_172
+  kind: lamp
+  position:
+  - -54.1
+  - -92.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_110
+  kind: car
+  position:
+  - -56.35
+  - -134.62
+  - 0.1
+  size:
+  - 4.33
+  - 1.78
+  - 1.59
+  yaw_deg: 270.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_111
+  kind: car
+  position:
+  - -56.35
+  - -93.42
+  - 0.1
+  size:
+  - 4.58
+  - 1.82
+  - 1.56
+  yaw_deg: 270.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: road_28
+  kind: road
+  position:
+  - -66.0
+  - 0.0
+  - 0.0
+  size:
+  - 110.0
+  - 22.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_55
+  kind: forest
+  position:
+  - -79.7
+  - 0.0
+  - 0.26
+  size:
+  - 98.0
+  - 1.2
+  - 7.54
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_173
+  kind: lamp
+  position:
+  - -77.9
+  - -47.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_174
+  kind: lamp
+  position:
+  - -77.9
+  - -19.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_175
+  kind: lamp
+  position:
+  - -77.9
+  - 9.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_176
+  kind: lamp
+  position:
+  - -77.9
+  - 37.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_112
+  kind: car
+  position:
+  - -75.65
+  - -26.32
+  - 0.1
+  size:
+  - 4.36
+  - 1.76
+  - 1.41
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_113
+  kind: car
+  position:
+  - -75.65
+  - 7.29
+  - 0.1
+  size:
+  - 4.17
+  - 1.9
+  - 1.61
+  yaw_deg: 90.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_114
+  kind: car
+  position:
+  - -75.65
+  - 42.0
+  - 0.1
+  size:
+  - 4.86
+  - 1.8
+  - 1.63
+  yaw_deg: 90.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: street_trees_56
+  kind: forest
+  position:
+  - -52.3
+  - 0.0
+  - 0.26
+  size:
+  - 98.0
+  - 1.2
+  - 6.52
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_177
+  kind: lamp
+  position:
+  - -54.1
+  - -47.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_178
+  kind: lamp
+  position:
+  - -54.1
+  - -19.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_179
+  kind: lamp
+  position:
+  - -54.1
+  - 9.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_180
+  kind: lamp
+  position:
+  - -54.1
+  - 37.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_115
+  kind: car
+  position:
+  - -56.35
+  - -46.0
+  - 0.1
+  size:
+  - 4.32
+  - 1.76
+  - 1.49
+  yaw_deg: 270.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_116
+  kind: car
+  position:
+  - -56.35
+  - -5.31
+  - 0.1
+  size:
+  - 4.35
+  - 1.78
+  - 1.44
+  yaw_deg: 270.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_117
+  kind: car
+  position:
+  - -56.35
+  - 2.03
+  - 0.1
+  size:
+  - 4.39
+  - 1.79
+  - 1.62
+  yaw_deg: 270.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_118
+  kind: car
+  position:
+  - -56.35
+  - 28.21
+  - 0.1
+  size:
+  - 4.86
+  - 1.85
+  - 1.53
+  yaw_deg: 270.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: road_29
+  kind: road
+  position:
+  - -66.0
+  - 130.5
+  - 0.0
+  size:
+  - 107.0
+  - 22.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_57
+  kind: forest
+  position:
+  - -79.7
+  - 130.5
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 7.39
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_181
+  kind: lamp
+  position:
+  - -77.9
+  - 85.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_182
+  kind: lamp
+  position:
+  - -77.9
+  - 113.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_183
+  kind: lamp
+  position:
+  - -77.9
+  - 141.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_184
+  kind: lamp
+  position:
+  - -77.9
+  - 169.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_119
+  kind: car
+  position:
+  - -75.65
+  - 112.3
+  - 0.1
+  size:
+  - 4.62
+  - 1.77
+  - 1.59
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_120
+  kind: car
+  position:
+  - -75.65
+  - 119.54
+  - 0.1
+  size:
+  - 4.3
+  - 1.81
+  - 1.67
+  yaw_deg: 90.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: car_121
+  kind: car
+  position:
+  - -75.65
+  - 139.52
+  - 0.1
+  size:
+  - 4.22
+  - 1.82
+  - 1.43
+  yaw_deg: 90.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_122
+  kind: car
+  position:
+  - -75.65
+  - 145.82
+  - 0.1
+  size:
+  - 4.47
+  - 1.86
+  - 1.57
+  yaw_deg: 90.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_123
+  kind: car
+  position:
+  - -75.65
+  - 172.21
+  - 0.1
+  size:
+  - 4.45
+  - 1.84
+  - 1.48
+  yaw_deg: 90.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: street_trees_58
+  kind: forest
+  position:
+  - -52.3
+  - 130.5
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 6.72
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_185
+  kind: lamp
+  position:
+  - -54.1
+  - 85.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_186
+  kind: lamp
+  position:
+  - -54.1
+  - 113.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_187
+  kind: lamp
+  position:
+  - -54.1
+  - 141.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_188
+  kind: lamp
+  position:
+  - -54.1
+  - 169.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_124
+  kind: car
+  position:
+  - -56.35
+  - 107.67
+  - 0.1
+  size:
+  - 4.14
+  - 1.84
+  - 1.41
+  yaw_deg: 270.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_125
+  kind: car
+  position:
+  - -56.35
+  - 127.75
+  - 0.1
+  size:
+  - 4.54
+  - 1.79
+  - 1.58
+  yaw_deg: 270.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_126
+  kind: car
+  position:
+  - -56.35
+  - 142.01
+  - 0.1
+  size:
+  - 4.55
+  - 1.76
+  - 1.57
+  yaw_deg: 270.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_127
+  kind: car
+  position:
+  - -56.35
+  - 169.84
+  - 0.1
+  size:
+  - 4.53
+  - 1.85
+  - 1.47
+  yaw_deg: 270.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: road_30
+  kind: road
+  position:
+  - -66.0
+  - 223.0
+  - 0.0
+  size:
+  - 54.0
+  - 22.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_59
+  kind: forest
+  position:
+  - -79.7
+  - 223.0
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 7.52
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_189
+  kind: lamp
+  position:
+  - -77.9
+  - 204.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_190
+  kind: lamp
+  position:
+  - -77.9
+  - 232.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: street_trees_60
+  kind: forest
+  position:
+  - -52.3
+  - 223.0
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 7.61
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_191
+  kind: lamp
+  position:
+  - -54.1
+  - 204.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_192
+  kind: lamp
+  position:
+  - -54.1
+  - 232.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: road_31
+  kind: road
+  position:
+  - 66.0
+  - -223.0
+  - 0.0
+  size:
+  - 54.0
+  - 22.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_61
+  kind: forest
+  position:
+  - 52.3
+  - -223.0
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 7.79
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_193
+  kind: lamp
+  position:
+  - 54.1
+  - -242.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_194
+  kind: lamp
+  position:
+  - 54.1
+  - -214.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: street_trees_62
+  kind: forest
+  position:
+  - 79.7
+  - -223.0
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 8.15
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_195
+  kind: lamp
+  position:
+  - 77.9
+  - -242.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_196
+  kind: lamp
+  position:
+  - 77.9
+  - -214.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_128
+  kind: car
+  position:
+  - 75.65
+  - -226.88
+  - 0.1
+  size:
+  - 4.61
+  - 1.78
+  - 1.47
+  yaw_deg: 270.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_129
+  kind: car
+  position:
+  - 75.65
+  - -205.56
+  - 0.1
+  size:
+  - 4.27
+  - 1.85
+  - 1.69
+  yaw_deg: 270.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: road_32
+  kind: road
+  position:
+  - 66.0
+  - -130.5
+  - 0.0
+  size:
+  - 107.0
+  - 22.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_63
+  kind: forest
+  position:
+  - 52.3
+  - -130.5
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 8.19
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_197
+  kind: lamp
+  position:
+  - 54.1
+  - -176.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_198
+  kind: lamp
+  position:
+  - 54.1
+  - -148.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_199
+  kind: lamp
+  position:
+  - 54.1
+  - -120.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_200
+  kind: lamp
+  position:
+  - 54.1
+  - -92.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_130
+  kind: car
+  position:
+  - 56.35
+  - -134.61
+  - 0.1
+  size:
+  - 4.41
+  - 1.75
+  - 1.49
+  yaw_deg: 90.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_131
+  kind: car
+  position:
+  - 56.35
+  - -121.78
+  - 0.1
+  size:
+  - 4.39
+  - 1.78
+  - 1.67
+  yaw_deg: 90.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: street_trees_64
+  kind: forest
+  position:
+  - 79.7
+  - -130.5
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 7.94
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_201
+  kind: lamp
+  position:
+  - 77.9
+  - -176.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_202
+  kind: lamp
+  position:
+  - 77.9
+  - -148.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_203
+  kind: lamp
+  position:
+  - 77.9
+  - -120.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_204
+  kind: lamp
+  position:
+  - 77.9
+  - -92.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: road_33
+  kind: road
+  position:
+  - 66.0
+  - 0.0
+  - 0.0
+  size:
+  - 110.0
+  - 22.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_65
+  kind: forest
+  position:
+  - 52.3
+  - 0.0
+  - 0.26
+  size:
+  - 98.0
+  - 1.2
+  - 7.9
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_205
+  kind: lamp
+  position:
+  - 54.1
+  - -47.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_206
+  kind: lamp
+  position:
+  - 54.1
+  - -19.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_207
+  kind: lamp
+  position:
+  - 54.1
+  - 9.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_208
+  kind: lamp
+  position:
+  - 54.1
+  - 37.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_132
+  kind: car
+  position:
+  - 56.35
+  - -5.24
+  - 0.1
+  size:
+  - 4.13
+  - 1.8
+  - 1.51
+  yaw_deg: 90.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_133
+  kind: car
+  position:
+  - 56.35
+  - 21.64
+  - 0.1
+  size:
+  - 4.32
+  - 1.77
+  - 1.46
+  yaw_deg: 90.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: street_trees_66
+  kind: forest
+  position:
+  - 79.7
+  - 0.0
+  - 0.26
+  size:
+  - 98.0
+  - 1.2
+  - 6.56
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_209
+  kind: lamp
+  position:
+  - 77.9
+  - -47.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_210
+  kind: lamp
+  position:
+  - 77.9
+  - -19.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_211
+  kind: lamp
+  position:
+  - 77.9
+  - 9.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_212
+  kind: lamp
+  position:
+  - 77.9
+  - 37.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_134
+  kind: car
+  position:
+  - 75.65
+  - -46.0
+  - 0.1
+  size:
+  - 4.3
+  - 1.78
+  - 1.46
+  yaw_deg: 270.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_135
+  kind: car
+  position:
+  - 75.65
+  - -25.01
+  - 0.1
+  size:
+  - 4.87
+  - 1.8
+  - 1.5
+  yaw_deg: 270.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_136
+  kind: car
+  position:
+  - 75.65
+  - 9.5
+  - 0.1
+  size:
+  - 4.61
+  - 1.76
+  - 1.44
+  yaw_deg: 270.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: road_34
+  kind: road
+  position:
+  - 66.0
+  - 130.5
+  - 0.0
+  size:
+  - 107.0
+  - 22.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_67
+  kind: forest
+  position:
+  - 52.3
+  - 130.5
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 6.72
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_213
+  kind: lamp
+  position:
+  - 54.1
+  - 85.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_214
+  kind: lamp
+  position:
+  - 54.1
+  - 113.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_215
+  kind: lamp
+  position:
+  - 54.1
+  - 141.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_216
+  kind: lamp
+  position:
+  - 54.1
+  - 169.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_137
+  kind: car
+  position:
+  - 56.35
+  - 86.0
+  - 0.1
+  size:
+  - 4.8
+  - 1.88
+  - 1.51
+  yaw_deg: 90.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_138
+  kind: car
+  position:
+  - 56.35
+  - 173.95
+  - 0.1
+  size:
+  - 4.24
+  - 1.81
+  - 1.44
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: street_trees_68
+  kind: forest
+  position:
+  - 79.7
+  - 130.5
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 7.27
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_217
+  kind: lamp
+  position:
+  - 77.9
+  - 85.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_218
+  kind: lamp
+  position:
+  - 77.9
+  - 113.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_219
+  kind: lamp
+  position:
+  - 77.9
+  - 141.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_220
+  kind: lamp
+  position:
+  - 77.9
+  - 169.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_139
+  kind: car
+  position:
+  - 75.65
+  - 86.0
+  - 0.1
+  size:
+  - 4.8
+  - 1.88
+  - 1.61
+  yaw_deg: 270.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_140
+  kind: car
+  position:
+  - 75.65
+  - 106.74
+  - 0.1
+  size:
+  - 4.82
+  - 1.86
+  - 1.66
+  yaw_deg: 270.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_141
+  kind: car
+  position:
+  - 75.65
+  - 113.64
+  - 0.1
+  size:
+  - 4.66
+  - 1.86
+  - 1.69
+  yaw_deg: 270.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: car_142
+  kind: car
+  position:
+  - 75.65
+  - 133.46
+  - 0.1
+  size:
+  - 4.71
+  - 1.8
+  - 1.58
+  yaw_deg: 270.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: car_143
+  kind: car
+  position:
+  - 75.65
+  - 154.12
+  - 0.1
+  size:
+  - 4.24
+  - 1.83
+  - 1.49
+  yaw_deg: 270.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_144
+  kind: car
+  position:
+  - 75.65
+  - 160.47
+  - 0.1
+  size:
+  - 4.81
+  - 1.89
+  - 1.51
+  yaw_deg: 270.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: road_35
+  kind: road
+  position:
+  - 66.0
+  - 223.0
+  - 0.0
+  size:
+  - 54.0
+  - 22.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+  median: 2.4
+- id: street_trees_69
+  kind: forest
+  position:
+  - 52.3
+  - 223.0
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 8.16
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_221
+  kind: lamp
+  position:
+  - 54.1
+  - 204.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_222
+  kind: lamp
+  position:
+  - 54.1
+  - 232.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_145
+  kind: car
+  position:
+  - 56.35
+  - 224.37
+  - 0.1
+  size:
+  - 4.66
+  - 1.83
+  - 1.61
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: street_trees_70
+  kind: forest
+  position:
+  - 79.7
+  - 223.0
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 6.98
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_223
+  kind: lamp
+  position:
+  - 77.9
+  - 204.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_224
+  kind: lamp
+  position:
+  - 77.9
+  - 232.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: road_36
+  kind: road
+  position:
+  - 190.0
+  - -223.0
+  - 0.0
+  size:
+  - 54.0
+  - 12.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_71
+  kind: forest
+  position:
+  - 181.3
+  - -223.0
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 6.54
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_225
+  kind: lamp
+  position:
+  - 183.1
+  - -242.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_226
+  kind: lamp
+  position:
+  - 183.1
+  - -214.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_146
+  kind: car
+  position:
+  - 185.35
+  - -206.45
+  - 0.1
+  size:
+  - 4.87
+  - 1.84
+  - 1.52
+  yaw_deg: 90.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: street_trees_72
+  kind: forest
+  position:
+  - 198.7
+  - -223.0
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 7.45
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_227
+  kind: lamp
+  position:
+  - 196.9
+  - -242.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_228
+  kind: lamp
+  position:
+  - 196.9
+  - -214.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: road_37
+  kind: road
+  position:
+  - 190.0
+  - -130.5
+  - 0.0
+  size:
+  - 107.0
+  - 12.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_73
+  kind: forest
+  position:
+  - 181.3
+  - -130.5
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 7.01
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_229
+  kind: lamp
+  position:
+  - 183.1
+  - -176.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_230
+  kind: lamp
+  position:
+  - 183.1
+  - -148.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_231
+  kind: lamp
+  position:
+  - 183.1
+  - -120.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_232
+  kind: lamp
+  position:
+  - 183.1
+  - -92.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_147
+  kind: car
+  position:
+  - 185.35
+  - -141.82
+  - 0.1
+  size:
+  - 4.34
+  - 1.82
+  - 1.46
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_148
+  kind: car
+  position:
+  - 185.35
+  - -121.33
+  - 0.1
+  size:
+  - 4.55
+  - 1.85
+  - 1.47
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: street_trees_74
+  kind: forest
+  position:
+  - 198.7
+  - -130.5
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 8.2
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_233
+  kind: lamp
+  position:
+  - 196.9
+  - -176.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_234
+  kind: lamp
+  position:
+  - 196.9
+  - -148.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_235
+  kind: lamp
+  position:
+  - 196.9
+  - -120.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_236
+  kind: lamp
+  position:
+  - 196.9
+  - -92.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_149
+  kind: car
+  position:
+  - 194.65
+  - -168.62
+  - 0.1
+  size:
+  - 4.54
+  - 1.75
+  - 1.63
+  yaw_deg: 270.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_150
+  kind: car
+  position:
+  - 194.65
+  - -162.15
+  - 0.1
+  size:
+  - 4.26
+  - 1.86
+  - 1.51
+  yaw_deg: 270.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_151
+  kind: car
+  position:
+  - 194.65
+  - -141.92
+  - 0.1
+  size:
+  - 4.46
+  - 1.89
+  - 1.54
+  yaw_deg: 270.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_152
+  kind: car
+  position:
+  - 194.65
+  - -135.58
+  - 0.1
+  size:
+  - 4.71
+  - 1.9
+  - 1.48
+  yaw_deg: 270.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_153
+  kind: car
+  position:
+  - 194.65
+  - -115.6
+  - 0.1
+  size:
+  - 4.51
+  - 1.85
+  - 1.69
+  yaw_deg: 270.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_154
+  kind: car
+  position:
+  - 194.65
+  - -109.3
+  - 0.1
+  size:
+  - 4.56
+  - 1.87
+  - 1.69
+  yaw_deg: 270.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: road_38
+  kind: road
+  position:
+  - 190.0
+  - 0.0
+  - 0.0
+  size:
+  - 110.0
+  - 12.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_75
+  kind: forest
+  position:
+  - 181.3
+  - 0.0
+  - 0.26
+  size:
+  - 98.0
+  - 1.2
+  - 8.06
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_237
+  kind: lamp
+  position:
+  - 183.1
+  - -47.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_238
+  kind: lamp
+  position:
+  - 183.1
+  - -19.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_239
+  kind: lamp
+  position:
+  - 183.1
+  - 9.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_240
+  kind: lamp
+  position:
+  - 183.1
+  - 37.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_155
+  kind: car
+  position:
+  - 185.35
+  - -24.58
+  - 0.1
+  size:
+  - 4.13
+  - 1.83
+  - 1.64
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_156
+  kind: car
+  position:
+  - 185.35
+  - 28.27
+  - 0.1
+  size:
+  - 4.52
+  - 1.87
+  - 1.7
+  yaw_deg: 90.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: street_trees_76
+  kind: forest
+  position:
+  - 198.7
+  - 0.0
+  - 0.26
+  size:
+  - 98.0
+  - 1.2
+  - 8.16
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_241
+  kind: lamp
+  position:
+  - 196.9
+  - -47.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_242
+  kind: lamp
+  position:
+  - 196.9
+  - -19.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_243
+  kind: lamp
+  position:
+  - 196.9
+  - 9.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_244
+  kind: lamp
+  position:
+  - 196.9
+  - 37.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_157
+  kind: car
+  position:
+  - 194.65
+  - -38.71
+  - 0.1
+  size:
+  - 4.4
+  - 1.89
+  - 1.54
+  yaw_deg: 270.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_158
+  kind: car
+  position:
+  - 194.65
+  - -11.87
+  - 0.1
+  size:
+  - 10.96
+  - 2.5
+  - 3.0
+  yaw_deg: 270.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: road_39
+  kind: road
+  position:
+  - 190.0
+  - 130.5
+  - 0.0
+  size:
+  - 107.0
+  - 12.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_77
+  kind: forest
+  position:
+  - 181.3
+  - 130.5
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 7.09
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_245
+  kind: lamp
+  position:
+  - 183.1
+  - 85.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_246
+  kind: lamp
+  position:
+  - 183.1
+  - 113.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_247
+  kind: lamp
+  position:
+  - 183.1
+  - 141.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_248
+  kind: lamp
+  position:
+  - 183.1
+  - 169.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_159
+  kind: car
+  position:
+  - 185.35
+  - 93.49
+  - 0.1
+  size:
+  - 4.11
+  - 1.79
+  - 1.59
+  yaw_deg: 90.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_160
+  kind: car
+  position:
+  - 185.35
+  - 141.35
+  - 0.1
+  size:
+  - 4.47
+  - 1.81
+  - 1.59
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: street_trees_78
+  kind: forest
+  position:
+  - 198.7
+  - 130.5
+  - 0.26
+  size:
+  - 95.0
+  - 1.2
+  - 6.54
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_249
+  kind: lamp
+  position:
+  - 196.9
+  - 85.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_250
+  kind: lamp
+  position:
+  - 196.9
+  - 113.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_251
+  kind: lamp
+  position:
+  - 196.9
+  - 141.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_252
+  kind: lamp
+  position:
+  - 196.9
+  - 169.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_161
+  kind: car
+  position:
+  - 194.65
+  - 86.0
+  - 0.1
+  size:
+  - 4.65
+  - 1.75
+  - 1.63
+  yaw_deg: 270.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_162
+  kind: car
+  position:
+  - 194.65
+  - 98.52
+  - 0.1
+  size:
+  - 4.38
+  - 1.76
+  - 1.57
+  yaw_deg: 270.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_163
+  kind: car
+  position:
+  - 194.65
+  - 117.91
+  - 0.1
+  size:
+  - 4.26
+  - 1.77
+  - 1.68
+  yaw_deg: 270.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_164
+  kind: car
+  position:
+  - 194.65
+  - 166.23
+  - 0.1
+  size:
+  - 4.49
+  - 1.81
+  - 1.7
+  yaw_deg: 270.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_165
+  kind: car
+  position:
+  - 194.65
+  - 172.53
+  - 0.1
+  size:
+  - 4.39
+  - 1.88
+  - 1.58
+  yaw_deg: 270.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: road_40
+  kind: road
+  position:
+  - 190.0
+  - 223.0
+  - 0.0
+  size:
+  - 54.0
+  - 12.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 5.0
+  crossings: true
+- id: street_trees_79
+  kind: forest
+  position:
+  - 181.3
+  - 223.0
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 7.37
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_253
+  kind: lamp
+  position:
+  - 183.1
+  - 204.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_254
+  kind: lamp
+  position:
+  - 183.1
+  - 232.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_166
+  kind: car
+  position:
+  - 185.35
+  - 218.14
+  - 0.1
+  size:
+  - 4.67
+  - 1.8
+  - 1.4
+  yaw_deg: 90.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: car_167
+  kind: car
+  position:
+  - 185.35
+  - 225.35
+  - 0.1
+  size:
+  - 4.48
+  - 1.81
+  - 1.63
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: street_trees_80
+  kind: forest
+  position:
+  - 198.7
+  - 223.0
+  - 0.26
+  size:
+  - 42.0
+  - 1.2
+  - 8.49
+  yaw_deg: 90.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 4
+  coarse: 1.0
+  margin: 0.0
+- id: lamp_255
+  kind: lamp
+  position:
+  - 196.9
+  - 204.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_256
+  kind: lamp
+  position:
+  - 196.9
+  - 232.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_168
+  kind: car
+  position:
+  - 194.65
+  - 224.99
+  - 0.1
+  size:
+  - 4.83
+  - 1.89
+  - 1.43
+  yaw_deg: 270.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: car_169
+  kind: car
+  position:
+  - 194.65
+  - 238.38
+  - 0.1
+  size:
+  - 4.51
+  - 1.77
+  - 1.42
+  yaw_deg: 270.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: junction_1
+  kind: patch
+  position:
+  - -190.0
+  - -190.0
+  - 0.0
+  size:
+  - 12.0
+  - 12.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: junction_2
+  kind: patch
+  position:
+  - -190.0
+  - -66.0
+  - 0.0
+  size:
+  - 12.0
+  - 22.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: junction_3
+  kind: patch
+  position:
+  - -190.0
+  - 66.0
+  - 0.0
+  size:
+  - 12.0
+  - 22.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: junction_4
+  kind: patch
+  position:
+  - -190.0
+  - 190.0
+  - 0.0
+  size:
+  - 12.0
+  - 12.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: junction_5
+  kind: patch
+  position:
+  - -66.0
+  - -190.0
+  - 0.0
+  size:
+  - 22.0
+  - 12.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: junction_6
+  kind: patch
+  position:
+  - -66.0
+  - -66.0
+  - 0.0
+  size:
+  - 22.0
+  - 22.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: junction_7
+  kind: patch
+  position:
+  - -66.0
+  - 66.0
+  - 0.0
+  size:
+  - 22.0
+  - 22.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: junction_8
+  kind: patch
+  position:
+  - -66.0
+  - 190.0
+  - 0.0
+  size:
+  - 22.0
+  - 12.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: junction_9
+  kind: patch
+  position:
+  - 66.0
+  - -190.0
+  - 0.0
+  size:
+  - 22.0
+  - 12.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: junction_10
+  kind: patch
+  position:
+  - 66.0
+  - -66.0
+  - 0.0
+  size:
+  - 22.0
+  - 22.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: junction_11
+  kind: patch
+  position:
+  - 66.0
+  - 66.0
+  - 0.0
+  size:
+  - 22.0
+  - 22.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: junction_12
+  kind: patch
+  position:
+  - 66.0
+  - 190.0
+  - 0.0
+  size:
+  - 22.0
+  - 12.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: junction_13
+  kind: patch
+  position:
+  - 190.0
+  - -190.0
+  - 0.0
+  size:
+  - 12.0
+  - 12.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: junction_14
+  kind: patch
+  position:
+  - 190.0
+  - -66.0
+  - 0.0
+  size:
+  - 12.0
+  - 22.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: junction_15
+  kind: patch
+  position:
+  - 190.0
+  - 66.0
+  - 0.0
+  size:
+  - 12.0
+  - 22.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: junction_16
+  kind: patch
+  position:
+  - 190.0
+  - 190.0
+  - 0.0
+  size:
+  - 12.0
+  - 12.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: building_1
+  kind: building
+  position:
+  - -237.24
+  - -225.5
+  - 0.0
+  size:
+  - 18.52
+  - 26.0
+  - 96.0
+  yaw_deg: 0.0
+  color:
+  - 0.4
+  - 0.46
+  - 0.5
+  style: glass
+- id: building_2
+  kind: building
+  position:
+  - -214.24
+  - -225.5
+  - 0.0
+  size:
+  - 19.48
+  - 26.0
+  - 96.0
+  yaw_deg: 0.0
+  color:
+  - 0.8
+  - 0.78
+  - 0.7
+  style: office
+- id: building_3
+  kind: building
+  position:
+  - -225.5
+  - -164.99
+  - 0.0
+  size:
+  - 26.0
+  - 21.01
+  - 68.0
+  yaw_deg: 0.0
+  color:
+  - 0.4
+  - 0.46
+  - 0.5
+  style: glass
+- id: building_4
+  kind: building
+  position:
+  - -225.5
+  - -143.52
+  - 0.0
+  size:
+  - 26.0
+  - 13.93
+  - 68.0
+  yaw_deg: 0.0
+  color:
+  - 0.55
+  - 0.35
+  - 0.28
+  style: office
+- id: building_5
+  kind: building
+  position:
+  - -225.5
+  - -121.62
+  - 0.0
+  size:
+  - 26.0
+  - 21.89
+  - 56.0
+  yaw_deg: 0.0
+  color:
+  - 0.4
+  - 0.46
+  - 0.5
+  style: glass
+- id: building_6
+  kind: building
+  position:
+  - -225.5
+  - -96.09
+  - 0.0
+  size:
+  - 26.0
+  - 21.17
+  - 44.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.38
+  - 0.4
+  style: glass
+- id: building_7
+  kind: building
+  position:
+  - -225.5
+  - -38.29
+  - 0.0
+  size:
+  - 26.0
+  - 16.42
+  - 56.0
+  yaw_deg: 0.0
+  color:
+  - 0.36
+  - 0.44
+  - 0.5
+  style: glass
+- id: building_8
+  kind: building
+  position:
+  - -225.5
+  - -18.23
+  - 0.0
+  size:
+  - 26.0
+  - 15.7
+  - 44.0
+  yaw_deg: 0.0
+  color:
+  - 0.4
+  - 0.46
+  - 0.5
+  style: glass
+- id: building_9
+  kind: building
+  position:
+  - -225.5
+  - 0.01
+  - 0.0
+  size:
+  - 26.0
+  - 12.78
+  - 68.0
+  yaw_deg: 0.0
+  color:
+  - 0.78
+  - 0.74
+  - 0.66
+  style: office
+- id: building_10
+  kind: building
+  position:
+  - -225.5
+  - 20.57
+  - 0.0
+  size:
+  - 26.0
+  - 20.34
+  - 96.0
+  yaw_deg: 0.0
+  color:
+  - 0.24
+  - 0.34
+  - 0.46
+  style: glass
+- id: building_11
+  kind: building
+  position:
+  - -225.5
+  - 40.62
+  - 0.0
+  size:
+  - 26.0
+  - 11.76
+  - 84.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.38
+  - 0.4
+  style: glass
+- id: building_12
+  kind: building
+  position:
+  - -225.5
+  - 96.56
+  - 0.0
+  size:
+  - 26.0
+  - 22.12
+  - 96.0
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.5
+  - 0.42
+  style: office
+- id: building_13
+  kind: building
+  position:
+  - -225.5
+  - 122.72
+  - 0.0
+  size:
+  - 26.0
+  - 22.19
+  - 84.0
+  yaw_deg: 0.0
+  color:
+  - 0.26
+  - 0.4
+  - 0.46
+  style: tower
+- id: building_14
+  kind: building
+  position:
+  - -225.5
+  - 143.85
+  - 0.0
+  size:
+  - 26.0
+  - 12.07
+  - 56.0
+  yaw_deg: 0.0
+  color:
+  - 0.26
+  - 0.4
+  - 0.46
+  style: tower
+- id: building_15
+  kind: building
+  position:
+  - -225.5
+  - 164.69
+  - 0.0
+  size:
+  - 26.0
+  - 21.61
+  - 84.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.38
+  - 0.4
+  style: glass
+- id: building_16
+  kind: building
+  position:
+  - -233.64
+  - 225.5
+  - 0.0
+  size:
+  - 25.73
+  - 26.0
+  - 56.0
+  yaw_deg: 0.0
+  color:
+  - 0.5
+  - 0.42
+  - 0.38
+  style: office
+- id: building_17
+  kind: building
+  position:
+  - -210.64
+  - 225.5
+  - 0.0
+  size:
+  - 12.27
+  - 26.0
+  - 68.0
+  yaw_deg: 0.0
+  color:
+  - 0.4
+  - 0.46
+  - 0.5
+  style: tower
+- id: building_18
+  kind: building
+  position:
+  - -164.17
+  - -225.5
+  - 0.0
+  size:
+  - 22.66
+  - 26.0
+  - 68.0
+  yaw_deg: 0.0
+  color:
+  - 0.26
+  - 0.4
+  - 0.46
+  style: glass
+- id: building_19
+  kind: building
+  position:
+  - -137.03
+  - -225.5
+  - 0.0
+  size:
+  - 23.61
+  - 26.0
+  - 84.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.38
+  - 0.4
+  style: tower
+- id: building_20
+  kind: building
+  position:
+  - -109.96
+  - -225.5
+  - 0.0
+  size:
+  - 22.54
+  - 26.0
+  - 96.0
+  yaw_deg: 0.0
+  color:
+  - 0.5
+  - 0.42
+  - 0.38
+  style: office
+- id: building_21
+  kind: building
+  position:
+  - -90.09
+  - -225.5
+  - 0.0
+  size:
+  - 9.19
+  - 26.0
+  - 96.0
+  yaw_deg: 0.0
+  color:
+  - 0.36
+  - 0.44
+  - 0.5
+  style: glass
+- id: forecourt_1
+  kind: patch
+  position:
+  - -154.75
+  - -130.5
+  - 0.0
+  size:
+  - 46.5
+  - 95.0
+  - 0.15
+  yaw_deg: 0.0
+  color:
+  - 0.64
+  - 0.63
+  - 0.6
+  surface: paving
+- id: tower_1
+  kind: building
+  position:
+  - -154.75
+  - -130.5
+  - 0.15
+  size:
+  - 34.5
+  - 44.0
+  - 168.0
+  yaw_deg: 0.0
+  color:
+  - 0.26
+  - 0.4
+  - 0.46
+  style: tower
+  podium: false
+- id: plot_trees_1
+  kind: forest
+  position:
+  - -173.0
+  - -130.5
+  - 0.15
+  size:
+  - 5.0
+  - 81.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_2
+  kind: forest
+  position:
+  - -154.75
+  - -173.0
+  - 0.15
+  size:
+  - 18.5
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_3
+  kind: forest
+  position:
+  - -136.5
+  - -130.5
+  - 0.15
+  size:
+  - 5.0
+  - 81.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_4
+  kind: forest
+  position:
+  - -154.75
+  - -88.0
+  - 0.15
+  size:
+  - 18.5
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: forecourt_2
+  kind: patch
+  position:
+  - -106.25
+  - -130.5
+  - 0.0
+  size:
+  - 46.5
+  - 95.0
+  - 0.15
+  yaw_deg: 0.0
+  color:
+  - 0.64
+  - 0.63
+  - 0.6
+  surface: paving
+- id: tower_2
+  kind: building
+  position:
+  - -106.25
+  - -130.5
+  - 0.15
+  size:
+  - 34.5
+  - 40.0
+  - 125.91
+  yaw_deg: 0.0
+  color:
+  - 0.26
+  - 0.4
+  - 0.46
+  style: tower
+  podium: false
+- id: plot_trees_5
+  kind: forest
+  position:
+  - -124.5
+  - -130.5
+  - 0.15
+  size:
+  - 5.0
+  - 81.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_6
+  kind: forest
+  position:
+  - -106.25
+  - -173.0
+  - 0.15
+  size:
+  - 18.5
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_7
+  kind: forest
+  position:
+  - -88.0
+  - -130.5
+  - 0.15
+  size:
+  - 5.0
+  - 81.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_8
+  kind: forest
+  position:
+  - -106.25
+  - -88.0
+  - 0.15
+  size:
+  - 18.5
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: forecourt_3
+  kind: patch
+  position:
+  - -154.75
+  - 0.0
+  - 0.0
+  size:
+  - 46.5
+  - 98.0
+  - 0.15
+  yaw_deg: 0.0
+  color:
+  - 0.64
+  - 0.63
+  - 0.6
+  surface: paving
+- id: tower_3
+  kind: building
+  position:
+  - -154.75
+  - 0.0
+  - 0.15
+  size:
+  - 34.5
+  - 44.0
+  - 120.0
+  yaw_deg: 0.0
+  color:
+  - 0.26
+  - 0.4
+  - 0.46
+  style: tower
+  podium: false
+- id: plot_trees_9
+  kind: forest
+  position:
+  - -173.0
+  - 0.0
+  - 0.15
+  size:
+  - 5.0
+  - 84.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_10
+  kind: forest
+  position:
+  - -154.75
+  - -44.0
+  - 0.15
+  size:
+  - 18.5
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_11
+  kind: forest
+  position:
+  - -136.5
+  - 0.0
+  - 0.15
+  size:
+  - 5.0
+  - 84.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_12
+  kind: forest
+  position:
+  - -154.75
+  - 44.0
+  - 0.15
+  size:
+  - 18.5
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: forecourt_4
+  kind: patch
+  position:
+  - -106.25
+  - 0.0
+  - 0.0
+  size:
+  - 46.5
+  - 98.0
+  - 0.15
+  yaw_deg: 0.0
+  color:
+  - 0.64
+  - 0.63
+  - 0.6
+  surface: paving
+- id: tower_4
+  kind: building
+  position:
+  - -106.25
+  - 0.0
+  - 0.15
+  size:
+  - 34.5
+  - 40.0
+  - 66.38
+  yaw_deg: 0.0
+  color:
+  - 0.26
+  - 0.4
+  - 0.46
+  style: tower
+  podium: false
+- id: plot_trees_13
+  kind: forest
+  position:
+  - -124.5
+  - 0.0
+  - 0.15
+  size:
+  - 5.0
+  - 84.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_14
+  kind: forest
+  position:
+  - -106.25
+  - -44.0
+  - 0.15
+  size:
+  - 18.5
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_15
+  kind: forest
+  position:
+  - -88.0
+  - 0.0
+  - 0.15
+  size:
+  - 5.0
+  - 84.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_16
+  kind: forest
+  position:
+  - -106.25
+  - 44.0
+  - 0.15
+  size:
+  - 18.5
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: forecourt_5
+  kind: patch
+  position:
+  - -130.5
+  - 130.5
+  - 0.0
+  size:
+  - 95.0
+  - 95.0
+  - 0.15
+  yaw_deg: 0.0
+  color:
+  - 0.64
+  - 0.63
+  - 0.6
+  surface: paving
+- id: tower_5
+  kind: building
+  position:
+  - -130.5
+  - 130.5
+  - 0.15
+  size:
+  - 47.15
+  - 40.57
+  - 236.0
+  yaw_deg: 0.0
+  color:
+  - 0.4
+  - 0.46
+  - 0.5
+  style: tower
+- id: plot_trees_17
+  kind: forest
+  position:
+  - -173.0
+  - 130.5
+  - 0.15
+  size:
+  - 5.0
+  - 81.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_18
+  kind: forest
+  position:
+  - -130.5
+  - 88.0
+  - 0.15
+  size:
+  - 67.0
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 8
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_19
+  kind: forest
+  position:
+  - -88.0
+  - 130.5
+  - 0.15
+  size:
+  - 5.0
+  - 81.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_20
+  kind: forest
+  position:
+  - -130.5
+  - 173.0
+  - 0.15
+  size:
+  - 67.0
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 8
+  coarse: 1.0
+  margin: 1.0
+- id: building_22
+  kind: building
+  position:
+  - -165.84
+  - 225.5
+  - 0.0
+  size:
+  - 19.33
+  - 26.0
+  - 84.0
+  yaw_deg: 0.0
+  color:
+  - 0.24
+  - 0.34
+  - 0.46
+  style: glass
+- id: building_23
+  kind: building
+  position:
+  - -139.74
+  - 225.5
+  - 0.0
+  size:
+  - 24.85
+  - 26.0
+  - 84.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.38
+  - 0.4
+  style: glass
+- id: building_24
+  kind: building
+  position:
+  - -113.44
+  - 225.5
+  - 0.0
+  size:
+  - 19.75
+  - 26.0
+  - 56.0
+  yaw_deg: 0.0
+  color:
+  - 0.26
+  - 0.4
+  - 0.46
+  style: glass
+- id: building_25
+  kind: building
+  position:
+  - -92.53
+  - 225.5
+  - 0.0
+  size:
+  - 14.07
+  - 26.0
+  - 44.0
+  yaw_deg: 0.0
+  color:
+  - 0.5
+  - 0.42
+  - 0.38
+  style: office
+- id: building_26
+  kind: building
+  position:
+  - -38.27
+  - -225.5
+  - 0.0
+  size:
+  - 16.47
+  - 26.0
+  - 56.0
+  yaw_deg: 0.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+  style: office
+- id: building_27
+  kind: building
+  position:
+  - -15.41
+  - -225.5
+  - 0.0
+  size:
+  - 21.25
+  - 26.0
+  - 84.0
+  yaw_deg: 0.0
+  color:
+  - 0.26
+  - 0.4
+  - 0.46
+  style: tower
+- id: building_28
+  kind: building
+  position:
+  - 8.15
+  - -225.5
+  - 0.0
+  size:
+  - 17.86
+  - 26.0
+  - 56.0
+  yaw_deg: 0.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+  style: office
+- id: building_29
+  kind: building
+  position:
+  - 33.79
+  - -225.5
+  - 0.0
+  size:
+  - 25.42
+  - 26.0
+  - 84.0
+  yaw_deg: 0.0
+  color:
+  - 0.24
+  - 0.34
+  - 0.46
+  style: glass
+- id: forecourt_6
+  kind: patch
+  position:
+  - -25.0
+  - -130.5
+  - 0.0
+  size:
+  - 48.0
+  - 95.0
+  - 0.15
+  yaw_deg: 0.0
+  color:
+  - 0.64
+  - 0.63
+  - 0.6
+  surface: paving
+- id: tower_6
+  kind: building
+  position:
+  - -25.0
+  - -130.5
+  - 0.15
+  size:
+  - 36.0
+  - 44.0
+  - 132.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.42
+  - 0.52
+  style: tower
+  podium: false
+- id: plot_trees_21
+  kind: forest
+  position:
+  - -44.0
+  - -130.5
+  - 0.15
+  size:
+  - 5.0
+  - 81.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_22
+  kind: forest
+  position:
+  - -25.0
+  - -173.0
+  - 0.15
+  size:
+  - 20.0
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_23
+  kind: forest
+  position:
+  - -6.0
+  - -130.5
+  - 0.15
+  size:
+  - 5.0
+  - 81.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_24
+  kind: forest
+  position:
+  - -25.0
+  - -88.0
+  - 0.15
+  size:
+  - 20.0
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: forecourt_7
+  kind: patch
+  position:
+  - 25.0
+  - -130.5
+  - 0.0
+  size:
+  - 48.0
+  - 95.0
+  - 0.15
+  yaw_deg: 0.0
+  color:
+  - 0.64
+  - 0.63
+  - 0.6
+  surface: paving
+- id: tower_7
+  kind: building
+  position:
+  - 25.0
+  - -130.5
+  - 0.15
+  size:
+  - 36.0
+  - 40.0
+  - 102.98
+  yaw_deg: 0.0
+  color:
+  - 0.24
+  - 0.34
+  - 0.46
+  style: tower
+  podium: false
+- id: plot_trees_25
+  kind: forest
+  position:
+  - 6.0
+  - -130.5
+  - 0.15
+  size:
+  - 5.0
+  - 81.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_26
+  kind: forest
+  position:
+  - 25.0
+  - -173.0
+  - 0.15
+  size:
+  - 20.0
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_27
+  kind: forest
+  position:
+  - 44.0
+  - -130.5
+  - 0.15
+  size:
+  - 5.0
+  - 81.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_28
+  kind: forest
+  position:
+  - 25.0
+  - -88.0
+  - 0.15
+  size:
+  - 20.0
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: plaza_1
+  kind: patch
+  position:
+  - 0.0
+  - 0.0
+  - 0.0
+  size:
+  - 100.0
+  - 100.0
+  - 0.18
+  yaw_deg: 0.0
+  color:
+  - 0.66
+  - 0.65
+  - 0.62
+  surface: paving
+- id: lawn_1
+  kind: patch
+  position:
+  - -29.0
+  - -29.0
+  - 0.0
+  size:
+  - 30.0
+  - 30.0
+  - 0.3
+  yaw_deg: 0.0
+  color:
+  - 0.36
+  - 0.46
+  - 0.24
+- id: plaza_trees_1
+  kind: forest
+  position:
+  - -29.0
+  - -29.0
+  - 0.3
+  size:
+  - 27.0
+  - 27.0
+  - 10.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 7
+  coarse: 1.0
+- id: lawn_2
+  kind: patch
+  position:
+  - -29.0
+  - 29.0
+  - 0.0
+  size:
+  - 30.0
+  - 30.0
+  - 0.3
+  yaw_deg: 0.0
+  color:
+  - 0.36
+  - 0.46
+  - 0.24
+- id: plaza_trees_2
+  kind: forest
+  position:
+  - -29.0
+  - 29.0
+  - 0.3
+  size:
+  - 27.0
+  - 27.0
+  - 10.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 7
+  coarse: 1.0
+- id: lawn_3
+  kind: patch
+  position:
+  - 29.0
+  - -29.0
+  - 0.0
+  size:
+  - 30.0
+  - 30.0
+  - 0.3
+  yaw_deg: 0.0
+  color:
+  - 0.36
+  - 0.46
+  - 0.24
+- id: plaza_trees_3
+  kind: forest
+  position:
+  - 29.0
+  - -29.0
+  - 0.3
+  size:
+  - 27.0
+  - 27.0
+  - 10.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 7
+  coarse: 1.0
+- id: lawn_4
+  kind: patch
+  position:
+  - 29.0
+  - 29.0
+  - 0.0
+  size:
+  - 30.0
+  - 30.0
+  - 0.3
+  yaw_deg: 0.0
+  color:
+  - 0.36
+  - 0.46
+  - 0.24
+- id: plaza_trees_4
+  kind: forest
+  position:
+  - 29.0
+  - 29.0
+  - 0.3
+  size:
+  - 27.0
+  - 27.0
+  - 10.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 7
+  coarse: 1.0
+- id: dais_1
+  kind: cylinder
+  position:
+  - 0.0
+  - 0.0
+  - 0.18
+  size:
+  - 18.0
+  - 18.0
+  - 0.5
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.57
+  surface: paving
+- id: sculpture_1
+  kind: sculpture
+  position:
+  - 0.0
+  - 0.0
+  - 0.68
+  size:
+  - 8.0
+  - 8.0
+  - 14.0
+  yaw_deg: 0.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+  style: rings
+- id: fountain_1
+  kind: fountain
+  position:
+  - 0.0
+  - -30.0
+  - 0.18
+  size:
+  - 11.0
+  - 11.0
+  - 4.0
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.57
+- id: fountain_2
+  kind: fountain
+  position:
+  - 0.0
+  - 30.0
+  - 0.18
+  size:
+  - 11.0
+  - 11.0
+  - 4.0
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.57
+- id: lamp_257
+  kind: lamp
+  position:
+  - 20.0
+  - 0.0
+  - 0.18
+  size:
+  - 0.4
+  - 0.4
+  - 6.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_258
+  kind: lamp
+  position:
+  - 14.14
+  - 14.14
+  - 0.18
+  size:
+  - 0.4
+  - 0.4
+  - 6.5
+  yaw_deg: 225.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_259
+  kind: lamp
+  position:
+  - 0.0
+  - 20.0
+  - 0.18
+  size:
+  - 0.4
+  - 0.4
+  - 6.5
+  yaw_deg: 270.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_260
+  kind: lamp
+  position:
+  - -14.14
+  - 14.14
+  - 0.18
+  size:
+  - 0.4
+  - 0.4
+  - 6.5
+  yaw_deg: 315.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_261
+  kind: lamp
+  position:
+  - -20.0
+  - 0.0
+  - 0.18
+  size:
+  - 0.4
+  - 0.4
+  - 6.5
+  yaw_deg: 360.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_262
+  kind: lamp
+  position:
+  - -14.14
+  - -14.14
+  - 0.18
+  size:
+  - 0.4
+  - 0.4
+  - 6.5
+  yaw_deg: 405.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_263
+  kind: lamp
+  position:
+  - -0.0
+  - -20.0
+  - 0.18
+  size:
+  - 0.4
+  - 0.4
+  - 6.5
+  yaw_deg: 450.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_264
+  kind: lamp
+  position:
+  - 14.14
+  - -14.14
+  - 0.18
+  size:
+  - 0.4
+  - 0.4
+  - 6.5
+  yaw_deg: 495.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: forecourt_8
+  kind: patch
+  position:
+  - -25.0
+  - 130.5
+  - 0.0
+  size:
+  - 48.0
+  - 95.0
+  - 0.15
+  yaw_deg: 0.0
+  color:
+  - 0.64
+  - 0.63
+  - 0.6
+  surface: paving
+- id: tower_8
+  kind: building
+  position:
+  - -25.0
+  - 130.5
+  - 0.15
+  size:
+  - 36.0
+  - 44.0
+  - 150.0
+  yaw_deg: 0.0
+  color:
+  - 0.24
+  - 0.34
+  - 0.46
+  style: tower
+  podium: false
+- id: plot_trees_29
+  kind: forest
+  position:
+  - -44.0
+  - 130.5
+  - 0.15
+  size:
+  - 5.0
+  - 81.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_30
+  kind: forest
+  position:
+  - -25.0
+  - 88.0
+  - 0.15
+  size:
+  - 20.0
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_31
+  kind: forest
+  position:
+  - -6.0
+  - 130.5
+  - 0.15
+  size:
+  - 5.0
+  - 81.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_32
+  kind: forest
+  position:
+  - -25.0
+  - 173.0
+  - 0.15
+  size:
+  - 20.0
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: forecourt_9
+  kind: patch
+  position:
+  - 25.0
+  - 130.5
+  - 0.0
+  size:
+  - 48.0
+  - 95.0
+  - 0.15
+  yaw_deg: 0.0
+  color:
+  - 0.64
+  - 0.63
+  - 0.6
+  surface: paving
+- id: tower_9
+  kind: building
+  position:
+  - 25.0
+  - 130.5
+  - 0.15
+  size:
+  - 36.0
+  - 40.0
+  - 84.89
+  yaw_deg: 0.0
+  color:
+  - 0.4
+  - 0.46
+  - 0.5
+  style: tower
+  podium: false
+- id: plot_trees_33
+  kind: forest
+  position:
+  - 6.0
+  - 130.5
+  - 0.15
+  size:
+  - 5.0
+  - 81.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_34
+  kind: forest
+  position:
+  - 25.0
+  - 88.0
+  - 0.15
+  size:
+  - 20.0
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_35
+  kind: forest
+  position:
+  - 44.0
+  - 130.5
+  - 0.15
+  size:
+  - 5.0
+  - 81.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_36
+  kind: forest
+  position:
+  - 25.0
+  - 173.0
+  - 0.15
+  size:
+  - 20.0
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: building_30
+  kind: building
+  position:
+  - -34.29
+  - 225.5
+  - 0.0
+  size:
+  - 24.42
+  - 26.0
+  - 56.0
+  yaw_deg: 0.0
+  color:
+  - 0.24
+  - 0.34
+  - 0.46
+  style: glass
+- id: building_31
+  kind: building
+  position:
+  - -10.28
+  - 225.5
+  - 0.0
+  size:
+  - 15.6
+  - 26.0
+  - 56.0
+  yaw_deg: 0.0
+  color:
+  - 0.26
+  - 0.4
+  - 0.46
+  style: glass
+- id: building_32
+  kind: building
+  position:
+  - 11.24
+  - 225.5
+  - 0.0
+  size:
+  - 19.44
+  - 26.0
+  - 84.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.38
+  - 0.4
+  style: glass
+- id: building_33
+  kind: building
+  position:
+  - 35.73
+  - 225.5
+  - 0.0
+  size:
+  - 21.54
+  - 26.0
+  - 44.0
+  yaw_deg: 0.0
+  color:
+  - 0.36
+  - 0.44
+  - 0.5
+  style: glass
+- id: building_34
+  kind: building
+  position:
+  - 95.39
+  - -225.5
+  - 0.0
+  size:
+  - 19.77
+  - 26.0
+  - 96.0
+  yaw_deg: 0.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.68
+  style: office
+- id: building_35
+  kind: building
+  position:
+  - 118.78
+  - -225.5
+  - 0.0
+  size:
+  - 19.01
+  - 26.0
+  - 44.0
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.5
+  - 0.42
+  style: office
+- id: building_36
+  kind: building
+  position:
+  - 143.55
+  - -225.5
+  - 0.0
+  size:
+  - 22.55
+  - 26.0
+  - 96.0
+  yaw_deg: 0.0
+  color:
+  - 0.26
+  - 0.4
+  - 0.46
+  style: glass
+- id: building_37
+  kind: building
+  position:
+  - 167.16
+  - -225.5
+  - 0.0
+  size:
+  - 16.67
+  - 26.0
+  - 44.0
+  yaw_deg: 0.0
+  color:
+  - 0.24
+  - 0.34
+  - 0.46
+  style: glass
+- id: forecourt_10
+  kind: patch
+  position:
+  - 130.5
+  - -130.5
+  - 0.0
+  size:
+  - 95.0
+  - 95.0
+  - 0.15
+  yaw_deg: 0.0
+  color:
+  - 0.64
+  - 0.63
+  - 0.6
+  surface: paving
+- id: tower_10
+  kind: building
+  position:
+  - 130.5
+  - -130.5
+  - 0.15
+  size:
+  - 41.69
+  - 47.4
+  - 210.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.38
+  - 0.4
+  style: tower
+- id: plot_trees_37
+  kind: forest
+  position:
+  - 88.0
+  - -130.5
+  - 0.15
+  size:
+  - 5.0
+  - 81.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_38
+  kind: forest
+  position:
+  - 130.5
+  - -173.0
+  - 0.15
+  size:
+  - 67.0
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 8
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_39
+  kind: forest
+  position:
+  - 173.0
+  - -130.5
+  - 0.15
+  size:
+  - 5.0
+  - 81.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_40
+  kind: forest
+  position:
+  - 130.5
+  - -88.0
+  - 0.15
+  size:
+  - 67.0
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 8
+  coarse: 1.0
+  margin: 1.0
+- id: forecourt_11
+  kind: patch
+  position:
+  - 106.25
+  - 0.0
+  - 0.0
+  size:
+  - 46.5
+  - 98.0
+  - 0.15
+  yaw_deg: 0.0
+  color:
+  - 0.64
+  - 0.63
+  - 0.6
+  surface: paving
+- id: tower_11
+  kind: building
+  position:
+  - 106.25
+  - 0.0
+  - 0.15
+  size:
+  - 34.5
+  - 44.0
+  - 185.0
+  yaw_deg: 0.0
+  color:
+  - 0.24
+  - 0.34
+  - 0.46
+  style: tower
+  podium: false
+- id: plot_trees_41
+  kind: forest
+  position:
+  - 88.0
+  - 0.0
+  - 0.15
+  size:
+  - 5.0
+  - 84.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_42
+  kind: forest
+  position:
+  - 106.25
+  - -44.0
+  - 0.15
+  size:
+  - 18.5
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_43
+  kind: forest
+  position:
+  - 124.5
+  - 0.0
+  - 0.15
+  size:
+  - 5.0
+  - 84.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_44
+  kind: forest
+  position:
+  - 106.25
+  - 44.0
+  - 0.15
+  size:
+  - 18.5
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: forecourt_12
+  kind: patch
+  position:
+  - 154.75
+  - 0.0
+  - 0.0
+  size:
+  - 46.5
+  - 98.0
+  - 0.15
+  yaw_deg: 0.0
+  color:
+  - 0.64
+  - 0.63
+  - 0.6
+  surface: paving
+- id: tower_12
+  kind: building
+  position:
+  - 154.75
+  - 0.0
+  - 0.15
+  size:
+  - 34.5
+  - 40.0
+  - 128.97
+  yaw_deg: 0.0
+  color:
+  - 0.26
+  - 0.4
+  - 0.46
+  style: tower
+  podium: false
+- id: plot_trees_45
+  kind: forest
+  position:
+  - 136.5
+  - 0.0
+  - 0.15
+  size:
+  - 5.0
+  - 84.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_46
+  kind: forest
+  position:
+  - 154.75
+  - -44.0
+  - 0.15
+  size:
+  - 18.5
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_47
+  kind: forest
+  position:
+  - 173.0
+  - 0.0
+  - 0.15
+  size:
+  - 5.0
+  - 84.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_48
+  kind: forest
+  position:
+  - 154.75
+  - 44.0
+  - 0.15
+  size:
+  - 18.5
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 2
+  coarse: 1.0
+  margin: 1.0
+- id: forecourt_13
+  kind: patch
+  position:
+  - 130.5
+  - 130.5
+  - 0.0
+  size:
+  - 95.0
+  - 95.0
+  - 0.15
+  yaw_deg: 0.0
+  color:
+  - 0.64
+  - 0.63
+  - 0.6
+  surface: paving
+- id: tower_13
+  kind: building
+  position:
+  - 130.5
+  - 130.5
+  - 0.15
+  size:
+  - 50.17
+  - 46.67
+  - 300.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.42
+  - 0.52
+  style: tower
+- id: plot_trees_49
+  kind: forest
+  position:
+  - 88.0
+  - 130.5
+  - 0.15
+  size:
+  - 5.0
+  - 81.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_50
+  kind: forest
+  position:
+  - 130.5
+  - 88.0
+  - 0.15
+  size:
+  - 67.0
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 8
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_51
+  kind: forest
+  position:
+  - 173.0
+  - 130.5
+  - 0.15
+  size:
+  - 5.0
+  - 81.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 10
+  coarse: 1.0
+  margin: 1.0
+- id: plot_trees_52
+  kind: forest
+  position:
+  - 130.5
+  - 173.0
+  - 0.15
+  size:
+  - 67.0
+  - 5.0
+  - 7.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 8
+  coarse: 1.0
+  margin: 1.0
+- id: building_38
+  kind: building
+  position:
+  - 91.96
+  - 225.5
+  - 0.0
+  size:
+  - 12.91
+  - 26.0
+  - 56.0
+  yaw_deg: 0.0
+  color:
+  - 0.55
+  - 0.35
+  - 0.28
+  style: office
+- id: building_39
+  kind: building
+  position:
+  - 111.02
+  - 225.5
+  - 0.0
+  size:
+  - 17.22
+  - 26.0
+  - 56.0
+  yaw_deg: 0.0
+  color:
+  - 0.36
+  - 0.44
+  - 0.5
+  style: glass
+- id: building_40
+  kind: building
+  position:
+  - 130.68
+  - 225.5
+  - 0.0
+  size:
+  - 14.09
+  - 26.0
+  - 44.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.42
+  - 0.52
+  style: glass
+- id: building_41
+  kind: building
+  position:
+  - 151.07
+  - 225.5
+  - 0.0
+  size:
+  - 18.69
+  - 26.0
+  - 68.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.38
+  - 0.4
+  style: glass
+- id: building_42
+  kind: building
+  position:
+  - 169.96
+  - 225.5
+  - 0.0
+  size:
+  - 11.09
+  - 26.0
+  - 96.0
+  yaw_deg: 0.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+  style: office
+- id: building_43
+  kind: building
+  position:
+  - 212.85
+  - -225.5
+  - 0.0
+  size:
+  - 16.7
+  - 26.0
+  - 44.0
+  yaw_deg: 0.0
+  color:
+  - 0.24
+  - 0.34
+  - 0.46
+  style: glass
+- id: building_44
+  kind: building
+  position:
+  - 235.85
+  - -225.5
+  - 0.0
+  size:
+  - 21.3
+  - 26.0
+  - 96.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.42
+  - 0.52
+  style: glass
+- id: building_45
+  kind: building
+  position:
+  - 225.5
+  - -163.54
+  - 0.0
+  size:
+  - 26.0
+  - 23.92
+  - 68.0
+  yaw_deg: 0.0
+  color:
+  - 0.24
+  - 0.34
+  - 0.46
+  style: glass
+- id: building_46
+  kind: building
+  position:
+  - 225.5
+  - -138.85
+  - 0.0
+  size:
+  - 26.0
+  - 17.47
+  - 84.0
+  yaw_deg: 0.0
+  color:
+  - 0.36
+  - 0.44
+  - 0.5
+  style: glass
+- id: building_47
+  kind: building
+  position:
+  - 225.5
+  - -113.67
+  - 0.0
+  size:
+  - 26.0
+  - 24.9
+  - 44.0
+  yaw_deg: 0.0
+  color:
+  - 0.26
+  - 0.4
+  - 0.46
+  style: tower
+- id: building_48
+  kind: building
+  position:
+  - 225.5
+  - -91.36
+  - 0.0
+  size:
+  - 26.0
+  - 11.72
+  - 84.0
+  yaw_deg: 0.0
+  color:
+  - 0.24
+  - 0.34
+  - 0.46
+  style: glass
+- id: building_49
+  kind: building
+  position:
+  - 225.5
+  - -34.07
+  - 0.0
+  size:
+  - 26.0
+  - 24.87
+  - 68.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.38
+  - 0.4
+  style: tower
+- id: building_50
+  kind: building
+  position:
+  - 225.5
+  - -8.32
+  - 0.0
+  size:
+  - 26.0
+  - 18.61
+  - 56.0
+  yaw_deg: 0.0
+  color:
+  - 0.26
+  - 0.4
+  - 0.46
+  style: tower
+- id: building_51
+  kind: building
+  position:
+  - 225.5
+  - 14.79
+  - 0.0
+  size:
+  - 26.0
+  - 19.61
+  - 84.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.42
+  - 0.52
+  style: glass
+- id: building_52
+  kind: building
+  position:
+  - 225.5
+  - 37.55
+  - 0.0
+  size:
+  - 26.0
+  - 17.91
+  - 44.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.38
+  - 0.4
+  style: glass
+- id: building_53
+  kind: building
+  position:
+  - 225.5
+  - 94.95
+  - 0.0
+  size:
+  - 26.0
+  - 18.89
+  - 96.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.42
+  - 0.52
+  style: tower
+- id: building_54
+  kind: building
+  position:
+  - 225.5
+  - 120.32
+  - 0.0
+  size:
+  - 26.0
+  - 23.86
+  - 44.0
+  yaw_deg: 0.0
+  color:
+  - 0.7
+  - 0.66
+  - 0.58
+  style: office
+- id: building_55
+  kind: building
+  position:
+  - 225.5
+  - 144.62
+  - 0.0
+  size:
+  - 26.0
+  - 16.73
+  - 68.0
+  yaw_deg: 0.0
+  color:
+  - 0.55
+  - 0.35
+  - 0.28
+  style: office
+- id: building_56
+  kind: building
+  position:
+  - 225.5
+  - 166.24
+  - 0.0
+  size:
+  - 26.0
+  - 18.51
+  - 96.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.38
+  - 0.4
+  style: glass
+- id: building_57
+  kind: building
+  position:
+  - 214.73
+  - 225.5
+  - 0.0
+  size:
+  - 20.46
+  - 26.0
+  - 96.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.38
+  - 0.4
+  style: glass
+- id: building_58
+  kind: building
+  position:
+  - 237.73
+  - 225.5
+  - 0.0
+  size:
+  - 17.54
+  - 26.0
+  - 56.0
+  yaw_deg: 0.0
+  color:
+  - 0.24
+  - 0.34
+  - 0.46
+  style: glass
+backdrop:
+  style: cbd
+  seed: 21
+budget:
+  wall: 5000000
+  lo: 1900000
+title: 中央商务区
+about: CBD：带绿化带的林荫大道，八个街坊的玻璃幕墙塔楼（最高 300 米，带裙房、退台、停机坪），中心是有雕塑和喷泉的绿地广场。500 米见方。

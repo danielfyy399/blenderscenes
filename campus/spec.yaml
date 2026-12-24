@@ -1,0 +1,3359 @@
+ground:
+  size:
+  - 560.0
+  - 460.0
+  color:
+  - 0.36
+  - 0.46
+  - 0.24
+  surface: grass
+sky:
+  color:
+  - 0.76
+  - 0.83
+  - 0.91
+  zenith:
+  - 0.4
+  - 0.57
+  - 0.83
+  strength: 0.6
+sun:
+  elevation_deg: 46.0
+  azimuth_deg: 30.0
+  strength: 2.0
+spawn:
+  position:
+  - 0.0
+  - -150.0
+  - 25.0
+  yaw_deg: 90.0
+objects:
+- id: road_1
+  kind: road
+  position:
+  - 0.0
+  - -195.0
+  - 0.0
+  size:
+  - 472.0
+  - 8.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 2.5
+- id: road_2
+  kind: road
+  position:
+  - -240.0
+  - 0.0
+  - 0.0
+  size:
+  - 382.0
+  - 8.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 2.5
+- id: junction_1
+  kind: patch
+  position:
+  - -240.0
+  - -195.0
+  - 0.0
+  size:
+  - 13.0
+  - 13.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: junction_2
+  kind: patch
+  position:
+  - 240.0
+  - -195.0
+  - 0.0
+  size:
+  - 13.0
+  - 13.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: road_3
+  kind: road
+  position:
+  - 0.0
+  - 195.0
+  - 0.0
+  size:
+  - 472.0
+  - 8.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 2.5
+- id: road_4
+  kind: road
+  position:
+  - 240.0
+  - 0.0
+  - 0.0
+  size:
+  - 382.0
+  - 8.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 2.5
+- id: junction_3
+  kind: patch
+  position:
+  - -240.0
+  - 195.0
+  - 0.0
+  size:
+  - 13.0
+  - 13.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: junction_4
+  kind: patch
+  position:
+  - 240.0
+  - 195.0
+  - 0.0
+  size:
+  - 13.0
+  - 13.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: avenue_1
+  kind: road
+  position:
+  - 0.0
+  - -112.5
+  - 0.0
+  size:
+  - 157.0
+  - 12.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 4.0
+  median: 2.0
+- id: gate_road_1
+  kind: road
+  position:
+  - 0.0
+  - -212.5
+  - 0.0
+  size:
+  - 27.0
+  - 12.0
+  - 0.1
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  sidewalk: 4.0
+- id: junction_5
+  kind: patch
+  position:
+  - 0.0
+  - -195.0
+  - 0.0
+  size:
+  - 12.0
+  - 8.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: avenue_trees_1
+  kind: forest
+  position:
+  - -11.5
+  - -112.0
+  - 0.26
+  size:
+  - 2.0
+  - 150.0
+  - 11.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 17
+  coarse: 1.0
+  margin: 0.0
+- id: gate_1
+  kind: box
+  position:
+  - -12.0
+  - -224.0
+  - 0.0
+  size:
+  - 6.0
+  - 3.0
+  - 7.0
+  yaw_deg: 0.0
+  color:
+  - 0.84
+  - 0.83
+  - 0.8
+- id: lamp_1
+  kind: lamp
+  position:
+  - -7.2
+  - -180.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.0
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_2
+  kind: lamp
+  position:
+  - -7.2
+  - -152.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.0
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_3
+  kind: lamp
+  position:
+  - -7.2
+  - -124.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.0
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_4
+  kind: lamp
+  position:
+  - -7.2
+  - -96.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.0
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_5
+  kind: lamp
+  position:
+  - -7.2
+  - -68.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.0
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_6
+  kind: lamp
+  position:
+  - -7.2
+  - -40.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.0
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: avenue_trees_2
+  kind: forest
+  position:
+  - 11.5
+  - -112.0
+  - 0.26
+  size:
+  - 2.0
+  - 150.0
+  - 11.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 17
+  coarse: 1.0
+  margin: 0.0
+- id: gate_2
+  kind: box
+  position:
+  - 12.0
+  - -224.0
+  - 0.0
+  size:
+  - 6.0
+  - 3.0
+  - 7.0
+  yaw_deg: 0.0
+  color:
+  - 0.84
+  - 0.83
+  - 0.8
+- id: lamp_7
+  kind: lamp
+  position:
+  - 7.2
+  - -180.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.0
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_8
+  kind: lamp
+  position:
+  - 7.2
+  - -152.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.0
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_9
+  kind: lamp
+  position:
+  - 7.2
+  - -124.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.0
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_10
+  kind: lamp
+  position:
+  - 7.2
+  - -96.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.0
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_11
+  kind: lamp
+  position:
+  - 7.2
+  - -68.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.0
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: lamp_12
+  kind: lamp
+  position:
+  - 7.2
+  - -40.0
+  - 0.26
+  size:
+  - 0.4
+  - 0.4
+  - 8.0
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: gate_beam_1
+  kind: box
+  position:
+  - 0.0
+  - -224.0
+  - 7.0
+  size:
+  - 30.0
+  - 2.4
+  - 1.2
+  yaw_deg: 0.0
+  color:
+  - 0.84
+  - 0.83
+  - 0.8
+- id: square_1
+  kind: patch
+  position:
+  - 0.0
+  - -8.0
+  - 0.0
+  size:
+  - 120.0
+  - 52.0
+  - 0.15
+  yaw_deg: 0.0
+  color:
+  - 0.66
+  - 0.64
+  - 0.6
+  surface: paving
+- id: fountain_1
+  kind: fountain
+  position:
+  - 0.0
+  - -10.0
+  - 0.15
+  size:
+  - 14.0
+  - 14.0
+  - 5.0
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.57
+- id: lawn_1
+  kind: patch
+  position:
+  - -40.0
+  - -8.0
+  - 0.0
+  size:
+  - 30.0
+  - 36.0
+  - 0.3
+  yaw_deg: 0.0
+  color:
+  - 0.36
+  - 0.46
+  - 0.24
+- id: lawn_trees_1
+  kind: forest
+  position:
+  - -40.0
+  - -8.0
+  - 0.3
+  size:
+  - 26.0
+  - 32.0
+  - 9.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 7
+  coarse: 1.0
+- id: lawn_2
+  kind: patch
+  position:
+  - 40.0
+  - -8.0
+  - 0.0
+  size:
+  - 30.0
+  - 36.0
+  - 0.3
+  yaw_deg: 0.0
+  color:
+  - 0.36
+  - 0.46
+  - 0.24
+- id: lawn_trees_2
+  kind: forest
+  position:
+  - 40.0
+  - -8.0
+  - 0.3
+  size:
+  - 26.0
+  - 32.0
+  - 9.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 7
+  coarse: 1.0
+- id: steps_1
+  kind: patch
+  position:
+  - 0.0
+  - 48.0
+  - 0.0
+  size:
+  - 84.0
+  - 50.0
+  - 1.2
+  yaw_deg: 0.0
+  color:
+  - 0.7
+  - 0.68
+  - 0.64
+  surface: paving
+- id: library_1
+  kind: building
+  position:
+  - 0.0
+  - 52.0
+  - 1.2
+  size:
+  - 68.0
+  - 36.0
+  - 30.0
+  yaw_deg: 0.0
+  color:
+  - 0.84
+  - 0.83
+  - 0.8
+  style: campus
+- id: library_top_1
+  kind: building
+  position:
+  - 0.0
+  - 52.0
+  - 31.2
+  size:
+  - 30.0
+  - 18.0
+  - 9.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.42
+  - 0.52
+  style: glass
+- id: teaching_1
+  kind: building
+  position:
+  - -110.0
+  - -150.0
+  - 0.0
+  size:
+  - 86.0
+  - 17.0
+  - 19.5
+  yaw_deg: 0.0
+  color:
+  - 0.6
+  - 0.36
+  - 0.28
+  style: campus
+- id: court_1
+  kind: patch
+  position:
+  - -110.0
+  - -125.0
+  - 0.0
+  size:
+  - 80.0
+  - 20.0
+  - 0.2
+  yaw_deg: 0.0
+  color:
+  - 0.36
+  - 0.46
+  - 0.24
+- id: court_trees_1
+  kind: forest
+  position:
+  - -110.0
+  - -125.0
+  - 0.2
+  size:
+  - 76.0
+  - 16.0
+  - 8.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 9
+- id: teaching_2
+  kind: building
+  position:
+  - -110.0
+  - -100.0
+  - 0.0
+  size:
+  - 86.0
+  - 17.0
+  - 23.4
+  yaw_deg: 0.0
+  color:
+  - 0.6
+  - 0.36
+  - 0.28
+  style: campus
+- id: court_2
+  kind: patch
+  position:
+  - -110.0
+  - -75.0
+  - 0.0
+  size:
+  - 80.0
+  - 20.0
+  - 0.2
+  yaw_deg: 0.0
+  color:
+  - 0.36
+  - 0.46
+  - 0.24
+- id: court_trees_2
+  kind: forest
+  position:
+  - -110.0
+  - -75.0
+  - 0.2
+  size:
+  - 76.0
+  - 16.0
+  - 8.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 9
+- id: teaching_3
+  kind: building
+  position:
+  - -110.0
+  - -50.0
+  - 0.0
+  size:
+  - 86.0
+  - 17.0
+  - 19.5
+  yaw_deg: 0.0
+  color:
+  - 0.6
+  - 0.36
+  - 0.28
+  style: campus
+- id: court_3
+  kind: patch
+  position:
+  - -110.0
+  - -25.0
+  - 0.0
+  size:
+  - 80.0
+  - 20.0
+  - 0.2
+  yaw_deg: 0.0
+  color:
+  - 0.36
+  - 0.46
+  - 0.24
+- id: court_trees_3
+  kind: forest
+  position:
+  - -110.0
+  - -25.0
+  - 0.2
+  size:
+  - 76.0
+  - 16.0
+  - 8.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 9
+- id: teaching_4
+  kind: building
+  position:
+  - -185.0
+  - -100.0
+  - 0.0
+  size:
+  - 17.0
+  - 110.0
+  - 23.4
+  yaw_deg: 0.0
+  color:
+  - 0.6
+  - 0.36
+  - 0.28
+  style: campus
+- id: lab_1
+  kind: building
+  position:
+  - 105.0
+  - -150.0
+  - 0.0
+  size:
+  - 80.0
+  - 22.0
+  - 30.0
+  yaw_deg: 0.0
+  color:
+  - 0.8
+  - 0.8
+  - 0.78
+  style: office
+- id: lab_2
+  kind: building
+  position:
+  - 105.0
+  - -100.0
+  - 0.0
+  size:
+  - 80.0
+  - 22.0
+  - 26.0
+  yaw_deg: 0.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.76
+  style: office
+- id: research_1
+  kind: building
+  position:
+  - 80.0
+  - -52.0
+  - 0.0
+  size:
+  - 30.0
+  - 24.0
+  - 42.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.42
+  - 0.52
+  style: glass
+- id: clock_tower_1
+  kind: box
+  position:
+  - 52.0
+  - -160.0
+  - 0.0
+  size:
+  - 7.0
+  - 7.0
+  - 38.0
+  yaw_deg: 0.0
+  color:
+  - 0.6
+  - 0.36
+  - 0.28
+- id: clock_roof_1
+  kind: cone
+  position:
+  - 52.0
+  - -160.0
+  - 38.0
+  size:
+  - 9.0
+  - 9.0
+  - 8.0
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.32
+  - 0.34
+- id: pond_1
+  kind: cylinder
+  position:
+  - 180.0
+  - -70.0
+  - 0.0
+  size:
+  - 84.0
+  - 60.0
+  - 0.12
+  yaw_deg: 0.0
+  color:
+  - 0.17
+  - 0.3
+  - 0.33
+  surface: water
+- id: pavilion_1
+  kind: pavilion
+  position:
+  - 180.0
+  - -34.0
+  - 0.0
+  size:
+  - 7.0
+  - 7.0
+  - 6.0
+  yaw_deg: 0.0
+  color:
+  - 0.5
+  - 0.2
+  - 0.15
+- id: pond_path_1
+  kind: path
+  position:
+  - 178.0
+  - -67.0
+  - 0.0
+  size:
+  - 94.5
+  - 84.5
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 140.0
+    - -30.0
+  - - 160.0
+    - -26.0
+  - - 180.0
+    - -28.0
+  - - 205.0
+    - -40.0
+  - - 224.0
+    - -64.0
+  - - 220.0
+    - -96.0
+  - - 196.0
+    - -108.0
+  - - 160.0
+    - -106.0
+  - - 138.0
+    - -88.0
+  - - 132.0
+    - -60.0
+  - - 140.0
+    - -30.0
+  width: 2.5
+- id: pond_wood_1
+  kind: forest
+  position:
+  - 182.0
+  - -70.0
+  - 0.0
+  size:
+  - 108.0
+  - 96.0
+  - 10.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 85
+  shape: ellipse
+  margin: 1.5
+- id: rock_1
+  kind: rock
+  position:
+  - 148.0
+  - -58.0
+  - 0.0
+  size:
+  - 4.0
+  - 3.0
+  - 1.6
+  yaw_deg: 0.0
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: rock_2
+  kind: rock
+  position:
+  - 214.0
+  - -86.0
+  - 0.0
+  size:
+  - 3.2
+  - 2.6
+  - 1.3
+  yaw_deg: 0.0
+  color:
+  - 0.45
+  - 0.43
+  - 0.4
+- id: stadium_1
+  kind: field
+  position:
+  - -128.0
+  - 128.0
+  - 0.0
+  size:
+  - 180.0
+  - 96.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.42
+  - 0.16
+  style: football
+- id: stand_1
+  kind: building
+  position:
+  - -128.0
+  - 183.0
+  - 0.0
+  size:
+  - 120.0
+  - 8.0
+  - 7.0
+  yaw_deg: 0.0
+  color:
+  - 0.84
+  - 0.83
+  - 0.8
+  style: hall
+  roof: flat
+- id: field_1
+  kind: field
+  position:
+  - -8.0
+  - 112.0
+  - 0.0
+  size:
+  - 32.0
+  - 19.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.42
+  - 0.16
+  style: basketball
+- id: field_2
+  kind: field
+  position:
+  - -8.0
+  - 134.0
+  - 0.0
+  size:
+  - 32.0
+  - 19.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.42
+  - 0.16
+  style: basketball
+- id: field_3
+  kind: field
+  position:
+  - -8.0
+  - 164.0
+  - 0.0
+  size:
+  - 36.0
+  - 18.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.42
+  - 0.16
+  style: tennis
+- id: field_4
+  kind: field
+  position:
+  - 26.0
+  - 112.0
+  - 0.0
+  size:
+  - 32.0
+  - 19.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.42
+  - 0.16
+  style: basketball
+- id: field_5
+  kind: field
+  position:
+  - 26.0
+  - 134.0
+  - 0.0
+  size:
+  - 32.0
+  - 19.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.42
+  - 0.16
+  style: basketball
+- id: field_6
+  kind: field
+  position:
+  - 30.0
+  - 164.0
+  - 0.0
+  size:
+  - 36.0
+  - 18.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.42
+  - 0.16
+  style: tennis
+- id: gym_1
+  kind: building
+  position:
+  - 92.0
+  - 132.0
+  - 0.0
+  size:
+  - 56.0
+  - 40.0
+  - 15.0
+  yaw_deg: 0.0
+  color:
+  - 0.76
+  - 0.78
+  - 0.8
+  style: hall
+- id: dorm_1
+  kind: building
+  position:
+  - 190.0
+  - 68.0
+  - 0.0
+  size:
+  - 70.0
+  - 12.5
+  - 19.0
+  yaw_deg: 0.0
+  color:
+  - 0.86
+  - 0.84
+  - 0.8
+  style: residential
+- id: dorm_trees_1
+  kind: forest
+  position:
+  - 190.0
+  - 54.0
+  - 0.0
+  size:
+  - 66.0
+  - 6.0
+  - 7.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 7
+- id: dorm_2
+  kind: building
+  position:
+  - 190.0
+  - 98.0
+  - 0.0
+  size:
+  - 70.0
+  - 12.5
+  - 22.0
+  yaw_deg: 0.0
+  color:
+  - 0.8
+  - 0.76
+  - 0.7
+  style: residential
+- id: dorm_trees_2
+  kind: forest
+  position:
+  - 190.0
+  - 84.0
+  - 0.0
+  size:
+  - 66.0
+  - 6.0
+  - 7.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 7
+- id: dorm_3
+  kind: building
+  position:
+  - 190.0
+  - 128.0
+  - 0.0
+  size:
+  - 70.0
+  - 12.5
+  - 19.0
+  yaw_deg: 0.0
+  color:
+  - 0.74
+  - 0.7
+  - 0.66
+  style: residential
+- id: dorm_trees_3
+  kind: forest
+  position:
+  - 190.0
+  - 114.0
+  - 0.0
+  size:
+  - 66.0
+  - 6.0
+  - 7.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 7
+- id: dorm_4
+  kind: building
+  position:
+  - 190.0
+  - 158.0
+  - 0.0
+  size:
+  - 70.0
+  - 12.5
+  - 22.0
+  yaw_deg: 0.0
+  color:
+  - 0.84
+  - 0.8
+  - 0.72
+  style: residential
+- id: dorm_trees_4
+  kind: forest
+  position:
+  - 190.0
+  - 144.0
+  - 0.0
+  size:
+  - 66.0
+  - 6.0
+  - 7.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 7
+- id: canteen_1
+  kind: building
+  position:
+  - 132.0
+  - 80.0
+  - 0.0
+  size:
+  - 28.0
+  - 34.0
+  - 10.0
+  yaw_deg: 0.0
+  color:
+  - 0.8
+  - 0.74
+  - 0.64
+  style: masonry
+- id: apron_1
+  kind: patch
+  position:
+  - -110.0
+  - -150.0
+  - 0.0
+  size:
+  - 95.0
+  - 26.0
+  - 0.12
+  yaw_deg: 0.0
+  color:
+  - 0.6
+  - 0.59
+  - 0.56
+  surface: paving
+- id: apron_2
+  kind: patch
+  position:
+  - -110.0
+  - -100.0
+  - 0.0
+  size:
+  - 95.0
+  - 26.0
+  - 0.12
+  yaw_deg: 0.0
+  color:
+  - 0.6
+  - 0.59
+  - 0.56
+  surface: paving
+- id: apron_3
+  kind: patch
+  position:
+  - -110.0
+  - -50.0
+  - 0.0
+  size:
+  - 95.0
+  - 26.0
+  - 0.12
+  yaw_deg: 0.0
+  color:
+  - 0.6
+  - 0.59
+  - 0.56
+  surface: paving
+- id: apron_4
+  kind: patch
+  position:
+  - -185.0
+  - -100.0
+  - 0.0
+  size:
+  - 26.0
+  - 119.0
+  - 0.12
+  yaw_deg: 0.0
+  color:
+  - 0.6
+  - 0.59
+  - 0.56
+  surface: paving
+- id: apron_5
+  kind: patch
+  position:
+  - 105.0
+  - -150.0
+  - 0.0
+  size:
+  - 89.0
+  - 31.0
+  - 0.12
+  yaw_deg: 0.0
+  color:
+  - 0.6
+  - 0.59
+  - 0.56
+  surface: paving
+- id: apron_6
+  kind: patch
+  position:
+  - 105.0
+  - -100.0
+  - 0.0
+  size:
+  - 89.0
+  - 31.0
+  - 0.12
+  yaw_deg: 0.0
+  color:
+  - 0.6
+  - 0.59
+  - 0.56
+  surface: paving
+- id: apron_7
+  kind: patch
+  position:
+  - 80.0
+  - -52.0
+  - 0.0
+  size:
+  - 39.0
+  - 33.0
+  - 0.12
+  yaw_deg: 0.0
+  color:
+  - 0.6
+  - 0.59
+  - 0.56
+  surface: paving
+- id: apron_8
+  kind: patch
+  position:
+  - -128.0
+  - 183.0
+  - 0.0
+  size:
+  - 129.0
+  - 17.0
+  - 0.12
+  yaw_deg: 0.0
+  color:
+  - 0.6
+  - 0.59
+  - 0.56
+  surface: paving
+- id: apron_9
+  kind: patch
+  position:
+  - 92.0
+  - 132.0
+  - 0.0
+  size:
+  - 65.0
+  - 49.0
+  - 0.12
+  yaw_deg: 0.0
+  color:
+  - 0.6
+  - 0.59
+  - 0.56
+  surface: paving
+- id: apron_10
+  kind: patch
+  position:
+  - 190.0
+  - 68.0
+  - 0.0
+  size:
+  - 79.0
+  - 21.5
+  - 0.12
+  yaw_deg: 0.0
+  color:
+  - 0.6
+  - 0.59
+  - 0.56
+  surface: paving
+- id: apron_11
+  kind: patch
+  position:
+  - 190.0
+  - 98.0
+  - 0.0
+  size:
+  - 79.0
+  - 21.5
+  - 0.12
+  yaw_deg: 0.0
+  color:
+  - 0.6
+  - 0.59
+  - 0.56
+  surface: paving
+- id: apron_12
+  kind: patch
+  position:
+  - 190.0
+  - 128.0
+  - 0.0
+  size:
+  - 79.0
+  - 21.5
+  - 0.12
+  yaw_deg: 0.0
+  color:
+  - 0.6
+  - 0.59
+  - 0.56
+  surface: paving
+- id: apron_13
+  kind: patch
+  position:
+  - 190.0
+  - 158.0
+  - 0.0
+  size:
+  - 79.0
+  - 21.5
+  - 0.12
+  yaw_deg: 0.0
+  color:
+  - 0.6
+  - 0.59
+  - 0.56
+  surface: paving
+- id: apron_14
+  kind: patch
+  position:
+  - 132.0
+  - 80.0
+  - 0.0
+  size:
+  - 37.0
+  - 43.0
+  - 0.12
+  yaw_deg: 0.0
+  color:
+  - 0.6
+  - 0.59
+  - 0.56
+  surface: paving
+- id: carpark_1
+  kind: patch
+  position:
+  - 105.0
+  - -182.0
+  - 0.0
+  size:
+  - 70.0
+  - 16.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: car_1
+  kind: car
+  position:
+  - 71.8
+  - -187.2
+  - 0.1
+  size:
+  - 4.63
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_2
+  kind: car
+  position:
+  - 77.4
+  - -187.2
+  - 0.1
+  size:
+  - 4.47
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_3
+  kind: car
+  position:
+  - 80.2
+  - -187.2
+  - 0.1
+  size:
+  - 4.56
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_4
+  kind: car
+  position:
+  - 83.0
+  - -176.8
+  - 0.1
+  size:
+  - 4.47
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_5
+  kind: car
+  position:
+  - 88.6
+  - -187.2
+  - 0.1
+  size:
+  - 4.64
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_6
+  kind: car
+  position:
+  - 91.4
+  - -187.2
+  - 0.1
+  size:
+  - 4.33
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_7
+  kind: car
+  position:
+  - 94.2
+  - -187.2
+  - 0.1
+  size:
+  - 4.25
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_8
+  kind: car
+  position:
+  - 97.0
+  - -187.2
+  - 0.1
+  size:
+  - 4.77
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_9
+  kind: car
+  position:
+  - 99.8
+  - -187.2
+  - 0.1
+  size:
+  - 4.2
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_10
+  kind: car
+  position:
+  - 102.6
+  - -176.8
+  - 0.1
+  size:
+  - 4.56
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_11
+  kind: car
+  position:
+  - 105.4
+  - -176.8
+  - 0.1
+  size:
+  - 4.61
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_12
+  kind: car
+  position:
+  - 108.2
+  - -187.2
+  - 0.1
+  size:
+  - 4.44
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_13
+  kind: car
+  position:
+  - 111.0
+  - -176.8
+  - 0.1
+  size:
+  - 4.5
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_14
+  kind: car
+  position:
+  - 130.6
+  - -187.2
+  - 0.1
+  size:
+  - 4.49
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_15
+  kind: car
+  position:
+  - 133.4
+  - -187.2
+  - 0.1
+  size:
+  - 4.12
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_16
+  kind: car
+  position:
+  - 139.0
+  - -176.8
+  - 0.1
+  size:
+  - 4.3
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: carpark_2
+  kind: patch
+  position:
+  - -110.0
+  - -178.0
+  - 0.0
+  size:
+  - 80.0
+  - 14.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: car_17
+  kind: car
+  position:
+  - -142.6
+  - -173.8
+  - 0.1
+  size:
+  - 4.24
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_18
+  kind: car
+  position:
+  - -139.8
+  - -182.2
+  - 0.1
+  size:
+  - 4.49
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_19
+  kind: car
+  position:
+  - -137.0
+  - -182.2
+  - 0.1
+  size:
+  - 4.77
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_20
+  kind: car
+  position:
+  - -134.2
+  - -182.2
+  - 0.1
+  size:
+  - 4.43
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_21
+  kind: car
+  position:
+  - -128.6
+  - -173.8
+  - 0.1
+  size:
+  - 4.79
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_22
+  kind: car
+  position:
+  - -123.0
+  - -182.2
+  - 0.1
+  size:
+  - 4.44
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_23
+  kind: car
+  position:
+  - -114.6
+  - -173.8
+  - 0.1
+  size:
+  - 4.34
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: car_24
+  kind: car
+  position:
+  - -111.8
+  - -173.8
+  - 0.1
+  size:
+  - 4.41
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: car_25
+  kind: car
+  position:
+  - -109.0
+  - -182.2
+  - 0.1
+  size:
+  - 4.75
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_26
+  kind: car
+  position:
+  - -95.0
+  - -173.8
+  - 0.1
+  size:
+  - 4.26
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_27
+  kind: car
+  position:
+  - -89.4
+  - -173.8
+  - 0.1
+  size:
+  - 4.33
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_28
+  kind: car
+  position:
+  - -86.6
+  - -173.8
+  - 0.1
+  size:
+  - 4.62
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_29
+  kind: car
+  position:
+  - -81.0
+  - -182.2
+  - 0.1
+  size:
+  - 4.13
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_30
+  kind: car
+  position:
+  - -75.4
+  - -182.2
+  - 0.1
+  size:
+  - 4.37
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_31
+  kind: car
+  position:
+  - -72.6
+  - -173.8
+  - 0.1
+  size:
+  - 4.48
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: carpark_3
+  kind: patch
+  position:
+  - 205.0
+  - 180.0
+  - 0.0
+  size:
+  - 60.0
+  - 16.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: car_32
+  kind: car
+  position:
+  - 179.6
+  - 174.8
+  - 0.1
+  size:
+  - 4.12
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_33
+  kind: car
+  position:
+  - 182.4
+  - 174.8
+  - 0.1
+  size:
+  - 4.4
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_34
+  kind: car
+  position:
+  - 185.2
+  - 174.8
+  - 0.1
+  size:
+  - 4.67
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_35
+  kind: car
+  position:
+  - 190.8
+  - 185.2
+  - 0.1
+  size:
+  - 4.34
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_36
+  kind: car
+  position:
+  - 193.6
+  - 174.8
+  - 0.1
+  size:
+  - 4.15
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_37
+  kind: car
+  position:
+  - 204.8
+  - 185.2
+  - 0.1
+  size:
+  - 4.56
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_38
+  kind: car
+  position:
+  - 207.6
+  - 185.2
+  - 0.1
+  size:
+  - 4.21
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_39
+  kind: car
+  position:
+  - 216.0
+  - 185.2
+  - 0.1
+  size:
+  - 4.63
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_40
+  kind: car
+  position:
+  - 221.6
+  - 185.2
+  - 0.1
+  size:
+  - 4.38
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_41
+  kind: car
+  position:
+  - 224.4
+  - 174.8
+  - 0.1
+  size:
+  - 4.69
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: carpark_4
+  kind: patch
+  position:
+  - 60.0
+  - 176.0
+  - 0.0
+  size:
+  - 50.0
+  - 18.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.27
+  - 0.26
+  surface: asphalt
+- id: car_42
+  kind: car
+  position:
+  - 36.8
+  - 182.2
+  - 0.1
+  size:
+  - 4.76
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_43
+  kind: car
+  position:
+  - 39.6
+  - 182.2
+  - 0.1
+  size:
+  - 4.32
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_44
+  kind: car
+  position:
+  - 42.4
+  - 169.8
+  - 0.1
+  size:
+  - 4.49
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_45
+  kind: car
+  position:
+  - 48.0
+  - 169.8
+  - 0.1
+  size:
+  - 4.77
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_46
+  kind: car
+  position:
+  - 50.8
+  - 182.2
+  - 0.1
+  size:
+  - 4.58
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_47
+  kind: car
+  position:
+  - 53.6
+  - 169.8
+  - 0.1
+  size:
+  - 4.66
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: car_48
+  kind: car
+  position:
+  - 56.4
+  - 182.2
+  - 0.1
+  size:
+  - 4.63
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_49
+  kind: car
+  position:
+  - 59.2
+  - 169.8
+  - 0.1
+  size:
+  - 4.32
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: car_50
+  kind: car
+  position:
+  - 64.8
+  - 182.2
+  - 0.1
+  size:
+  - 4.48
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_51
+  kind: car
+  position:
+  - 67.6
+  - 182.2
+  - 0.1
+  size:
+  - 4.41
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_52
+  kind: car
+  position:
+  - 76.0
+  - 182.2
+  - 0.1
+  size:
+  - 4.26
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_53
+  kind: car
+  position:
+  - 78.8
+  - 182.2
+  - 0.1
+  size:
+  - 4.14
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: path_1
+  kind: path
+  position:
+  - -143.0
+  - 31.0
+  - 0.0
+  size:
+  - 157.0
+  - 81.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -66.0
+    - -8.0
+  - - -150.0
+    - -8.0
+  - - -200.0
+    - 30.0
+  - - -220.0
+    - 70.0
+  width: 3.0
+- id: path_2
+  kind: path
+  position:
+  - -15.0
+  - 88.0
+  - 0.0
+  size:
+  - 33.5
+  - 27.5
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 0.0
+    - 76.0
+  - - 0.0
+    - 96.0
+  - - -30.0
+    - 100.0
+  width: 3.5
+- id: path_3
+  kind: path
+  position:
+  - 101.0
+  - -19.0
+  - 0.0
+  size:
+  - 81.0
+  - 25.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 62.0
+    - -8.0
+  - - 120.0
+    - -20.0
+  - - 140.0
+    - -30.0
+  width: 3.0
+- id: path_4
+  kind: path
+  position:
+  - 96.0
+  - 33.0
+  - 0.0
+  size:
+  - 111.0
+  - 129.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 42.0
+    - 60.0
+  - - 90.0
+    - 96.0
+  - - 140.0
+    - 60.0
+  - - 150.0
+    - 30.0
+  - - 140.0
+    - -30.0
+  width: 3.0
+- id: west_wood_1
+  kind: forest
+  position:
+  - -205.0
+  - 20.0
+  - 0.0
+  size:
+  - 60.0
+  - 90.0
+  - 12.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 120
+  margin: 1.5
+- id: east_wood_1
+  kind: forest
+  position:
+  - 120.0
+  - 20.0
+  - 0.0
+  size:
+  - 70.0
+  - 50.0
+  - 11.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 70
+  margin: 1.5
+- id: avenue_wood_1
+  kind: forest
+  position:
+  - -50.0
+  - -100.0
+  - 0.0
+  size:
+  - 30.0
+  - 150.0
+  - 10.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 60
+  margin: 2.0
+- id: avenue_wood_2
+  kind: forest
+  position:
+  - 48.0
+  - -110.0
+  - 0.0
+  size:
+  - 26.0
+  - 120.0
+  - 10.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 40
+  margin: 2.0
+- id: stadium_wood_1
+  kind: forest
+  position:
+  - -150.0
+  - 40.0
+  - 0.0
+  size:
+  - 150.0
+  - 50.0
+  - 11.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 90
+  margin: 2.0
+  patchy: 0.3
+- id: scattered_1
+  kind: forest
+  position:
+  - 0.0
+  - 0.0
+  - 0.0
+  size:
+  - 460.0
+  - 370.0
+  - 9.5
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 330
+  margin: 3.0
+  patchy: 0.65
+- id: shrubs_1
+  kind: forest
+  position:
+  - 0.0
+  - 0.0
+  - 0.0
+  size:
+  - 460.0
+  - 370.0
+  - 1.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.33
+  - 0.14
+  style: bush
+  count: 240
+  margin: 1.0
+  patchy: 0.6
+  coarse: 1.2
+- id: north_belt_1
+  kind: forest
+  position:
+  - 0.0
+  - 212.0
+  - 0.0
+  size:
+  - 510.0
+  - 22.0
+  - 10.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 150
+- id: west_belt_1
+  kind: forest
+  position:
+  - -260.0
+  - 0.0
+  - 0.0
+  size:
+  - 30.0
+  - 440.0
+  - 11.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 150
+- id: east_belt_1
+  kind: forest
+  position:
+  - 260.0
+  - 0.0
+  - 0.0
+  size:
+  - 30.0
+  - 440.0
+  - 11.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 150
+- id: south_belt_1
+  kind: forest
+  position:
+  - -140.0
+  - -214.0
+  - 0.0
+  size:
+  - 230.0
+  - 22.0
+  - 10.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 80
+- id: south_belt_2
+  kind: forest
+  position:
+  - 140.0
+  - -214.0
+  - 0.0
+  size:
+  - 230.0
+  - 22.0
+  - 10.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  style: broadleaf
+  count: 80
+- id: car_54
+  kind: car
+  position:
+  - 237.3
+  - -104.23
+  - 0.1
+  size:
+  - 4.25
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_55
+  kind: car
+  position:
+  - -237.3
+  - -30.75
+  - 0.1
+  size:
+  - 4.63
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_56
+  kind: car
+  position:
+  - -106.67
+  - 192.3
+  - 0.1
+  size:
+  - 4.16
+  - 1.8
+  - 1.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_57
+  kind: car
+  position:
+  - 237.3
+  - 129.69
+  - 0.1
+  size:
+  - 4.19
+  - 1.8
+  - 1.5
+  yaw_deg: 270.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_58
+  kind: car
+  position:
+  - -70.09
+  - -192.3
+  - 0.1
+  size:
+  - 4.74
+  - 1.8
+  - 1.5
+  yaw_deg: 180.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_59
+  kind: car
+  position:
+  - 237.3
+  - -27.93
+  - 0.1
+  size:
+  - 4.15
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_60
+  kind: car
+  position:
+  - 154.65
+  - -192.3
+  - 0.1
+  size:
+  - 4.6
+  - 1.8
+  - 1.5
+  yaw_deg: 180.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_61
+  kind: car
+  position:
+  - -185.59
+  - 192.3
+  - 0.1
+  size:
+  - 4.17
+  - 1.8
+  - 1.5
+  yaw_deg: 180.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_62
+  kind: car
+  position:
+  - -28.12
+  - 192.3
+  - 0.1
+  size:
+  - 4.21
+  - 1.8
+  - 1.5
+  yaw_deg: 180.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_63
+  kind: car
+  position:
+  - 237.3
+  - -67.19
+  - 0.1
+  size:
+  - 4.14
+  - 1.8
+  - 1.5
+  yaw_deg: 270.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_64
+  kind: car
+  position:
+  - -237.3
+  - 32.23
+  - 0.1
+  size:
+  - 4.64
+  - 1.8
+  - 1.5
+  yaw_deg: 270.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_65
+  kind: car
+  position:
+  - 237.3
+  - 33.06
+  - 0.1
+  size:
+  - 4.48
+  - 1.8
+  - 1.5
+  yaw_deg: 270.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_66
+  kind: car
+  position:
+  - 206.64
+  - -192.3
+  - 0.1
+  size:
+  - 4.43
+  - 1.8
+  - 1.5
+  yaw_deg: 0.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_67
+  kind: car
+  position:
+  - 237.3
+  - -114.69
+  - 0.1
+  size:
+  - 4.46
+  - 1.8
+  - 1.5
+  yaw_deg: 270.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_68
+  kind: car
+  position:
+  - 237.3
+  - 113.18
+  - 0.1
+  size:
+  - 4.34
+  - 1.8
+  - 1.5
+  yaw_deg: 270.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_69
+  kind: car
+  position:
+  - -237.3
+  - -5.85
+  - 0.1
+  size:
+  - 4.32
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_70
+  kind: car
+  position:
+  - 237.3
+  - -53.96
+  - 0.1
+  size:
+  - 4.7
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_71
+  kind: car
+  position:
+  - -211.73
+  - -192.3
+  - 0.1
+  size:
+  - 4.14
+  - 1.8
+  - 1.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_72
+  kind: car
+  position:
+  - -37.84
+  - -192.3
+  - 0.1
+  size:
+  - 4.31
+  - 1.8
+  - 1.5
+  yaw_deg: 0.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_73
+  kind: car
+  position:
+  - 237.3
+  - -152.21
+  - 0.1
+  size:
+  - 4.38
+  - 1.8
+  - 1.5
+  yaw_deg: 270.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_74
+  kind: car
+  position:
+  - 18.75
+  - -192.3
+  - 0.1
+  size:
+  - 4.38
+  - 1.8
+  - 1.5
+  yaw_deg: 180.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_75
+  kind: car
+  position:
+  - 155.65
+  - 192.3
+  - 0.1
+  size:
+  - 4.78
+  - 1.8
+  - 1.5
+  yaw_deg: 180.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_76
+  kind: car
+  position:
+  - 216.8
+  - 192.3
+  - 0.1
+  size:
+  - 4.55
+  - 1.8
+  - 1.5
+  yaw_deg: 180.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: car_77
+  kind: car
+  position:
+  - -237.3
+  - 23.75
+  - 0.1
+  size:
+  - 4.2
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_78
+  kind: car
+  position:
+  - -68.61
+  - -192.3
+  - 0.1
+  size:
+  - 4.21
+  - 1.8
+  - 1.5
+  yaw_deg: 180.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_79
+  kind: car
+  position:
+  - -62.94
+  - -192.3
+  - 0.1
+  size:
+  - 4.77
+  - 1.8
+  - 1.5
+  yaw_deg: 180.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_80
+  kind: car
+  position:
+  - 237.3
+  - -43.73
+  - 0.1
+  size:
+  - 4.4
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: car_81
+  kind: car
+  position:
+  - 237.3
+  - 10.48
+  - 0.1
+  size:
+  - 4.52
+  - 1.8
+  - 1.5
+  yaw_deg: 270.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_82
+  kind: car
+  position:
+  - -237.3
+  - 70.42
+  - 0.1
+  size:
+  - 4.76
+  - 1.8
+  - 1.5
+  yaw_deg: 270.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_83
+  kind: car
+  position:
+  - 1.59
+  - -192.3
+  - 0.1
+  size:
+  - 4.14
+  - 1.8
+  - 1.5
+  yaw_deg: 180.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_84
+  kind: car
+  position:
+  - -20.78
+  - 192.3
+  - 0.1
+  size:
+  - 4.21
+  - 1.8
+  - 1.5
+  yaw_deg: 0.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_85
+  kind: car
+  position:
+  - -237.3
+  - 160.0
+  - 0.1
+  size:
+  - 4.19
+  - 1.8
+  - 1.5
+  yaw_deg: 270.0
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: car_86
+  kind: car
+  position:
+  - -99.43
+  - -192.3
+  - 0.1
+  size:
+  - 4.79
+  - 1.8
+  - 1.5
+  yaw_deg: 0.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: car_87
+  kind: car
+  position:
+  - -15.31
+  - 192.3
+  - 0.1
+  size:
+  - 4.49
+  - 1.8
+  - 1.5
+  yaw_deg: 180.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_88
+  kind: car
+  position:
+  - 237.3
+  - -40.47
+  - 0.1
+  size:
+  - 4.31
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: car_89
+  kind: car
+  position:
+  - -148.67
+  - 192.3
+  - 0.1
+  size:
+  - 4.3
+  - 1.8
+  - 1.5
+  yaw_deg: 180.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_90
+  kind: car
+  position:
+  - 30.71
+  - -192.3
+  - 0.1
+  size:
+  - 4.15
+  - 1.8
+  - 1.5
+  yaw_deg: 0.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_91
+  kind: car
+  position:
+  - -26.61
+  - -192.3
+  - 0.1
+  size:
+  - 4.28
+  - 1.8
+  - 1.5
+  yaw_deg: 0.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_92
+  kind: car
+  position:
+  - 28.9
+  - -192.3
+  - 0.1
+  size:
+  - 4.21
+  - 1.8
+  - 1.5
+  yaw_deg: 0.0
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: car_93
+  kind: car
+  position:
+  - -187.34
+  - -192.3
+  - 0.1
+  size:
+  - 4.19
+  - 1.8
+  - 1.5
+  yaw_deg: 180.0
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: car_94
+  kind: car
+  position:
+  - 117.76
+  - 192.3
+  - 0.1
+  size:
+  - 4.67
+  - 1.8
+  - 1.5
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_95
+  kind: car
+  position:
+  - 237.3
+  - 134.21
+  - 0.1
+  size:
+  - 4.8
+  - 1.8
+  - 1.5
+  yaw_deg: 270.0
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: car_96
+  kind: car
+  position:
+  - 237.3
+  - 136.08
+  - 0.1
+  size:
+  - 4.49
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: car_97
+  kind: car
+  position:
+  - 237.3
+  - 36.76
+  - 0.1
+  size:
+  - 4.27
+  - 1.8
+  - 1.5
+  yaw_deg: 90.0
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: car_98
+  kind: car
+  position:
+  - -156.04
+  - -192.3
+  - 0.1
+  size:
+  - 4.5
+  - 1.8
+  - 1.5
+  yaw_deg: 0.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: car_99
+  kind: car
+  position:
+  - -108.53
+  - 192.3
+  - 0.1
+  size:
+  - 4.34
+  - 1.8
+  - 1.5
+  yaw_deg: 180.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+backdrop:
+  style: city
+  seed: 31
+  blocks: 500
+  woods: 900
+title: 大学校园
+about: 校园：校门和林荫道通向台阶上的图书馆，西边是红砖教学楼群，东边是实验楼、钟楼和带亭子的池塘，北边是带跑道的体育场、球场、体育馆和宿舍区。560 × 460
+  米。
