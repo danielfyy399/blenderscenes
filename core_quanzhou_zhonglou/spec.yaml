@@ -1,0 +1,6978 @@
+ground:
+  size:
+  - 480.0
+  - 480.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.48
+  surface: concrete
+sky:
+  color:
+  - 0.76
+  - 0.83
+  - 0.91
+  zenith:
+  - 0.4
+  - 0.57
+  - 0.83
+  strength: 0.6
+sun:
+  elevation_deg: 50.0
+  azimuth_deg: 35.0
+  strength: 2.0
+spawn:
+  position:
+  - -133.53
+  - 14.14
+  - 40.0
+  yaw_deg: -99.7
+objects:
+- id: pitch_1
+  kind: area
+  position:
+  - 201.0
+  - -206.0
+  - 0.0
+  size:
+  - 26.0
+  - 32.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.45
+  - 0.4
+  points:
+  - - 198.0
+    - -190.0
+  - - 188.0
+    - -216.0
+  - - 204.0
+    - -222.0
+  - - 214.0
+    - -196.0
+  surface: field
+- id: street_1
+  kind: path
+  position:
+  - 195.8
+  - -152.17
+  - 0.0
+  size:
+  - 105.2
+  - 192.71
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 240.0
+    - -57.86
+  - - 204.08
+    - -140.49
+  - - 199.78
+    - -149.95
+  - - 189.34
+    - -173.0
+  - - 145.8
+    - -239.57
+  width: 11.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_2
+  kind: path
+  position:
+  - -131.31
+  - 27.78
+  - 0.0
+  size:
+  - 142.17
+  - 489.0
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -76.85
+    - 240.0
+  - - -77.26
+    - 238.39
+  - - -84.79
+    - 206.67
+  - - -88.94
+    - 192.35
+  - - -102.05
+    - 143.67
+  - - -117.49
+    - 81.61
+  - - -133.53
+    - 14.14
+  - - -140.83
+    - -28.49
+  - - -147.89
+    - -54.47
+  - - -153.91
+    - -76.64
+  - - -168.47
+    - -128.79
+  - - -205.06
+    - -227.27
+  - - -210.03
+    - -240.0
+  width: 9.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  sidewalk: 2.5
+  trees: 10.0
+  lamps: 36.0
+  cars: 0.2
+- id: street_3
+  kind: path
+  position:
+  - -196.95
+  - -64.37
+  - 0.0
+  size:
+  - 92.59
+  - 31.03
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -240.0
+    - -52.11
+  - - -153.91
+    - -76.64
+  width: 6.5
+  surface: asphalt
+  smooth: false
+  grade: false
+  sidewalk: 2.0
+  trees: 12.0
+  cars: 0.1
+- id: street_4
+  kind: path
+  position:
+  - -198.17
+  - 10.62
+  - 0.0
+  size:
+  - 112.97
+  - 19.12
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -240.0
+    - 4.13
+  - - -237.51
+    - 4.39
+  - - -213.14
+    - 10.34
+  - - -191.63
+    - 14.01
+  - - -173.23
+    - 16.75
+  - - -133.53
+    - 14.14
+  width: 6.5
+  surface: asphalt
+  smooth: false
+  grade: false
+  sidewalk: 2.0
+  trees: 12.0
+  cars: 0.1
+- id: street_5
+  kind: path
+  position:
+  - 70.81
+  - -6.13
+  - 0.0
+  size:
+  - 380.03
+  - 57.15
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -133.53
+    - 14.14
+  - - -81.51
+    - 11.29
+  - - -35.89
+    - 7.07
+  - - -22.24
+    - 4.66
+  - - 44.08
+    - -0.12
+  - - 65.14
+    - -2.7
+  - - 76.47
+    - -4.09
+  - - 84.42
+    - -4.07
+  - - 124.28
+    - -9.19
+  - - 149.59
+    - -11.37
+  - - 178.17
+    - -16.53
+  - - 231.61
+    - -32.32
+  - - 240.0
+    - -36.51
+  width: 6.5
+  surface: asphalt
+  smooth: false
+  grade: false
+  sidewalk: 2.0
+  trees: 12.0
+  cars: 0.1
+- id: street_6
+  kind: path
+  position:
+  - 41.82
+  - -106.04
+  - 0.0
+  size:
+  - 352.17
+  - 99.97
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -147.89
+    - -54.47
+  - - -51.51
+    - -79.41
+  - - 51.78
+    - -108.42
+  - - 156.96
+    - -137.93
+  - - 199.78
+    - -149.95
+  width: 4.5
+  surface: asphalt
+  smooth: false
+  grade: false
+- id: street_7
+  kind: path
+  position:
+  - 184.5
+  - 167.04
+  - 0.0
+  size:
+  - 125.62
+  - 44.3
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 240.0
+    - 143.06
+  - - 194.96
+    - 166.55
+  - - 190.88
+    - 168.46
+  - - 176.8
+    - 175.27
+  - - 119.88
+    - 181.86
+  width: 5.5
+  surface: asphalt
+  smooth: false
+  grade: false
+  cars: 0.05
+- id: street_8
+  kind: path
+  position:
+  - 119.65
+  - 222.89
+  - 0.0
+  size:
+  - 14.1
+  - 49.26
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 122.69
+    - 240.0
+  - - 121.16
+    - 231.44
+  - - 115.09
+    - 197.24
+  width: 6.5
+  surface: asphalt
+  smooth: false
+  grade: false
+  sidewalk: 2.0
+  trees: 12.0
+  cars: 0.1
+- id: street_9
+  kind: path
+  position:
+  - -168.43
+  - 151.32
+  - 0.0
+  size:
+  - 144.45
+  - 19.16
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -102.05
+    - 143.67
+  - - -112.36
+    - 147.5
+  - - -136.21
+    - 150.59
+  - - -165.82
+    - 152.08
+  - - -205.69
+    - 154.24
+  - - -216.87
+    - 154.8
+  - - -240.0
+    - 156.33
+  width: 6.5
+  surface: asphalt
+  smooth: false
+  grade: false
+  sidewalk: 2.0
+  trees: 12.0
+  cars: 0.1
+- id: street_10
+  kind: path
+  position:
+  - 201.03
+  - 199.73
+  - 0.0
+  size:
+  - 26.64
+  - 76.04
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 190.88
+    - 168.46
+  - - 193.49
+    - 174.37
+  - - 200.59
+    - 197.32
+  - - 207.18
+    - 218.5
+  - - 213.02
+    - 240.0
+  width: 4.5
+  surface: asphalt
+  smooth: false
+  grade: false
+- id: walk_1
+  kind: path
+  position:
+  - -113.38
+  - -143.05
+  - 0.0
+  size:
+  - 100.72
+  - 25.67
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -70.25
+    - -151.96
+  - - -101.84
+    - -145.72
+  - - -112.95
+    - -145.72
+  - - -168.47
+    - -128.79
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: street_11
+  kind: path
+  position:
+  - -213.86
+  - 197.4
+  - 0.0
+  size:
+  - 10.52
+  - 89.7
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -210.85
+    - 240.0
+  - - -216.87
+    - 154.8
+  width: 4.5
+  surface: asphalt
+  smooth: false
+  grade: false
+- id: street_12
+  kind: path
+  position:
+  - 14.07
+  - 157.71
+  - 0.0
+  size:
+  - 215.32
+  - 95.65
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -88.94
+    - 192.35
+  - - -80.18
+    - 191.52
+  - - -53.54
+    - 183.65
+  - - -51.41
+    - 179.73
+  - - -38.12
+    - 174.48
+  - - -34.17
+    - 171.6
+  - - -40.17
+    - 151.17
+  - - -28.16
+    - 145.81
+  - - 85.21
+    - 103.2
+  - - 91.96
+    - 115.13
+  - - 98.75
+    - 127.14
+  - - 104.98
+    - 137.18
+  - - 110.93
+    - 153.06
+  - - 119.88
+    - 181.86
+  width: 6.5
+  surface: asphalt
+  smooth: false
+  grade: false
+  sidewalk: 2.0
+  trees: 12.0
+  cars: 0.1
+- id: street_13
+  kind: path
+  position:
+  - 108.07
+  - 123.78
+  - 0.0
+  size:
+  - 24.13
+  - 12.23
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 98.75
+    - 127.14
+  - - 117.38
+    - 120.41
+  width: 5.5
+  surface: asphalt
+  smooth: false
+  grade: false
+  cars: 0.05
+- id: street_14
+  kind: path
+  position:
+  - -94.46
+  - -206.99
+  - 0.0
+  size:
+  - 112.71
+  - 55.82
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -145.98
+    - -240.0
+  - - -131.66
+    - -189.68
+  - - -80.92
+    - -196.94
+  - - -74.98
+    - -197.79
+  - - -38.77
+    - -210.52
+  width: 5.5
+  surface: asphalt
+  smooth: false
+  grade: false
+  cars: 0.05
+- id: street_15
+  kind: path
+  position:
+  - -70.28
+  - -152.65
+  - 0.0
+  size:
+  - 26.75
+  - 93.38
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -80.92
+    - -196.94
+  - - -70.25
+    - -151.96
+  - - -59.67
+    - -109.06
+  width: 5.5
+  surface: asphalt
+  smooth: false
+  grade: false
+  cars: 0.05
+- id: walk_2
+  kind: path
+  position:
+  - -34.9
+  - 67.62
+  - 0.0
+  size:
+  - 21.85
+  - 141.24
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -35.89
+    - 7.07
+  - - -28.1
+    - 55.96
+  - - -47.45
+    - 61.63
+  - - -28.16
+    - 145.81
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: street_16
+  kind: path
+  position:
+  - -53.47
+  - 226.62
+  - 0.0
+  size:
+  - 47.84
+  - 30.59
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -77.26
+    - 238.39
+  - - -67.89
+    - 235.95
+  - - -42.62
+    - 229.35
+  - - -45.7
+    - 217.11
+  - - -33.91
+    - 212.3
+  width: 4.5
+  surface: asphalt
+  smooth: false
+  grade: false
+- id: walk_3
+  kind: path
+  position:
+  - 81.86
+  - 216.77
+  - 0.0
+  size:
+  - 56.72
+  - 45.26
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 69.61
+    - 240.0
+  - - 60.87
+    - 213.08
+  - - 115.09
+    - 197.24
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_4
+  kind: path
+  position:
+  - 134.93
+  - 229.32
+  - 0.0
+  size:
+  - 30.02
+  - 6.74
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 121.16
+    - 231.44
+  - - 148.69
+    - 227.19
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_5
+  kind: path
+  position:
+  - 156.27
+  - 218.34
+  - 0.0
+  size:
+  - 29.21
+  - 35.66
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 150.37
+    - 240.0
+  - - 148.69
+    - 227.19
+  - - 146.12
+    - 209.75
+  - - 163.36
+    - 207.9
+  - - 172.84
+    - 206.84
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_6
+  kind: path
+  position:
+  - 161.82
+  - 193.78
+  - 0.0
+  size:
+  - 5.57
+  - 30.75
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 163.36
+    - 207.9
+  - - 160.29
+    - 179.65
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: street_17
+  kind: path
+  position:
+  - 159.47
+  - -126.3
+  - 0.0
+  size:
+  - 10.22
+  - 30.96
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 156.96
+    - -137.93
+  - - 158.78
+    - -129.51
+  - - 162.68
+    - -111.47
+  width: 4.5
+  surface: asphalt
+  smooth: false
+  grade: false
+- id: street_18
+  kind: path
+  position:
+  - 31.33
+  - -161.07
+  - 0.0
+  size:
+  - 52.27
+  - 137.08
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 51.78
+    - -108.42
+  - - 44.19
+    - -130.64
+  - - 36.51
+    - -149.73
+  - - 30.9
+    - -154.06
+  - - 25.4
+    - -168.2
+  - - 25.49
+    - -176.47
+  - - 5.02
+    - -240.0
+  width: 5.5
+  surface: asphalt
+  smooth: false
+  grade: false
+  cars: 0.05
+- id: street_19
+  kind: path
+  position:
+  - -225.59
+  - 120.55
+  - 0.0
+  size:
+  - 27.63
+  - 72.54
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -216.87
+    - 154.8
+  - - -220.96
+    - 152.77
+  - - -224.53
+    - 86.76
+  - - -240.0
+    - 87.86
+  width: 4.5
+  surface: asphalt
+  smooth: false
+  grade: false
+- id: street_20
+  kind: path
+  position:
+  - -167.42
+  - 83.29
+  - 0.0
+  size:
+  - 111.54
+  - 11.06
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -224.53
+    - 86.76
+  - - -163.82
+    - 80.21
+  - - -163.82
+    - 84.59
+  - - -117.49
+    - 81.61
+  width: 4.5
+  surface: asphalt
+  smooth: false
+  grade: false
+- id: street_21
+  kind: path
+  position:
+  - -22.38
+  - -164.21
+  - 0.0
+  size:
+  - 101.24
+  - 30.01
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 25.49
+    - -176.47
+  - - -70.25
+    - -151.96
+  width: 5.5
+  surface: asphalt
+  smooth: false
+  grade: false
+  cars: 0.05
+- id: street_22
+  kind: path
+  position:
+  - 65.25
+  - -62.87
+  - 0.0
+  size:
+  - 30.19
+  - 109.83
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 51.78
+    - -108.42
+  - - 53.39
+    - -102.89
+  - - 58.84
+    - -95.77
+  - - 59.6
+    - -91.58
+  - - 61.55
+    - -86.2
+  - - 63.39
+    - -78.03
+  - - 65.55
+    - -72.76
+  - - 70.95
+    - -49.63
+  - - 72.86
+    - -30.74
+  - - 73.3
+    - -21.82
+  - - 75.37
+    - -12.45
+  - - 76.47
+    - -4.09
+  width: 5.5
+  surface: asphalt
+  smooth: false
+  grade: false
+  cars: 0.05
+- id: street_23
+  kind: path
+  position:
+  - 87.92
+  - 46.75
+  - 0.0
+  size:
+  - 58.74
+  - 129.61
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 65.14
+    - -2.7
+  - - 71.53
+    - 25.55
+  - - 75.83
+    - 25.72
+  - - 85.63
+    - 24.86
+  - - 87.35
+    - 27.77
+  - - 112.59
+    - 105.67
+  - - 117.38
+    - 120.41
+  width: 6.5
+  surface: asphalt
+  smooth: false
+  grade: false
+  sidewalk: 2.0
+  trees: 12.0
+  cars: 0.1
+- id: street_24
+  kind: path
+  position:
+  - 102.27
+  - 110.4
+  - 0.0
+  size:
+  - 27.14
+  - 15.96
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 91.96
+    - 115.13
+  - - 112.59
+    - 105.67
+  width: 6.5
+  surface: asphalt
+  smooth: false
+  grade: false
+  sidewalk: 2.0
+  trees: 12.0
+  cars: 0.1
+- id: block_1
+  kind: building
+  position:
+  - -25.99
+  - 224.12
+  - 0.0
+  size:
+  - 49.98
+  - 43.7
+  - 9.04
+  yaw_deg: 0.0
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: masonry
+  footprint:
+  - - -18.9
+    - 240.11
+  - - 11.25
+    - 230.73
+  - - 0.41
+    - 196.42
+  - - -30.29
+    - 205.98
+  - - -27.95
+    - 213.41
+  - - -32.71
+    - 214.9
+  - - -31.81
+    - 217.76
+  - - -36.98
+    - 219.38
+  - - -36.08
+    - 222.23
+  - - -38.73
+    - 223.05
+  - - -35.43
+    - 233.5
+  - - -33.49
+    - 232.91
+  - - -32.96
+    - 234.55
+  - - -26.04
+    - 232.4
+  - - -25.24
+    - 234.93
+  - - -20.96
+    - 233.59
+  roof_color: &id001
+  - 0.52
+  - 0.29
+  - 0.22
+- id: block_2
+  kind: building
+  position:
+  - -80.9
+  - -238.92
+  - 0.0
+  size:
+  - 118.35
+  - 37.45
+  - 4.0
+  yaw_deg: 0.0
+  color:
+  - 0.72
+  - 0.44
+  - 0.34
+  style: office
+  footprint:
+  - - -134.45
+    - -224.01
+  - - -128.79
+    - -241.33
+  - - -70.79
+    - -250.23
+  - - -29.31
+    - -260.06
+  - - -16.1
+    - -244.61
+  - - -74.57
+    - -229.62
+  - - -112.29
+    - -222.61
+- id: block_3
+  kind: building
+  position:
+  - 152.23
+  - -183.71
+  - 0.0
+  size:
+  - 64.15
+  - 101.13
+  - 18.82
+  yaw_deg: 0.0
+  color:
+  - 0.72
+  - 0.44
+  - 0.34
+  style: office
+  footprint:
+  - - 162.13
+    - -148.16
+  - - 174.38
+    - -155.65
+  - - 174.41
+    - -167.58
+  - - 120.16
+    - -249.29
+  - - 110.26
+    - -244.61
+  - - 166.84
+    - -160.8
+  - - 157.41
+    - -159.86
+- id: block_4
+  kind: building
+  position:
+  - 195.55
+  - -79.42
+  - 0.0
+  size:
+  - 62.71
+  - 102.54
+  - 13.89
+  yaw_deg: 0.0
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: office
+  footprint:
+  - - 214.45
+    - -34.39
+  - - 222.94
+    - -38.6
+  - - 229.55
+    - -47.03
+  - - 191.83
+    - -129.43
+  - - 175.32
+    - -133.18
+  - - 166.84
+    - -131.77
+  - - 169.67
+    - -117.26
+  - - 182.86
+    - -115.38
+  - - 211.15
+    - -49.84
+  - - 192.29
+    - -46.1
+  - - 194.18
+    - -30.64
+- id: block_5
+  kind: building
+  position:
+  - 169.27
+  - -88.29
+  - 0.0
+  size:
+  - 34.76
+  - 20.38
+  - 11.81
+  yaw_deg: 78.7
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: masonry
+  roof_color: *id001
+  roof: hip
+- id: block_6
+  kind: building
+  position:
+  - 217.55
+  - -148.87
+  - 0.0
+  size:
+  - 8.75
+  - 9.22
+  - 8.33
+  yaw_deg: 72.6
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: masonry
+  roof_color: *id001
+  roof: hip
+- id: block_7
+  kind: building
+  position:
+  - 90.96
+  - 236.17
+  - 0.0
+  size:
+  - 11.96
+  - 32.36
+  - 25.17
+  yaw_deg: 73.0
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: office
+- id: block_8
+  kind: building
+  position:
+  - 85.77
+  - 219.54
+  - 0.0
+  size:
+  - 11.96
+  - 32.35
+  - 15.91
+  yaw_deg: 72.9
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: masonry
+  roof_color: *id001
+  roof: hip
+- id: block_9
+  kind: building
+  position:
+  - 169.56
+  - 56.41
+  - 0.0
+  size:
+  - 67.15
+  - 58.95
+  - 10.87
+  yaw_deg: 0.0
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: masonry
+  footprint:
+  - - 160.04
+    - 87.65
+  - - 154.56
+    - 69.85
+  - - 130.33
+    - 77.2
+  - - 125.12
+    - 60.26
+  - - 136.25
+    - 56.88
+  - - 131.13
+    - 40.21
+  - - 169.1
+    - 28.7
+  - - 169.82
+    - 31.03
+  - - 177.51
+    - 28.7
+  - - 180.6
+    - 38.74
+  - - 178.62
+    - 42.97
+  - - 178.71
+    - 48.28
+  - - 188.93
+    - 45.28
+  - - 192.22
+    - 56.33
+  - - 181.74
+    - 59.42
+  - - 185.08
+    - 62.43
+  - - 189.53
+    - 64.68
+  - - 192.27
+    - 73.62
+  - - 184.2
+    - 76.07
+  - - 185.4
+    - 79.96
+- id: block_10
+  kind: building
+  position:
+  - 160.95
+  - 187.36
+  - 0.0
+  size:
+  - 13.09
+  - 23.0
+  - 9.86
+  yaw_deg: 82.2
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: masonry
+  roof_color: *id001
+  roof: hip
+- id: block_11
+  kind: building
+  position:
+  - 164.96
+  - 226.39
+  - 0.0
+  size:
+  - 27.54
+  - 27.17
+  - 19.07
+  yaw_deg: 84.6
+  color:
+  - 0.8
+  - 0.76
+  - 0.7
+  style: masonry
+- id: block_12
+  kind: building
+  position:
+  - 69.25
+  - -201.21
+  - 0.0
+  size:
+  - 13.58
+  - 32.55
+  - 8.79
+  yaw_deg: 74.1
+  color:
+  - 0.72
+  - 0.44
+  - 0.34
+  style: masonry
+  roof_color: *id001
+  roof: hip
+- id: block_13
+  kind: building
+  position:
+  - 39.13
+  - -198.56
+  - 0.0
+  size:
+  - 45.7
+  - 49.49
+  - 6.97
+  yaw_deg: 0.0
+  color:
+  - 0.8
+  - 0.76
+  - 0.7
+  style: masonry
+  footprint:
+  - - 29.39
+    - -176.67
+  - - 58.37
+    - -186.95
+  - - 55.51
+    - -190.23
+  - - 53.65
+    - -196.64
+  - - 37.35
+    - -192.79
+  - - 27.0
+    - -226.15
+  - - 12.67
+    - -220.46
+  roof_color: *id001
+- id: block_14
+  kind: building
+  position:
+  - 220.15
+  - -8.05
+  - 0.0
+  size:
+  - 30.6
+  - 21.1
+  - 23.84
+  yaw_deg: 73.0
+  color:
+  - 0.82
+  - 0.74
+  - 0.66
+  style: residential
+- id: block_15
+  kind: building
+  position:
+  - 196.47
+  - -2.02
+  - 0.0
+  size:
+  - 34.46
+  - 23.92
+  - 10.27
+  yaw_deg: 70.0
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: masonry
+  roof_color: *id001
+  roof: hip
+- id: block_16
+  kind: building
+  position:
+  - 164.52
+  - 8.95
+  - 0.0
+  size:
+  - 34.45
+  - 30.92
+  - 8.72
+  yaw_deg: 78.4
+  color:
+  - 0.8
+  - 0.76
+  - 0.7
+  style: masonry
+  roof_color: *id001
+- id: block_17
+  kind: building
+  position:
+  - 137.19
+  - 21.98
+  - 0.0
+  size:
+  - 17.68
+  - 18.94
+  - 4.0
+  yaw_deg: 76.5
+  color:
+  - 0.8
+  - 0.76
+  - 0.7
+  style: masonry
+  roof_color: *id001
+  roof: hip
+- id: block_18
+  kind: building
+  position:
+  - 134.45
+  - 2.21
+  - 0.0
+  size:
+  - 17.25
+  - 21.0
+  - 15.37
+  yaw_deg: 83.2
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: masonry
+  roof_color: *id001
+  roof: hip
+- id: block_19
+  kind: building
+  position:
+  - 101.62
+  - 4.57
+  - 0.0
+  size:
+  - 13.3
+  - 25.2
+  - 13.61
+  yaw_deg: 76.4
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: masonry
+  roof_color: *id001
+  roof: hip
+- id: block_20
+  kind: building
+  position:
+  - 103.38
+  - 30.38
+  - 0.0
+  size:
+  - 37.14
+  - 26.59
+  - 12.16
+  yaw_deg: 74.6
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: masonry
+  roof_color: *id001
+- id: block_21
+  kind: building
+  position:
+  - -162.23
+  - -17.62
+  - 0.0
+  size:
+  - 29.25
+  - 86.04
+  - 13.82
+  yaw_deg: 0.0
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: masonry
+  footprint:
+  - - -158.35
+    - 14.51
+  - - -159.44
+    - 9.41
+  - - -165.12
+    - 10.76
+  - - -166.88
+    - 1.07
+  - - -168.4
+    - -11.86
+  - - -169.32
+    - -19.78
+  - - -163.12
+    - -20.65
+  - - -160.79
+    - -20.98
+  - - -165.93
+    - -46.13
+  - - -169.32
+    - -68.71
+  - - -159.97
+    - -71.53
+  - - -140.08
+    - 12.5
+  roof_color: *id001
+- id: block_22
+  kind: building
+  position:
+  - -175.85
+  - -55.53
+  - 0.0
+  size:
+  - 22.77
+  - 18.62
+  - 4.0
+  yaw_deg: 77.1
+  color:
+  - 0.72
+  - 0.44
+  - 0.34
+  style: masonry
+  roof_color: *id001
+  roof: hip
+- id: block_23
+  kind: building
+  position:
+  - -235.79
+  - -11.07
+  - 0.0
+  size:
+  - 31.28
+  - 36.83
+  - 9.31
+  yaw_deg: 0.0
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: masonry
+  footprint:
+  - - -248.18
+    - -4.82
+  - - -251.7
+    - -30.09
+  - - -229.76
+    - -32.64
+  - - -227.59
+    - -11.0
+  - - -220.42
+    - -10.46
+  - - -221.91
+    - 4.19
+  - - -244.12
+    - 1.37
+  - - -242.62
+    - -5.08
+  roof_color: *id001
+- id: block_24
+  kind: building
+  position:
+  - -202.95
+  - 0.27
+  - 0.0
+  size:
+  - 18.64
+  - 16.51
+  - 11.16
+  yaw_deg: 4.4
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: masonry
+  roof_color: *id001
+  roof: hip
+- id: block_25
+  kind: building
+  position:
+  - -177.7
+  - 7.01
+  - 0.0
+  size:
+  - 19.77
+  - 22.05
+  - 4.74
+  yaw_deg: 0.0
+  color:
+  - 0.72
+  - 0.44
+  - 0.34
+  style: masonry
+  footprint:
+  - - -184.89
+    - 12.9
+  - - -187.19
+    - -6.73
+  - - -170.27
+    - -6.86
+  - - -167.43
+    - 15.19
+  - - -177.58
+    - 15.06
+  - - -178.8
+    - 12.5
+  roof_color: *id001
+- id: block_26
+  kind: building
+  position:
+  - -218.63
+  - -19.22
+  - 0.0
+  size:
+  - 18.0
+  - 15.46
+  - 4.6
+  yaw_deg: 0.0
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: masonry
+  footprint:
+  - - -225.65
+    - -11.3
+  - - -227.81
+    - -22.05
+  - - -222.94
+    - -22.19
+  - - -222.67
+    - -25.15
+  - - -211.57
+    - -26.76
+  - - -209.96
+    - -14.15
+  - - -209.81
+    - -12.91
+  roof_color: *id001
+- id: block_27
+  kind: building
+  position:
+  - -220.62
+  - -32.3
+  - 0.0
+  size:
+  - 15.44
+  - 13.57
+  - 6.43
+  yaw_deg: 0.0
+  color:
+  - 0.72
+  - 0.44
+  - 0.34
+  style: masonry
+  footprint:
+  - - -226.6
+    - -24.75
+  - - -227.0
+    - -33.35
+  - - -223.35
+    - -33.08
+  - - -222.8
+    - -36.31
+  - - -212.37
+    - -38.32
+  - - -211.57
+    - -27.97
+  roof_color: *id001
+- id: block_28
+  kind: building
+  position:
+  - -184.89
+  - -21.59
+  - 0.0
+  size:
+  - 46.84
+  - 34.64
+  - 4.0
+  yaw_deg: 0.0
+  color:
+  - 0.72
+  - 0.44
+  - 0.34
+  style: masonry
+  footprint:
+  - - -194.23
+    - -17.21
+  - - -199.65
+    - -37.65
+  - - -166.35
+    - -43.03
+  - - -163.12
+    - -20.65
+  - - -169.32
+    - -19.78
+  - - -168.4
+    - -11.86
+  - - -208.12
+    - -8.39
+  - - -209.96
+    - -14.15
+  roof_color: *id001
+- id: block_29
+  kind: building
+  position:
+  - -236.29
+  - -138.73
+  - 0.0
+  size:
+  - 39.26
+  - 54.45
+  - 8.2
+  yaw_deg: 0.0
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: masonry
+  footprint:
+  - - -240.54
+    - -103.81
+  - - -218.2
+    - -109.85
+  - - -226.73
+    - -141.18
+  - - -222.4
+    - -142.25
+  - - -226.84
+    - -153.43
+  - - -228.76
+    - -158.26
+  - - -237.02
+    - -155.71
+  - - -235.26
+    - -149.12
+  - - -257.46
+    - -141.72
+  - - -255.71
+    - -134.18
+  - - -250.3
+    - -136.47
+  roof_color: *id001
+- id: block_30
+  kind: building
+  position:
+  - -180.17
+  - -103.29
+  - 0.0
+  size:
+  - 35.2
+  - 61.71
+  - 30.71
+  yaw_deg: 0.0
+  color:
+  - 0.82
+  - 0.74
+  - 0.66
+  style: residential
+  footprint:
+  - - -183.27
+    - -70.72
+  - - -159.71
+    - -77.46
+  - - -174.88
+    - -126.52
+  - - -177.31
+    - -132.44
+  - - -188.3
+    - -128.66
+  - - -194.91
+    - -126.39
+  - - -192.75
+    - -118.73
+  - - -183.81
+    - -122.36
+  - - -175.55
+    - -93.19
+  - - -172.84
+    - -84.04
+  - - -173.25
+    - -80.54
+  - - -185.44
+    - -78.39
+- id: block_31
+  kind: building
+  position:
+  - -195.26
+  - -142.38
+  - 0.0
+  size:
+  - 33.71
+  - 37.92
+  - 10.6
+  yaw_deg: 0.0
+  color:
+  - 0.8
+  - 0.76
+  - 0.7
+  style: masonry
+  footprint:
+  - - -188.3
+    - -128.66
+  - - -190.17
+    - -133.79
+  - - -207.51
+    - -127.74
+  - - -211.02
+    - -139.98
+  - - -195.32
+    - -145.48
+  - - -195.76
+    - -146.51
+  - - -202.09
+    - -161.21
+  - - -189.9
+    - -165.66
+  - - -177.31
+    - -132.44
+  roof_color: *id001
+- id: block_32
+  kind: building
+  position:
+  - -211.3
+  - -149.97
+  - 0.0
+  size:
+  - 17.06
+  - 26.89
+  - 16.4
+  yaw_deg: 70.2
+  color:
+  - 0.84
+  - 0.8
+  - 0.72
+  style: residential
+  roof_color: *id001
+  roof: hip
+- id: block_33
+  kind: building
+  position:
+  - 119.46
+  - -168.6
+  - 0.0
+  size:
+  - 20.17
+  - 37.37
+  - 7.32
+  yaw_deg: 82.0
+  color:
+  - 0.72
+  - 0.44
+  - 0.34
+  style: masonry
+  roof_color: *id001
+  roof: hip
+- id: block_34
+  kind: building
+  position:
+  - 116.07
+  - -190.1
+  - 0.0
+  size:
+  - 19.61
+  - 34.82
+  - 8.35
+  yaw_deg: 79.0
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: masonry
+  roof_color: *id001
+  roof: hip
+- id: block_35
+  kind: building
+  position:
+  - 132.44
+  - -149.6
+  - 0.0
+  size:
+  - 58.78
+  - 23.14
+  - 12.5
+  yaw_deg: 0.0
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: masonry
+  footprint:
+  - - 157.41
+    - -159.86
+  - - 103.35
+    - -153.67
+  - - 106.87
+    - -136.73
+  - - 162.13
+    - -148.16
+  roof_color: *id001
+- id: infill_1
+  kind: building
+  position:
+  - 0.7
+  - -18.86
+  - 0.0
+  size:
+  - 12.31
+  - 8.45
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_2
+  kind: building
+  position:
+  - 16.46
+  - -36.09
+  - 0.0
+  size:
+  - 12.64
+  - 7.26
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_3
+  kind: building
+  position:
+  - -151.05
+  - 99.1
+  - 0.0
+  size:
+  - 10.97
+  - 7.05
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_4
+  kind: building
+  position:
+  - -230.22
+  - -172.65
+  - 0.0
+  size:
+  - 8.83
+  - 6.9
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_5
+  kind: building
+  position:
+  - -39.46
+  - -39.39
+  - 0.0
+  size:
+  - 14.57
+  - 8.16
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_6
+  kind: building
+  position:
+  - -153.87
+  - -207.95
+  - 0.0
+  size:
+  - 12.05
+  - 6.77
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_7
+  kind: building
+  position:
+  - 110.48
+  - -221.47
+  - 0.0
+  size:
+  - 10.96
+  - 7.82
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_8
+  kind: building
+  position:
+  - 127.73
+  - 137.48
+  - 0.0
+  size:
+  - 12.33
+  - 9.66
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_9
+  kind: building
+  position:
+  - -24.04
+  - -107.95
+  - 0.0
+  size:
+  - 13.05
+  - 8.65
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_10
+  kind: building
+  position:
+  - 148.21
+  - 133.62
+  - 0.0
+  size:
+  - 15.77
+  - 8.43
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_11
+  kind: building
+  position:
+  - -170.42
+  - 97.9
+  - 0.0
+  size:
+  - 11.81
+  - 6.71
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_12
+  kind: building
+  position:
+  - 110.59
+  - -92.78
+  - 0.0
+  size:
+  - 15.12
+  - 8.07
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_13
+  kind: building
+  position:
+  - -6.99
+  - 56.96
+  - 0.0
+  size:
+  - 15.66
+  - 7.73
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_14
+  kind: building
+  position:
+  - -56.35
+  - 152.7
+  - 0.0
+  size:
+  - 11.08
+  - 7.66
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_15
+  kind: building
+  position:
+  - 34.22
+  - -18.01
+  - 0.0
+  size:
+  - 9.14
+  - 8.02
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_16
+  kind: building
+  position:
+  - 1.35
+  - 19.54
+  - 0.0
+  size:
+  - 11.89
+  - 7.06
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_17
+  kind: building
+  position:
+  - -61.87
+  - 114.48
+  - 0.0
+  size:
+  - 14.46
+  - 9.1
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_18
+  kind: building
+  position:
+  - 87.79
+  - -152.89
+  - 0.0
+  size:
+  - 8.83
+  - 7.61
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_19
+  kind: building
+  position:
+  - 12.91
+  - 42.15
+  - 0.0
+  size:
+  - 11.44
+  - 8.8
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_20
+  kind: building
+  position:
+  - -132.95
+  - -95.29
+  - 0.0
+  size:
+  - 10.75
+  - 6.87
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_21
+  kind: building
+  position:
+  - 185.88
+  - 137.6
+  - 0.0
+  size:
+  - 10.53
+  - 7.37
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_22
+  kind: building
+  position:
+  - -118.39
+  - -172.37
+  - 0.0
+  size:
+  - 15.53
+  - 7.33
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_23
+  kind: building
+  position:
+  - 222.86
+  - 135.14
+  - 0.0
+  size:
+  - 10.02
+  - 6.29
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_24
+  kind: building
+  position:
+  - 108.39
+  - -110.01
+  - 0.0
+  size:
+  - 6.77
+  - 7.5
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_25
+  kind: building
+  position:
+  - -56.67
+  - -185.48
+  - 0.0
+  size:
+  - 12.87
+  - 7.24
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_26
+  kind: building
+  position:
+  - 32.42
+  - -57.1
+  - 0.0
+  size:
+  - 12.61
+  - 8.08
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_27
+  kind: building
+  position:
+  - -172.75
+  - 131.98
+  - 0.0
+  size:
+  - 12.54
+  - 8.4
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_28
+  kind: building
+  position:
+  - 206.2
+  - 112.03
+  - 0.0
+  size:
+  - 10.67
+  - 9.42
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_29
+  kind: building
+  position:
+  - 34.68
+  - -40.0
+  - 0.0
+  size:
+  - 10.94
+  - 8.26
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_30
+  kind: building
+  position:
+  - -60.54
+  - 207.49
+  - 0.0
+  size:
+  - 11.94
+  - 8.36
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_31
+  kind: building
+  position:
+  - 39.73
+  - 138.33
+  - 0.0
+  size:
+  - 9.92
+  - 5.99
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_32
+  kind: building
+  position:
+  - 111.83
+  - -75.86
+  - 0.0
+  size:
+  - 10.16
+  - 8.6
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_33
+  kind: building
+  position:
+  - -5.34
+  - 171.61
+  - 0.0
+  size:
+  - 12.53
+  - 8.66
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_34
+  kind: building
+  position:
+  - -154.63
+  - 209.55
+  - 0.0
+  size:
+  - 14.14
+  - 7.23
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_35
+  kind: building
+  position:
+  - 133.51
+  - -74.91
+  - 0.0
+  size:
+  - 14.61
+  - 7.96
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_36
+  kind: building
+  position:
+  - 36.6
+  - 75.73
+  - 0.0
+  size:
+  - 12.04
+  - 9.97
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_37
+  kind: building
+  position:
+  - -158.89
+  - 188.67
+  - 0.0
+  size:
+  - 11.53
+  - 7.05
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_38
+  kind: building
+  position:
+  - -101.8
+  - -35.31
+  - 0.0
+  size:
+  - 12.3
+  - 7.13
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_39
+  kind: building
+  position:
+  - -151.69
+  - 134.43
+  - 0.0
+  size:
+  - 9.48
+  - 6.08
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_40
+  kind: building
+  position:
+  - 116.0
+  - -57.2
+  - 0.0
+  size:
+  - 10.07
+  - 8.57
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_41
+  kind: building
+  position:
+  - -137.11
+  - -167.35
+  - 0.0
+  size:
+  - 10.75
+  - 8.28
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_42
+  kind: building
+  position:
+  - 31.13
+  - 98.17
+  - 0.0
+  size:
+  - 15.21
+  - 7.65
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_43
+  kind: building
+  position:
+  - 225.02
+  - -171.33
+  - 0.0
+  size:
+  - 14.83
+  - 9.01
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_44
+  kind: building
+  position:
+  - -22.05
+  - 190.62
+  - 0.0
+  size:
+  - 14.4
+  - 8.51
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_45
+  kind: building
+  position:
+  - -121.02
+  - 176.05
+  - 0.0
+  size:
+  - 14.87
+  - 9.17
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_46
+  kind: building
+  position:
+  - -208.62
+  - 58.06
+  - 0.0
+  size:
+  - 10.27
+  - 7.3
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_47
+  kind: building
+  position:
+  - 112.12
+  - -34.67
+  - 0.0
+  size:
+  - 11.06
+  - 7.01
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_48
+  kind: building
+  position:
+  - -97.75
+  - -172.8
+  - 0.0
+  size:
+  - 13.07
+  - 6.73
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_49
+  kind: building
+  position:
+  - -26.09
+  - 82.65
+  - 0.0
+  size:
+  - 13.78
+  - 9.45
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_50
+  kind: building
+  position:
+  - -226.3
+  - 24.34
+  - 0.0
+  size:
+  - 9.85
+  - 6.85
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_51
+  kind: building
+  position:
+  - -134.2
+  - 189.97
+  - 0.0
+  size:
+  - 14.57
+  - 8.14
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_52
+  kind: building
+  position:
+  - -78.96
+  - -114.94
+  - 0.0
+  size:
+  - 12.11
+  - 7.37
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_53
+  kind: building
+  position:
+  - 146.68
+  - -52.48
+  - 0.0
+  size:
+  - 12.63
+  - 8.91
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_54
+  kind: building
+  position:
+  - -97.15
+  - -91.5
+  - 0.0
+  size:
+  - 10.71
+  - 7.16
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_55
+  kind: building
+  position:
+  - 72.4
+  - -185.01
+  - 0.0
+  size:
+  - 12.46
+  - 7.61
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_56
+  kind: building
+  position:
+  - 222.64
+  - 93.75
+  - 0.0
+  size:
+  - 10.48
+  - 9.83
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_57
+  kind: building
+  position:
+  - -193.54
+  - 213.33
+  - 0.0
+  size:
+  - 13.75
+  - 7.32
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_58
+  kind: building
+  position:
+  - 145.0
+  - 153.13
+  - 0.0
+  size:
+  - 8.46
+  - 6.38
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_59
+  kind: building
+  position:
+  - 228.47
+  - 76.53
+  - 0.0
+  size:
+  - 9.13
+  - 8.44
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_60
+  kind: building
+  position:
+  - -227.35
+  - 61.83
+  - 0.0
+  size:
+  - 15.3
+  - 8.8
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_61
+  kind: building
+  position:
+  - -45.13
+  - 132.97
+  - 0.0
+  size:
+  - 12.53
+  - 7.93
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_62
+  kind: building
+  position:
+  - -78.48
+  - 156.35
+  - 0.0
+  size:
+  - 12.94
+  - 6.44
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_63
+  kind: building
+  position:
+  - 58.42
+  - 139.29
+  - 0.0
+  size:
+  - 12.62
+  - 7.93
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_64
+  kind: building
+  position:
+  - -21.18
+  - -204.6
+  - 0.0
+  size:
+  - 12.56
+  - 9.49
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_65
+  kind: building
+  position:
+  - -134.08
+  - 228.26
+  - 0.0
+  size:
+  - 13.44
+  - 9.0
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_66
+  kind: building
+  position:
+  - 90.24
+  - -52.58
+  - 0.0
+  size:
+  - 14.89
+  - 8.78
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_67
+  kind: building
+  position:
+  - -37.32
+  - -230.04
+  - 0.0
+  size:
+  - 12.5
+  - 7.2
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_68
+  kind: building
+  position:
+  - 131.5
+  - -96.04
+  - 0.0
+  size:
+  - 9.21
+  - 6.53
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_69
+  kind: building
+  position:
+  - -175.73
+  - 171.26
+  - 0.0
+  size:
+  - 11.38
+  - 9.18
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_70
+  kind: building
+  position:
+  - -119.51
+  - -32.05
+  - 0.0
+  size:
+  - 10.21
+  - 9.44
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_71
+  kind: building
+  position:
+  - 223.26
+  - -228.27
+  - 0.0
+  size:
+  - 10.55
+  - 8.88
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_72
+  kind: building
+  position:
+  - 53.89
+  - 24.76
+  - 0.0
+  size:
+  - 10.64
+  - 8.86
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_73
+  kind: building
+  position:
+  - -229.67
+  - -74.81
+  - 0.0
+  size:
+  - 11.55
+  - 8.27
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_74
+  kind: building
+  position:
+  - -56.04
+  - -20.23
+  - 0.0
+  size:
+  - 14.0
+  - 7.88
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_75
+  kind: building
+  position:
+  - -44.01
+  - -109.12
+  - 0.0
+  size:
+  - 11.96
+  - 7.71
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_76
+  kind: building
+  position:
+  - 88.37
+  - 174.82
+  - 0.0
+  size:
+  - 15.23
+  - 8.15
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_77
+  kind: building
+  position:
+  - 19.02
+  - -16.41
+  - 0.0
+  size:
+  - 8.56
+  - 8.08
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_78
+  kind: building
+  position:
+  - -172.92
+  - 57.32
+  - 0.0
+  size:
+  - 14.26
+  - 8.65
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_79
+  kind: building
+  position:
+  - 74.29
+  - -132.63
+  - 0.0
+  size:
+  - 10.43
+  - 6.74
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_80
+  kind: building
+  position:
+  - 69.68
+  - 152.33
+  - 0.0
+  size:
+  - 12.98
+  - 7.72
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_81
+  kind: building
+  position:
+  - -45.15
+  - 39.71
+  - 0.0
+  size:
+  - 6.94
+  - 7.87
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_82
+  kind: building
+  position:
+  - 206.83
+  - 80.5
+  - 0.0
+  size:
+  - 10.5
+  - 7.12
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_83
+  kind: building
+  position:
+  - -113.2
+  - 228.44
+  - 0.0
+  size:
+  - 12.73
+  - 8.15
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_84
+  kind: building
+  position:
+  - 165.82
+  - -55.32
+  - 0.0
+  size:
+  - 10.1
+  - 9.11
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_85
+  kind: building
+  position:
+  - -94.48
+  - 56.8
+  - 0.0
+  size:
+  - 12.3
+  - 9.22
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_86
+  kind: building
+  position:
+  - -195.01
+  - 194.72
+  - 0.0
+  size:
+  - 13.3
+  - 9.84
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_87
+  kind: building
+  position:
+  - -0.93
+  - -153.36
+  - 0.0
+  size:
+  - 13.83
+  - 8.23
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_88
+  kind: building
+  position:
+  - -196.48
+  - 112.94
+  - 0.0
+  size:
+  - 12.8
+  - 9.49
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_89
+  kind: building
+  position:
+  - -63.34
+  - 78.17
+  - 0.0
+  size:
+  - 13.36
+  - 9.48
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_90
+  kind: building
+  position:
+  - 34.46
+  - 175.72
+  - 0.0
+  size:
+  - 10.54
+  - 9.92
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_91
+  kind: building
+  position:
+  - 14.45
+  - 175.17
+  - 0.0
+  size:
+  - 9.63
+  - 7.6
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_92
+  kind: building
+  position:
+  - -3.88
+  - -114.03
+  - 0.0
+  size:
+  - 8.73
+  - 5.82
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_93
+  kind: building
+  position:
+  - 68.94
+  - 174.75
+  - 0.0
+  size:
+  - 10.6
+  - 8.7
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_94
+  kind: building
+  position:
+  - -114.49
+  - -13.62
+  - 0.0
+  size:
+  - 10.61
+  - 8.27
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_95
+  kind: building
+  position:
+  - 51.58
+  - 170.72
+  - 0.0
+  size:
+  - 8.21
+  - 6.55
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_96
+  kind: building
+  position:
+  - 34.47
+  - 195.52
+  - 0.0
+  size:
+  - 14.82
+  - 7.28
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_97
+  kind: building
+  position:
+  - 169.2
+  - -36.24
+  - 0.0
+  size:
+  - 13.68
+  - 7.31
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_98
+  kind: building
+  position:
+  - -193.43
+  - 134.42
+  - 0.0
+  size:
+  - 13.74
+  - 7.37
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_99
+  kind: building
+  position:
+  - 210.94
+  - 40.72
+  - 0.0
+  size:
+  - 15.83
+  - 7.96
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_100
+  kind: building
+  position:
+  - 49.91
+  - -74.35
+  - 0.0
+  size:
+  - 11.9
+  - 7.41
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_101
+  kind: building
+  position:
+  - 36.75
+  - 153.57
+  - 0.0
+  size:
+  - 12.66
+  - 7.55
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_102
+  kind: building
+  position:
+  - 1.65
+  - 101.28
+  - 0.0
+  size:
+  - 14.78
+  - 9.98
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_103
+  kind: building
+  position:
+  - -228.87
+  - 212.96
+  - 0.0
+  size:
+  - 12.27
+  - 7.8
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_104
+  kind: building
+  position:
+  - -139.24
+  - -111.87
+  - 0.0
+  size:
+  - 13.88
+  - 9.99
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_105
+  kind: building
+  position:
+  - 96.06
+  - -71.34
+  - 0.0
+  size:
+  - 11.08
+  - 9.16
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_106
+  kind: building
+  position:
+  - -61.06
+  - -95.66
+  - 0.0
+  size:
+  - 12.11
+  - 8.83
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_107
+  kind: building
+  position:
+  - 56.11
+  - -226.04
+  - 0.0
+  size:
+  - 14.72
+  - 7.98
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_108
+  kind: building
+  position:
+  - 59.1
+  - 82.4
+  - 0.0
+  size:
+  - 14.45
+  - 9.93
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_109
+  kind: building
+  position:
+  - 95.24
+  - -221.67
+  - 0.0
+  size:
+  - 11.4
+  - 9.44
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_110
+  kind: building
+  position:
+  - -195.16
+  - -107.33
+  - 0.0
+  size:
+  - 6.54
+  - 7.18
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_111
+  kind: building
+  position:
+  - 55.91
+  - -19.55
+  - 0.0
+  size:
+  - 9.15
+  - 6.55
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_112
+  kind: building
+  position:
+  - 208.25
+  - 60.94
+  - 0.0
+  size:
+  - 11.1
+  - 10.0
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_113
+  kind: building
+  position:
+  - -228.3
+  - -207.89
+  - 0.0
+  size:
+  - 13.84
+  - 8.7
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_114
+  kind: building
+  position:
+  - 17.72
+  - 207.6
+  - 0.0
+  size:
+  - 11.39
+  - 7.24
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_115
+  kind: building
+  position:
+  - -214.67
+  - -187.36
+  - 0.0
+  size:
+  - 10.19
+  - 8.57
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_116
+  kind: building
+  position:
+  - 148.62
+  - -31.37
+  - 0.0
+  size:
+  - 12.78
+  - 7.27
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_117
+  kind: building
+  position:
+  - -190.76
+  - 63.85
+  - 0.0
+  size:
+  - 11.2
+  - 7.22
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_118
+  kind: building
+  position:
+  - -149.99
+  - -148.27
+  - 0.0
+  size:
+  - 10.4
+  - 6.94
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_119
+  kind: building
+  position:
+  - 13.07
+  - -53.48
+  - 0.0
+  size:
+  - 9.88
+  - 8.97
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_120
+  kind: building
+  position:
+  - 56.13
+  - -51.12
+  - 0.0
+  size:
+  - 11.89
+  - 7.28
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_121
+  kind: building
+  position:
+  - 188.17
+  - 118.41
+  - 0.0
+  size:
+  - 15.85
+  - 9.0
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_122
+  kind: building
+  position:
+  - 32.19
+  - 56.79
+  - 0.0
+  size:
+  - 9.68
+  - 9.48
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_123
+  kind: building
+  position:
+  - -113.66
+  - 190.94
+  - 0.0
+  size:
+  - 9.25
+  - 6.6
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_124
+  kind: building
+  position:
+  - 221.77
+  - 173.84
+  - 0.0
+  size:
+  - 11.69
+  - 9.13
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_125
+  kind: building
+  position:
+  - -230.84
+  - -228.79
+  - 0.0
+  size:
+  - 11.41
+  - 7.21
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_126
+  kind: building
+  position:
+  - 18.24
+  - -132.69
+  - 0.0
+  size:
+  - 12.98
+  - 7.55
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_127
+  kind: building
+  position:
+  - -5.18
+  - -36.78
+  - 0.0
+  size:
+  - 7.44
+  - 6.92
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_128
+  kind: building
+  position:
+  - 74.45
+  - 64.0
+  - 0.0
+  size:
+  - 15.39
+  - 9.22
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_129
+  kind: building
+  position:
+  - 227.55
+  - 231.02
+  - 0.0
+  size:
+  - 8.25
+  - 6.97
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_130
+  kind: building
+  position:
+  - -113.61
+  - -93.01
+  - 0.0
+  size:
+  - 6.94
+  - 6.97
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_131
+  kind: building
+  position:
+  - -102.15
+  - -127.73
+  - 0.0
+  size:
+  - 14.58
+  - 9.46
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_132
+  kind: building
+  position:
+  - 11.91
+  - 59.61
+  - 0.0
+  size:
+  - 10.7
+  - 7.26
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_133
+  kind: building
+  position:
+  - -133.18
+  - 97.9
+  - 0.0
+  size:
+  - 6.59
+  - 6.26
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_134
+  kind: building
+  position:
+  - -209.11
+  - -89.6
+  - 0.0
+  size:
+  - 15.87
+  - 9.06
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_135
+  kind: building
+  position:
+  - -4.6
+  - -185.34
+  - 0.0
+  size:
+  - 14.97
+  - 9.21
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_136
+  kind: building
+  position:
+  - -215.08
+  - 36.48
+  - 0.0
+  size:
+  - 11.51
+  - 7.4
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_137
+  kind: building
+  position:
+  - -172.47
+  - 208.39
+  - 0.0
+  size:
+  - 13.77
+  - 7.6
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_138
+  kind: building
+  position:
+  - 169.66
+  - 139.52
+  - 0.0
+  size:
+  - 10.56
+  - 8.3
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_139
+  kind: building
+  position:
+  - 189.5
+  - 150.09
+  - 0.0
+  size:
+  - 10.06
+  - 8.11
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_140
+  kind: building
+  position:
+  - -83.17
+  - -132.6
+  - 0.0
+  size:
+  - 6.76
+  - 7.23
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_141
+  kind: building
+  position:
+  - 165.11
+  - 96.03
+  - 0.0
+  size:
+  - 11.37
+  - 6.75
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_142
+  kind: building
+  position:
+  - -81.0
+  - 75.44
+  - 0.0
+  size:
+  - 7.39
+  - 6.63
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_143
+  kind: building
+  position:
+  - -138.06
+  - 119.14
+  - 0.0
+  size:
+  - 12.37
+  - 9.43
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_144
+  kind: building
+  position:
+  - -63.21
+  - 132.93
+  - 0.0
+  size:
+  - 13.19
+  - 7.44
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_145
+  kind: building
+  position:
+  - -193.8
+  - 41.05
+  - 0.0
+  size:
+  - 14.16
+  - 7.31
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_146
+  kind: building
+  position:
+  - 149.11
+  - 112.0
+  - 0.0
+  size:
+  - 9.55
+  - 8.28
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_147
+  kind: building
+  position:
+  - -64.2
+  - 43.34
+  - 0.0
+  size:
+  - 13.86
+  - 8.15
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_148
+  kind: building
+  position:
+  - 130.9
+  - 155.76
+  - 0.0
+  size:
+  - 6.55
+  - 7.37
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_149
+  kind: building
+  position:
+  - -155.57
+  - -172.46
+  - 0.0
+  size:
+  - 13.18
+  - 8.8
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_150
+  kind: building
+  position:
+  - 202.94
+  - 95.85
+  - 0.0
+  size:
+  - 8.55
+  - 7.14
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_151
+  kind: building
+  position:
+  - 20.1
+  - 78.59
+  - 0.0
+  size:
+  - 13.25
+  - 8.36
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_152
+  kind: building
+  position:
+  - 31.84
+  - -78.07
+  - 0.0
+  size:
+  - 10.41
+  - 8.65
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_153
+  kind: building
+  position:
+  - -97.07
+  - 37.01
+  - 0.0
+  size:
+  - 10.59
+  - 6.77
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_154
+  kind: building
+  position:
+  - 50.79
+  - 100.15
+  - 0.0
+  size:
+  - 5.59
+  - 7.28
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_155
+  kind: building
+  position:
+  - -36.63
+  - -19.13
+  - 0.0
+  size:
+  - 8.79
+  - 7.35
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_156
+  kind: building
+  position:
+  - 75.58
+  - -223.73
+  - 0.0
+  size:
+  - 8.08
+  - 7.31
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_157
+  kind: building
+  position:
+  - -55.63
+  - -171.73
+  - 0.0
+  size:
+  - 9.38
+  - 7.69
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_158
+  kind: building
+  position:
+  - 74.45
+  - 192.22
+  - 0.0
+  size:
+  - 14.16
+  - 7.07
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_159
+  kind: building
+  position:
+  - -18.74
+  - -54.7
+  - 0.0
+  size:
+  - 11.59
+  - 8.05
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_160
+  kind: building
+  position:
+  - 34.99
+  - 40.1
+  - 0.0
+  size:
+  - 13.41
+  - 7.94
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_161
+  kind: building
+  position:
+  - -172.95
+  - -205.31
+  - 0.0
+  size:
+  - 11.01
+  - 9.88
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_162
+  kind: building
+  position:
+  - 55.07
+  - 60.97
+  - 0.0
+  size:
+  - 14.1
+  - 8.01
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_163
+  kind: building
+  position:
+  - 90.89
+  - -35.93
+  - 0.0
+  size:
+  - 10.71
+  - 7.32
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_164
+  kind: building
+  position:
+  - 133.22
+  - 100.59
+  - 0.0
+  size:
+  - 11.59
+  - 8.89
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_165
+  kind: building
+  position:
+  - 77.06
+  - -96.08
+  - 0.0
+  size:
+  - 9.36
+  - 7.03
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_166
+  kind: building
+  position:
+  - -22.7
+  - -37.98
+  - 0.0
+  size:
+  - 8.41
+  - 8.47
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_167
+  kind: building
+  position:
+  - 228.05
+  - 115.79
+  - 0.0
+  size:
+  - 10.01
+  - 7.85
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_168
+  kind: building
+  position:
+  - -158.88
+  - -188.47
+  - 0.0
+  size:
+  - 7.9
+  - 7.34
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_169
+  kind: building
+  position:
+  - -175.07
+  - 37.3
+  - 0.0
+  size:
+  - 12.17
+  - 8.57
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_170
+  kind: building
+  position:
+  - 74.08
+  - 41.59
+  - 0.0
+  size:
+  - 11.89
+  - 7.07
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_171
+  kind: building
+  position:
+  - -96.08
+  - 81.5
+  - 0.0
+  size:
+  - 8.72
+  - 8.74
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_172
+  kind: building
+  position:
+  - 225.71
+  - 55.29
+  - 0.0
+  size:
+  - 13.86
+  - 8.6
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_173
+  kind: building
+  position:
+  - -78.38
+  - -88.95
+  - 0.0
+  size:
+  - 12.11
+  - 6.88
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_174
+  kind: building
+  position:
+  - -196.55
+  - 171.56
+  - 0.0
+  size:
+  - 6.89
+  - 6.37
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_175
+  kind: building
+  position:
+  - -21.91
+  - -131.76
+  - 0.0
+  size:
+  - 11.82
+  - 8.78
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_176
+  kind: building
+  position:
+  - -173.68
+  - 189.79
+  - 0.0
+  size:
+  - 9.0
+  - 6.18
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_177
+  kind: building
+  position:
+  - 227.85
+  - 193.06
+  - 0.0
+  size:
+  - 12.35
+  - 8.52
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_178
+  kind: building
+  position:
+  - -174.86
+  - -226.14
+  - 0.0
+  size:
+  - 10.66
+  - 7.02
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_179
+  kind: building
+  position:
+  - -40.17
+  - -58.93
+  - 0.0
+  size:
+  - 7.4
+  - 5.64
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_180
+  kind: building
+  position:
+  - -60.17
+  - -36.69
+  - 0.0
+  size:
+  - 8.92
+  - 7.47
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_181
+  kind: building
+  position:
+  - 151.63
+  - -73.57
+  - 0.0
+  size:
+  - 8.4
+  - 5.66
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_182
+  kind: building
+  position:
+  - 188.88
+  - -58.82
+  - 0.0
+  size:
+  - 11.9
+  - 6.6
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_183
+  kind: building
+  position:
+  - -1.79
+  - 154.52
+  - 0.0
+  size:
+  - 6.99
+  - 6.3
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_184
+  kind: building
+  position:
+  - 76.91
+  - 81.64
+  - 0.0
+  size:
+  - 9.26
+  - 7.99
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_185
+  kind: building
+  position:
+  - 70.6
+  - -148.7
+  - 0.0
+  size:
+  - 12.86
+  - 8.93
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_186
+  kind: building
+  position:
+  - 229.92
+  - 19.55
+  - 0.0
+  size:
+  - 14.94
+  - 9.96
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_187
+  kind: building
+  position:
+  - -229.59
+  - 40.05
+  - 0.0
+  size:
+  - 9.65
+  - 6.7
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_188
+  kind: building
+  position:
+  - -151.97
+  - 58.61
+  - 0.0
+  size:
+  - 11.27
+  - 8.34
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_189
+  kind: building
+  position:
+  - 203.49
+  - 135.47
+  - 0.0
+  size:
+  - 11.04
+  - 6.31
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_190
+  kind: building
+  position:
+  - -38.51
+  - -192.18
+  - 0.0
+  size:
+  - 10.03
+  - 8.34
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_191
+  kind: building
+  position:
+  - -55.73
+  - 24.63
+  - 0.0
+  size:
+  - 5.52
+  - 5.27
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_192
+  kind: building
+  position:
+  - -231.81
+  - 191.5
+  - 0.0
+  size:
+  - 12.07
+  - 7.83
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_193
+  kind: building
+  position:
+  - -151.76
+  - 228.19
+  - 0.0
+  size:
+  - 8.04
+  - 7.41
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_194
+  kind: building
+  position:
+  - 186.16
+  - 101.87
+  - 0.0
+  size:
+  - 9.9
+  - 7.77
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_195
+  kind: building
+  position:
+  - -112.25
+  - 210.05
+  - 0.0
+  size:
+  - 10.09
+  - 8.56
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_196
+  kind: building
+  position:
+  - 15.25
+  - 151.19
+  - 0.0
+  size:
+  - 13.71
+  - 8.78
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_197
+  kind: building
+  position:
+  - -74.45
+  - -53.53
+  - 0.0
+  size:
+  - 12.49
+  - 9.98
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_198
+  kind: building
+  position:
+  - 54.02
+  - -150.26
+  - 0.0
+  size:
+  - 8.72
+  - 5.37
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_199
+  kind: building
+  position:
+  - 17.53
+  - -75.97
+  - 0.0
+  size:
+  - 10.11
+  - 8.15
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_200
+  kind: building
+  position:
+  - 224.83
+  - -210.86
+  - 0.0
+  size:
+  - 12.57
+  - 8.65
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_201
+  kind: building
+  position:
+  - 36.05
+  - 21.8
+  - 0.0
+  size:
+  - 13.62
+  - 7.71
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_202
+  kind: building
+  position:
+  - -17.52
+  - -226.6
+  - 0.0
+  size:
+  - 9.82
+  - 9.27
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_203
+  kind: building
+  position:
+  - -21.11
+  - -149.43
+  - 0.0
+  size:
+  - 13.78
+  - 7.19
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_204
+  kind: building
+  position:
+  - -0.31
+  - -205.32
+  - 0.0
+  size:
+  - 11.17
+  - 8.0
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_205
+  kind: building
+  position:
+  - 169.58
+  - 119.64
+  - 0.0
+  size:
+  - 9.95
+  - 6.93
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_206
+  kind: building
+  position:
+  - -158.66
+  - 40.15
+  - 0.0
+  size:
+  - 10.37
+  - 6.8
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_207
+  kind: building
+  position:
+  - -81.35
+  - -33.25
+  - 0.0
+  size:
+  - 12.68
+  - 9.34
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_208
+  kind: building
+  position:
+  - -207.24
+  - -172.23
+  - 0.0
+  size:
+  - 9.6
+  - 7.17
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_209
+  kind: building
+  position:
+  - 13.29
+  - 192.11
+  - 0.0
+  size:
+  - 12.43
+  - 7.9
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_210
+  kind: building
+  position:
+  - 90.94
+  - -171.9
+  - 0.0
+  size:
+  - 7.39
+  - 7.12
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_211
+  kind: building
+  position:
+  - -41.31
+  - -134.35
+  - 0.0
+  size:
+  - 15.12
+  - 8.51
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_212
+  kind: building
+  position:
+  - -19.7
+  - -16.71
+  - 0.0
+  size:
+  - 11.72
+  - 7.23
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_213
+  kind: building
+  position:
+  - 0.86
+  - -74.82
+  - 0.0
+  size:
+  - 11.89
+  - 7.21
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_214
+  kind: building
+  position:
+  - -99.17
+  - -210.82
+  - 0.0
+  size:
+  - 13.6
+  - 8.35
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_215
+  kind: building
+  position:
+  - -78.04
+  - 93.42
+  - 0.0
+  size:
+  - 11.43
+  - 7.08
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_216
+  kind: building
+  position:
+  - 228.16
+  - 209.51
+  - 0.0
+  size:
+  - 12.91
+  - 6.39
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_217
+  kind: building
+  position:
+  - 130.28
+  - -35.89
+  - 0.0
+  size:
+  - 11.27
+  - 9.51
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_218
+  kind: building
+  position:
+  - -175.72
+  - 115.27
+  - 0.0
+  size:
+  - 11.05
+  - 9.0
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_219
+  kind: building
+  position:
+  - -157.15
+  - 117.68
+  - 0.0
+  size:
+  - 9.43
+  - 7.67
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_220
+  kind: building
+  position:
+  - 77.21
+  - 132.99
+  - 0.0
+  size:
+  - 11.87
+  - 9.48
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_221
+  kind: building
+  position:
+  - 208.67
+  - 25.4
+  - 0.0
+  size:
+  - 7.46
+  - 5.89
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_222
+  kind: building
+  position:
+  - -3.84
+  - 77.05
+  - 0.0
+  size:
+  - 10.54
+  - 8.86
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_223
+  kind: building
+  position:
+  - -93.19
+  - 96.98
+  - 0.0
+  size:
+  - 8.54
+  - 7.51
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_224
+  kind: building
+  position:
+  - -233.1
+  - -190.85
+  - 0.0
+  size:
+  - 7.92
+  - 7.48
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_225
+  kind: building
+  position:
+  - 146.16
+  - -92.92
+  - 0.0
+  size:
+  - 7.37
+  - 6.37
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_226
+  kind: building
+  position:
+  - 131.08
+  - -114.51
+  - 0.0
+  size:
+  - 8.52
+  - 6.07
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_227
+  kind: building
+  position:
+  - -74.96
+  - 120.1
+  - 0.0
+  size:
+  - 10.04
+  - 7.9
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_228
+  kind: building
+  position:
+  - 87.9
+  - 152.53
+  - 0.0
+  size:
+  - 8.61
+  - 7.06
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_229
+  kind: building
+  position:
+  - -3.0
+  - 36.17
+  - 0.0
+  size:
+  - 9.08
+  - 7.56
+  - 9.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_230
+  kind: building
+  position:
+  - -1.15
+  - -134.91
+  - 0.0
+  size:
+  - 11.61
+  - 9.88
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_231
+  kind: building
+  position:
+  - -17.46
+  - 100.93
+  - 0.0
+  size:
+  - 11.69
+  - 7.25
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_232
+  kind: building
+  position:
+  - 172.8
+  - 156.13
+  - 0.0
+  size:
+  - 13.61
+  - 9.73
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_233
+  kind: building
+  position:
+  - 76.37
+  - -170.26
+  - 0.0
+  size:
+  - 9.34
+  - 9.41
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_234
+  kind: building
+  position:
+  - -190.91
+  - 233.14
+  - 0.0
+  size:
+  - 6.97
+  - 6.09
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_235
+  kind: building
+  position:
+  - 34.73
+  - 228.66
+  - 0.0
+  size:
+  - 10.79
+  - 8.24
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_236
+  kind: building
+  position:
+  - -173.11
+  - 226.03
+  - 0.0
+  size:
+  - 14.4
+  - 9.42
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_237
+  kind: building
+  position:
+  - -188.58
+  - -91.19
+  - 0.0
+  size:
+  - 13.26
+  - 8.01
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_238
+  kind: building
+  position:
+  - -226.37
+  - -94.2
+  - 0.0
+  size:
+  - 6.39
+  - 5.27
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_239
+  kind: building
+  position:
+  - -78.32
+  - -12.85
+  - 0.0
+  size:
+  - 12.1
+  - 7.19
+  - 3.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_240
+  kind: building
+  position:
+  - 39.44
+  - 210.18
+  - 0.0
+  size:
+  - 9.88
+  - 6.53
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_241
+  kind: building
+  position:
+  - -230.96
+  - 231.86
+  - 0.0
+  size:
+  - 8.96
+  - 7.66
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_242
+  kind: building
+  position:
+  - 52.17
+  - -171.36
+  - 0.0
+  size:
+  - 8.34
+  - 5.56
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.82
+  - 0.8
+  - 0.76
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_243
+  kind: building
+  position:
+  - -97.47
+  - -110.22
+  - 0.0
+  size:
+  - 7.74
+  - 6.96
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_244
+  kind: building
+  position:
+  - -20.13
+  - 120.29
+  - 0.0
+  size:
+  - 8.65
+  - 5.55
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_245
+  kind: building
+  position:
+  - 54.76
+  - 42.72
+  - 0.0
+  size:
+  - 10.42
+  - 6.31
+  - 9.2
+  yaw_deg: 164.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_246
+  kind: building
+  position:
+  - 53.77
+  - 191.02
+  - 0.0
+  size:
+  - 9.61
+  - 6.89
+  - 3.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: infill_247
+  kind: building
+  position:
+  - -114.38
+  - -112.78
+  - 0.0
+  size:
+  - 9.37
+  - 6.69
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.78
+  - 0.74
+  - 0.68
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_248
+  kind: building
+  position:
+  - 190.83
+  - 215.31
+  - 0.0
+  size:
+  - 10.4
+  - 9.16
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.55
+  - 0.28
+  - 0.2
+- id: infill_249
+  kind: building
+  position:
+  - -20.37
+  - -69.77
+  - 0.0
+  size:
+  - 9.67
+  - 7.17
+  - 6.2
+  yaw_deg: 164.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_250
+  kind: building
+  position:
+  - -116.61
+  - -209.79
+  - 0.0
+  size:
+  - 8.26
+  - 6.62
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.7
+  - 0.62
+  - 0.5
+  style: house
+  roof_color:
+  - 0.62
+  - 0.3
+  - 0.2
+- id: infill_251
+  kind: building
+  position:
+  - -0.88
+  - -53.88
+  - 0.0
+  size:
+  - 8.63
+  - 6.68
+  - 6.2
+  yaw_deg: 74.5
+  color:
+  - 0.66
+  - 0.36
+  - 0.28
+  style: house
+  roof_color:
+  - 0.3
+  - 0.31
+  - 0.34
+- id: trees_1
+  kind: forest
+  position:
+  - 0.0
+  - 0.0
+  - 0.0
+  size:
+  - 474.0
+  - 474.0
+  - 9.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  count: 547
+  style: broadleaf
+  patchy: 0.6
+  margin: 2.0
+backdrop:
+  style: city
+  seed: 3
+  water: []
+budget:
+  wall: 4000000
+  lo: 3600000
+  hd: 800000
+title: 泉州 · 钟楼（古城）
+about: 泉州钟楼（古城）一带 480 米见方：路网、建筑轮廓、水系和绿地取自 OpenStreetMap（© OpenStreetMap contributors），286
+  栋楼，其中 251 栋是补的，立面和没标高度的楼的高度是按规则补的。

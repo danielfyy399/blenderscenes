@@ -1,0 +1,39 @@
+dataset: osm
+item: wuxi_sanyang
+kind: scene
+home: https://www.openstreetmap.org
+licence: ODbL 1.0：可以商用，要注明“© OpenStreetMap contributors”，改过的数据再分发要同样开放
+access: 公开；通过 Overpass API 按范围取（不用账号）
+imported_at: '2026-12-24 00:32:48'
+frame:
+  up: z
+  axes: x 东，y 北，原点在地块中心的地面
+  origin:
+    lat: 31.576
+    lon: 120.29821
+    datum: WGS-84
+  scale: 1.0
+  scale_verified: true
+  scale_from: 地图坐标按当地的经纬度长度换成米
+  heights: 1 栋有 height，0 栋按层数算，37 栋是猜的
+found:
+  water_share: 0.0
+  green_share: 0.0
+  car_parks: 0
+  street_km: 4.68
+  buildings: 49
+  height_from_map: 1
+  height_from_levels: 0
+  height_guessed: 37
+  built_share: 0.258
+  infill: 11
+  tallest: 200.0
+  landmarks: []
+  named:
+  - 百盛购物中心
+  - 汇金广场
+  - 秦古柳故居
+  - 中国银行
+  - 三凤桥肉庄
+  - 财神庙
+splats: 12541521

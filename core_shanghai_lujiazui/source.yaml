@@ -1,0 +1,40 @@
+dataset: osm
+item: shanghai_lujiazui
+kind: scene
+home: https://www.openstreetmap.org
+licence: ODbL 1.0：可以商用，要注明“© OpenStreetMap contributors”，改过的数据再分发要同样开放
+access: 公开；通过 Overpass API 按范围取（不用账号）
+imported_at: '2026-12-24 00:22:23'
+frame:
+  up: z
+  axes: x 东，y 北，原点在地块中心的地面
+  origin:
+    lat: 31.2365
+    lon: 121.5025
+    datum: WGS-84
+  scale: 1.0
+  scale_verified: true
+  scale_from: 地图坐标按当地的经纬度长度换成米
+  heights: 3 栋有 height，2 栋按层数算，10 栋是猜的
+found:
+  water_share: 0.0
+  green_share: 0.153
+  car_parks: 0
+  street_km: 9.58
+  buildings: 15
+  height_from_map: 3
+  height_from_levels: 2
+  height_guessed: 10
+  built_share: 0.261
+  infill: 0
+  tallest: 632.0
+  landmarks:
+  - 上海环球金融中心
+  - 上海中心大厦
+  - 金茂大厦
+  named:
+  - 上海中心大厦
+  - 金茂大厦
+  - 上海环球金融中心
+  - 自由贸易试验区览海国际广场
+splats: 11344615

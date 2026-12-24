@@ -1,0 +1,39 @@
+dataset: osm
+item: ningbo_sanjiangkou
+kind: scene
+home: https://www.openstreetmap.org
+licence: ODbL 1.0：可以商用，要注明“© OpenStreetMap contributors”，改过的数据再分发要同样开放
+access: 公开；通过 Overpass API 按范围取（不用账号）
+imported_at: '2026-12-24 00:31:15'
+frame:
+  up: z
+  axes: x 东，y 北，原点在地块中心的地面
+  origin:
+    lat: 29.8739
+    lon: 121.55295
+    datum: WGS-84
+  scale: 1.0
+  scale_verified: true
+  scale_from: 地图坐标按当地的经纬度长度换成米
+  heights: 1 栋有 height，10 栋按层数算，7 栋是猜的
+found:
+  water_share: 0.13
+  green_share: 0.154
+  car_parks: 0
+  street_km: 9.05
+  buildings: 28
+  height_from_map: 1
+  height_from_levels: 10
+  height_guessed: 7
+  built_share: 0.258
+  infill: 10
+  tallest: 138.0
+  landmarks: []
+  named:
+  - 银泰百货(宁波天一店)
+  - 中农信大厦
+  - 华联大厦
+  - 银泰百货(东门口店)
+  - 宁波第二百货
+  - 新华联商厦
+splats: 11591549

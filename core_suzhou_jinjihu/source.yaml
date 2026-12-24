@@ -1,0 +1,40 @@
+dataset: osm
+item: suzhou_jinjihu
+kind: scene
+home: https://www.openstreetmap.org
+licence: ODbL 1.0：可以商用，要注明“© OpenStreetMap contributors”，改过的数据再分发要同样开放
+access: 公开；通过 Overpass API 按范围取（不用账号）
+imported_at: '2026-12-24 00:26:30'
+frame:
+  up: z
+  axes: x 东，y 北，原点在地块中心的地面
+  origin:
+    lat: 31.319
+    lon: 120.67589
+    datum: WGS-84
+  scale: 1.0
+  scale_verified: true
+  scale_from: 地图坐标按当地的经纬度长度换成米
+  heights: 5 栋有 height，0 栋按层数算，12 栋是猜的
+found:
+  water_share: 0.093
+  green_share: 0.216
+  car_parks: 0
+  street_km: 6.54
+  buildings: 20
+  height_from_map: 5
+  height_from_levels: 0
+  height_guessed: 12
+  built_share: 0.54
+  infill: 0
+  tallest: 301.8
+  landmarks:
+  - 东方之门（地图上没有，按已知位置加的）
+  named:
+  - 苏州中心广场
+  - 苏州中心1号楼
+  - 苏州中心4号楼
+  - 苏州中心5号楼
+  - 苏州中心6号楼
+  - 苏州中心7号楼
+splats: 13142901

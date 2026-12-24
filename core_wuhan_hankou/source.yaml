@@ -1,0 +1,39 @@
+dataset: osm
+item: wuhan_hankou
+kind: scene
+home: https://www.openstreetmap.org
+licence: ODbL 1.0：可以商用，要注明“© OpenStreetMap contributors”，改过的数据再分发要同样开放
+access: 公开；通过 Overpass API 按范围取（不用账号）
+imported_at: '2026-12-24 00:28:50'
+frame:
+  up: z
+  axes: x 东，y 北，原点在地块中心的地面
+  origin:
+    lat: 30.58
+    lon: 114.28743
+    datum: WGS-84
+  scale: 1.0
+  scale_verified: true
+  scale_from: 地图坐标按当地的经纬度长度换成米
+  heights: 0 栋有 height，0 栋按层数算，25 栋是猜的
+found:
+  water_share: 0.0
+  green_share: 0.0
+  car_parks: 0
+  street_km: 3.92
+  buildings: 42
+  height_from_map: 0
+  height_from_levels: 0
+  height_guessed: 25
+  built_share: 0.306
+  infill: 17
+  tallest: 130.8
+  landmarks: []
+  named:
+  - 宝利国际广场
+  - 万达商业广场
+  - 平安大厦
+  - 四明银行汉口分行旧址
+  - 上海银行汉口分行旧址
+  - 江漢路站C出口
+splats: 12242276
