@@ -1,0 +1,39 @@
+dataset: osm
+item: us_denver
+kind: scene
+home: https://www.openstreetmap.org
+licence: ODbL 1.0：可以商用，要注明“© OpenStreetMap contributors”，改过的数据再分发要同样开放
+access: 公开；通过 Overpass API 按范围取（不用账号）
+imported_at: '2026-12-24 00:57:54'
+frame:
+  up: z
+  axes: x 东，y 北，原点在地块中心的地面
+  origin:
+    lat: 39.745
+    lon: -104.991
+    datum: WGS-84
+  scale: 1.0
+  scale_verified: true
+  scale_from: 地图坐标按当地的经纬度长度换成米
+  heights: 27 栋有 height，29 栋按层数算，2 栋是猜的
+found:
+  water_share: 0.0
+  green_share: 0.061
+  car_parks: 10
+  street_km: 16.58
+  buildings: 60
+  height_from_map: 27
+  height_from_levels: 29
+  height_guessed: 2
+  built_share: 0.452
+  infill: 2
+  tallest: 218.0
+  landmarks: []
+  named:
+  - Republic Plaza Building
+  - Block 162
+  - Grand Hyatt Denver
+  - 1600 Glenarm Place Apartments
+  - Johns Manville Plaza
+  - 633 17th Street
+splats: 11824992

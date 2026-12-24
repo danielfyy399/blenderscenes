@@ -1,0 +1,39 @@
+dataset: osm
+item: us_fort_worth
+kind: scene
+home: https://www.openstreetmap.org
+licence: ODbL 1.0：可以商用，要注明“© OpenStreetMap contributors”，改过的数据再分发要同样开放
+access: 公开；通过 Overpass API 按范围取（不用账号）
+imported_at: '2026-12-24 00:51:20'
+frame:
+  up: z
+  axes: x 东，y 北，原点在地块中心的地面
+  origin:
+    lat: 32.7555
+    lon: -97.3308
+    datum: WGS-84
+  scale: 1.0
+  scale_verified: true
+  scale_from: 地图坐标按当地的经纬度长度换成米
+  heights: 6 栋有 height，2 栋按层数算，53 栋是猜的
+found:
+  water_share: 0.0
+  green_share: 0.14
+  car_parks: 9
+  street_km: 15.61
+  buildings: 61
+  height_from_map: 6
+  height_from_levels: 2
+  height_guessed: 53
+  built_share: 0.431
+  infill: 0
+  tallest: 167.0
+  landmarks: []
+  named:
+  - Bank of America Tower
+  - Wells Fargo Tower
+  - Bass Performance Hall
+  - Courtyard Fort Worth Downtown/Blackstone
+  - Commerce Building
+  - Tarrant County Family Law Center
+splats: 11715956

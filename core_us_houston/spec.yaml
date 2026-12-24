@@ -1,0 +1,7561 @@
+ground:
+  size:
+  - 480.0
+  - 480.0
+  color:
+  - 0.5
+  - 0.5
+  - 0.48
+  surface: concrete
+sky:
+  color:
+  - 0.76
+  - 0.83
+  - 0.91
+  zenith:
+  - 0.4
+  - 0.57
+  - 0.83
+  strength: 0.6
+sun:
+  elevation_deg: 50.0
+  azimuth_deg: 35.0
+  strength: 2.0
+spawn:
+  position:
+  - 30.62
+  - -9.13
+  - 40.0
+  yaw_deg: 55.5
+objects:
+- id: park_1
+  kind: area
+  position:
+  - -235.0
+  - 161.5
+  - 0.0
+  size:
+  - 10.0
+  - 36.0
+  - 0.04
+  yaw_deg: 0.0
+  color:
+  - 0.36
+  - 0.46
+  - 0.24
+  points: &id001
+  - - -240.0
+    - 178.0
+  - - -240.0
+    - 142.0
+  - - -230.0
+    - 158.0
+  - - -230.0
+    - 168.0
+  surface: grass
+- id: park_trees_1
+  kind: forest
+  position:
+  - -235.0
+  - 160.0
+  - 0.0
+  size:
+  - 10.0
+  - 36.0
+  - 11.03
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  points: *id001
+  count: 5
+  style: broadleaf
+  patchy: 0.3
+  margin: 1.5
+- id: park_2
+  kind: area
+  position:
+  - -83.33
+  - 230.0
+  - 0.0
+  size:
+  - 66.0
+  - 30.0
+  - 0.04
+  yaw_deg: 0.0
+  color:
+  - 0.36
+  - 0.46
+  - 0.24
+  points: &id002
+  - - -120.0
+    - 240.0
+  - - -76.0
+    - 210.0
+  - - -54.0
+    - 240.0
+  surface: grass
+- id: park_trees_2
+  kind: forest
+  position:
+  - -87.0
+  - 225.0
+  - 0.0
+  size:
+  - 66.0
+  - 30.0
+  - 10.77
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  points: *id002
+  count: 28
+  style: broadleaf
+  patchy: 0.3
+  margin: 1.5
+- id: carpark_1
+  kind: area
+  position:
+  - -172.5
+  - -40.5
+  - 0.0
+  size:
+  - 112.0
+  - 112.0
+  - 0.03
+  yaw_deg: 0.0
+  color:
+  - 0.3
+  - 0.31
+  - 0.31
+  points:
+  - - -184.0
+    - 16.0
+  - - -228.0
+    - -50.0
+  - - -162.0
+    - -96.0
+  - - -116.0
+    - -32.0
+  surface: asphalt
+- id: parked_1
+  kind: car
+  position:
+  - -161.88
+  - -90.92
+  - 0.03
+  size:
+  - 4.76
+  - 1.88
+  - 1.8
+  yaw_deg: 144.8
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: parked_2
+  kind: car
+  position:
+  - -160.32
+  - -88.72
+  - 0.03
+  size:
+  - 5.1
+  - 1.84
+  - 1.51
+  yaw_deg: 144.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_3
+  kind: car
+  position:
+  - -157.21
+  - -84.31
+  - 0.03
+  size:
+  - 5.12
+  - 2.0
+  - 1.81
+  yaw_deg: 324.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_4
+  kind: car
+  position:
+  - -150.98
+  - -75.48
+  - 0.03
+  size:
+  - 4.39
+  - 1.89
+  - 1.72
+  yaw_deg: 144.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_5
+  kind: car
+  position:
+  - -149.42
+  - -73.28
+  - 0.03
+  size:
+  - 5.08
+  - 1.85
+  - 1.81
+  yaw_deg: 324.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_6
+  kind: car
+  position:
+  - -138.52
+  - -57.84
+  - 0.03
+  size:
+  - 4.96
+  - 1.94
+  - 1.48
+  yaw_deg: 324.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_7
+  kind: car
+  position:
+  - -133.85
+  - -51.22
+  - 0.03
+  size:
+  - 4.37
+  - 1.86
+  - 1.68
+  yaw_deg: 324.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_8
+  kind: car
+  position:
+  - -132.29
+  - -49.01
+  - 0.03
+  size:
+  - 4.94
+  - 1.91
+  - 1.82
+  yaw_deg: 144.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_9
+  kind: car
+  position:
+  - -129.18
+  - -44.6
+  - 0.03
+  size:
+  - 4.7
+  - 1.92
+  - 1.62
+  yaw_deg: 324.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_10
+  kind: car
+  position:
+  - -127.62
+  - -42.39
+  - 0.03
+  size:
+  - 4.47
+  - 1.92
+  - 1.75
+  yaw_deg: 324.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_11
+  kind: car
+  position:
+  - -124.51
+  - -37.98
+  - 0.03
+  size:
+  - 4.43
+  - 1.81
+  - 1.49
+  yaw_deg: 144.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_12
+  kind: car
+  position:
+  - -122.95
+  - -35.78
+  - 0.03
+  size:
+  - 4.77
+  - 1.85
+  - 1.55
+  yaw_deg: 144.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_13
+  kind: car
+  position:
+  - -121.39
+  - -33.57
+  - 0.03
+  size:
+  - 4.89
+  - 2.0
+  - 1.86
+  yaw_deg: 324.8
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: parked_14
+  kind: car
+  position:
+  - -163.34
+  - -83.28
+  - 0.03
+  size:
+  - 4.96
+  - 1.82
+  - 1.55
+  yaw_deg: 324.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_15
+  kind: car
+  position:
+  - -160.22
+  - -78.87
+  - 0.03
+  size:
+  - 4.43
+  - 1.94
+  - 1.47
+  yaw_deg: 324.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_16
+  kind: car
+  position:
+  - -155.55
+  - -72.25
+  - 0.03
+  size:
+  - 4.65
+  - 1.87
+  - 1.89
+  yaw_deg: 144.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_17
+  kind: car
+  position:
+  - -154.0
+  - -70.05
+  - 0.03
+  size:
+  - 5.17
+  - 1.94
+  - 1.67
+  yaw_deg: 144.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_18
+  kind: car
+  position:
+  - -152.44
+  - -67.84
+  - 0.03
+  size:
+  - 4.68
+  - 1.82
+  - 1.57
+  yaw_deg: 324.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_19
+  kind: car
+  position:
+  - -150.88
+  - -65.63
+  - 0.03
+  size:
+  - 4.69
+  - 1.81
+  - 1.66
+  yaw_deg: 144.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_20
+  kind: car
+  position:
+  - -149.32
+  - -63.43
+  - 0.03
+  size:
+  - 4.53
+  - 1.98
+  - 1.66
+  yaw_deg: 144.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_21
+  kind: car
+  position:
+  - -147.77
+  - -61.22
+  - 0.03
+  size:
+  - 4.99
+  - 1.96
+  - 1.52
+  yaw_deg: 324.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_22
+  kind: car
+  position:
+  - -146.21
+  - -59.02
+  - 0.03
+  size:
+  - 4.84
+  - 1.89
+  - 1.53
+  yaw_deg: 144.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_23
+  kind: car
+  position:
+  - -138.42
+  - -47.99
+  - 0.03
+  size:
+  - 4.89
+  - 1.83
+  - 1.76
+  yaw_deg: 144.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_24
+  kind: car
+  position:
+  - -136.87
+  - -45.78
+  - 0.03
+  size:
+  - 4.34
+  - 1.86
+  - 1.56
+  yaw_deg: 324.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_25
+  kind: car
+  position:
+  - -135.31
+  - -43.58
+  - 0.03
+  size:
+  - 4.62
+  - 1.99
+  - 1.74
+  yaw_deg: 144.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_26
+  kind: car
+  position:
+  - -133.75
+  - -41.37
+  - 0.03
+  size:
+  - 4.67
+  - 1.93
+  - 1.45
+  yaw_deg: 144.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_27
+  kind: car
+  position:
+  - -132.2
+  - -39.17
+  - 0.03
+  size:
+  - 4.5
+  - 1.89
+  - 1.77
+  yaw_deg: 324.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_28
+  kind: car
+  position:
+  - -129.08
+  - -34.75
+  - 0.03
+  size:
+  - 4.99
+  - 1.94
+  - 1.52
+  yaw_deg: 324.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_29
+  kind: car
+  position:
+  - -127.53
+  - -32.55
+  - 0.03
+  size:
+  - 4.77
+  - 1.9
+  - 1.7
+  yaw_deg: 144.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_30
+  kind: car
+  position:
+  - -125.97
+  - -30.34
+  - 0.03
+  size:
+  - 4.58
+  - 1.89
+  - 1.81
+  yaw_deg: 324.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_31
+  kind: car
+  position:
+  - -175.6
+  - -81.23
+  - 0.03
+  size:
+  - 4.95
+  - 2.0
+  - 1.63
+  yaw_deg: 324.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_32
+  kind: car
+  position:
+  - -174.04
+  - -79.03
+  - 0.03
+  size:
+  - 4.95
+  - 1.8
+  - 1.82
+  yaw_deg: 324.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_33
+  kind: car
+  position:
+  - -170.93
+  - -74.62
+  - 0.03
+  size:
+  - 4.57
+  - 1.94
+  - 1.53
+  yaw_deg: 144.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_34
+  kind: car
+  position:
+  - -169.37
+  - -72.41
+  - 0.03
+  size:
+  - 4.37
+  - 1.85
+  - 1.65
+  yaw_deg: 144.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_35
+  kind: car
+  position:
+  - -167.82
+  - -70.21
+  - 0.03
+  size:
+  - 4.77
+  - 1.93
+  - 1.61
+  yaw_deg: 324.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_36
+  kind: car
+  position:
+  - -166.26
+  - -68.0
+  - 0.03
+  size:
+  - 4.34
+  - 1.94
+  - 1.7
+  yaw_deg: 144.8
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: parked_37
+  kind: car
+  position:
+  - -163.15
+  - -63.59
+  - 0.03
+  size:
+  - 4.97
+  - 1.94
+  - 1.74
+  yaw_deg: 144.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_38
+  kind: car
+  position:
+  - -161.59
+  - -61.38
+  - 0.03
+  size:
+  - 4.78
+  - 1.84
+  - 1.71
+  yaw_deg: 324.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_39
+  kind: car
+  position:
+  - -160.03
+  - -59.18
+  - 0.03
+  size:
+  - 4.6
+  - 1.87
+  - 1.49
+  yaw_deg: 324.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_40
+  kind: car
+  position:
+  - -158.47
+  - -56.97
+  - 0.03
+  size:
+  - 5.18
+  - 1.86
+  - 1.63
+  yaw_deg: 324.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_41
+  kind: car
+  position:
+  - -156.92
+  - -54.76
+  - 0.03
+  size:
+  - 4.52
+  - 1.81
+  - 1.53
+  yaw_deg: 324.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_42
+  kind: car
+  position:
+  - -153.8
+  - -50.35
+  - 0.03
+  size:
+  - 4.4
+  - 1.91
+  - 1.67
+  yaw_deg: 144.8
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: parked_43
+  kind: car
+  position:
+  - -150.69
+  - -45.94
+  - 0.03
+  size:
+  - 4.73
+  - 1.94
+  - 1.64
+  yaw_deg: 324.8
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: parked_44
+  kind: car
+  position:
+  - -147.57
+  - -41.53
+  - 0.03
+  size:
+  - 4.45
+  - 1.91
+  - 1.81
+  yaw_deg: 324.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_45
+  kind: car
+  position:
+  - -146.02
+  - -39.32
+  - 0.03
+  size:
+  - 4.97
+  - 1.81
+  - 1.45
+  yaw_deg: 144.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_46
+  kind: car
+  position:
+  - -144.46
+  - -37.12
+  - 0.03
+  size:
+  - 5.13
+  - 1.96
+  - 1.77
+  yaw_deg: 324.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_47
+  kind: car
+  position:
+  - -142.9
+  - -34.91
+  - 0.03
+  size:
+  - 5.19
+  - 1.85
+  - 1.8
+  yaw_deg: 324.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_48
+  kind: car
+  position:
+  - -141.35
+  - -32.71
+  - 0.03
+  size:
+  - 5.04
+  - 1.97
+  - 1.46
+  yaw_deg: 144.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_49
+  kind: car
+  position:
+  - -139.79
+  - -30.5
+  - 0.03
+  size:
+  - 4.75
+  - 1.85
+  - 1.74
+  yaw_deg: 144.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_50
+  kind: car
+  position:
+  - -138.23
+  - -28.29
+  - 0.03
+  size:
+  - 4.71
+  - 1.87
+  - 1.82
+  yaw_deg: 144.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_51
+  kind: car
+  position:
+  - -135.12
+  - -23.88
+  - 0.03
+  size:
+  - 4.67
+  - 1.94
+  - 1.84
+  yaw_deg: 144.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_52
+  kind: car
+  position:
+  - -175.51
+  - -71.39
+  - 0.03
+  size:
+  - 5.14
+  - 1.8
+  - 1.77
+  yaw_deg: 144.8
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: parked_53
+  kind: car
+  position:
+  - -173.95
+  - -69.18
+  - 0.03
+  size:
+  - 4.43
+  - 1.85
+  - 1.8
+  yaw_deg: 144.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_54
+  kind: car
+  position:
+  - -169.28
+  - -62.56
+  - 0.03
+  size:
+  - 4.38
+  - 1.97
+  - 1.47
+  yaw_deg: 324.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_55
+  kind: car
+  position:
+  - -167.72
+  - -60.36
+  - 0.03
+  size:
+  - 4.98
+  - 1.89
+  - 1.84
+  yaw_deg: 144.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_56
+  kind: car
+  position:
+  - -166.16
+  - -58.15
+  - 0.03
+  size:
+  - 4.63
+  - 1.88
+  - 1.69
+  yaw_deg: 144.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_57
+  kind: car
+  position:
+  - -155.26
+  - -42.71
+  - 0.03
+  size:
+  - 4.78
+  - 1.92
+  - 1.82
+  yaw_deg: 144.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_58
+  kind: car
+  position:
+  - -150.59
+  - -36.09
+  - 0.03
+  size:
+  - 5.08
+  - 1.8
+  - 1.85
+  yaw_deg: 324.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_59
+  kind: car
+  position:
+  - -149.04
+  - -33.89
+  - 0.03
+  size:
+  - 4.6
+  - 1.9
+  - 1.57
+  yaw_deg: 144.8
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: parked_60
+  kind: car
+  position:
+  - -147.48
+  - -31.68
+  - 0.03
+  size:
+  - 4.65
+  - 1.83
+  - 1.87
+  yaw_deg: 324.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_61
+  kind: car
+  position:
+  - -144.36
+  - -27.27
+  - 0.03
+  size:
+  - 4.33
+  - 1.88
+  - 1.67
+  yaw_deg: 144.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_62
+  kind: car
+  position:
+  - -142.81
+  - -25.07
+  - 0.03
+  size:
+  - 5.19
+  - 1.88
+  - 1.73
+  yaw_deg: 324.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_63
+  kind: car
+  position:
+  - -141.25
+  - -22.86
+  - 0.03
+  size:
+  - 5.0
+  - 1.8
+  - 1.72
+  yaw_deg: 144.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_64
+  kind: car
+  position:
+  - -139.69
+  - -20.65
+  - 0.03
+  size:
+  - 4.79
+  - 1.87
+  - 1.62
+  yaw_deg: 324.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_65
+  kind: car
+  position:
+  - -181.54
+  - -60.52
+  - 0.03
+  size:
+  - 5.06
+  - 1.99
+  - 1.62
+  yaw_deg: 144.8
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: parked_66
+  kind: car
+  position:
+  - -175.31
+  - -51.69
+  - 0.03
+  size:
+  - 5.01
+  - 1.84
+  - 1.8
+  yaw_deg: 324.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_67
+  kind: car
+  position:
+  - -173.76
+  - -49.49
+  - 0.03
+  size:
+  - 4.62
+  - 1.93
+  - 1.88
+  yaw_deg: 324.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_68
+  kind: car
+  position:
+  - -167.53
+  - -40.66
+  - 0.03
+  size:
+  - 4.49
+  - 1.82
+  - 1.82
+  yaw_deg: 144.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_69
+  kind: car
+  position:
+  - -164.41
+  - -36.25
+  - 0.03
+  size:
+  - 5.1
+  - 1.88
+  - 1.49
+  yaw_deg: 324.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_70
+  kind: car
+  position:
+  - -162.86
+  - -34.05
+  - 0.03
+  size:
+  - 5.0
+  - 1.95
+  - 1.46
+  yaw_deg: 324.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_71
+  kind: car
+  position:
+  - -161.3
+  - -31.84
+  - 0.03
+  size:
+  - 4.75
+  - 1.97
+  - 1.6
+  yaw_deg: 324.8
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: parked_72
+  kind: car
+  position:
+  - -159.74
+  - -29.64
+  - 0.03
+  size:
+  - 4.62
+  - 1.81
+  - 1.61
+  yaw_deg: 144.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_73
+  kind: car
+  position:
+  - -158.19
+  - -27.43
+  - 0.03
+  size:
+  - 4.63
+  - 1.92
+  - 1.51
+  yaw_deg: 324.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_74
+  kind: car
+  position:
+  - -153.51
+  - -20.81
+  - 0.03
+  size:
+  - 4.31
+  - 1.87
+  - 1.46
+  yaw_deg: 144.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_75
+  kind: car
+  position:
+  - -151.96
+  - -18.61
+  - 0.03
+  size:
+  - 4.4
+  - 1.87
+  - 1.88
+  yaw_deg: 324.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_76
+  kind: car
+  position:
+  - -150.4
+  - -16.4
+  - 0.03
+  size:
+  - 4.6
+  - 1.99
+  - 1.58
+  yaw_deg: 324.8
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: parked_77
+  kind: car
+  position:
+  - -193.9
+  - -68.32
+  - 0.03
+  size:
+  - 5.11
+  - 1.99
+  - 1.81
+  yaw_deg: 144.8
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: parked_78
+  kind: car
+  position:
+  - -192.34
+  - -66.11
+  - 0.03
+  size:
+  - 4.47
+  - 1.87
+  - 1.75
+  yaw_deg: 144.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_79
+  kind: car
+  position:
+  - -190.79
+  - -63.9
+  - 0.03
+  size:
+  - 4.93
+  - 1.83
+  - 1.58
+  yaw_deg: 144.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_80
+  kind: car
+  position:
+  - -189.23
+  - -61.7
+  - 0.03
+  size:
+  - 4.68
+  - 1.93
+  - 1.49
+  yaw_deg: 144.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_81
+  kind: car
+  position:
+  - -186.12
+  - -57.29
+  - 0.03
+  size:
+  - 4.64
+  - 1.8
+  - 1.88
+  yaw_deg: 324.8
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: parked_82
+  kind: car
+  position:
+  - -184.56
+  - -55.08
+  - 0.03
+  size:
+  - 5.16
+  - 1.82
+  - 1.53
+  yaw_deg: 324.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_83
+  kind: car
+  position:
+  - -183.0
+  - -52.88
+  - 0.03
+  size:
+  - 4.92
+  - 1.96
+  - 1.65
+  yaw_deg: 324.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_84
+  kind: car
+  position:
+  - -181.45
+  - -50.67
+  - 0.03
+  size:
+  - 4.46
+  - 1.99
+  - 1.6
+  yaw_deg: 324.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_85
+  kind: car
+  position:
+  - -178.33
+  - -46.26
+  - 0.03
+  size:
+  - 4.98
+  - 1.86
+  - 1.82
+  yaw_deg: 144.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_86
+  kind: car
+  position:
+  - -176.77
+  - -44.05
+  - 0.03
+  size:
+  - 4.57
+  - 1.95
+  - 1.73
+  yaw_deg: 324.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_87
+  kind: car
+  position:
+  - -173.66
+  - -39.64
+  - 0.03
+  size:
+  - 4.75
+  - 1.99
+  - 1.69
+  yaw_deg: 324.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_88
+  kind: car
+  position:
+  - -170.55
+  - -35.23
+  - 0.03
+  size:
+  - 5.1
+  - 1.81
+  - 1.57
+  yaw_deg: 324.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_89
+  kind: car
+  position:
+  - -167.43
+  - -30.82
+  - 0.03
+  size:
+  - 5.08
+  - 1.93
+  - 1.54
+  yaw_deg: 324.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_90
+  kind: car
+  position:
+  - -164.32
+  - -26.41
+  - 0.03
+  size:
+  - 4.61
+  - 1.91
+  - 1.56
+  yaw_deg: 324.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_91
+  kind: car
+  position:
+  - -161.2
+  - -21.99
+  - 0.03
+  size:
+  - 4.42
+  - 1.9
+  - 1.54
+  yaw_deg: 324.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_92
+  kind: car
+  position:
+  - -158.09
+  - -17.58
+  - 0.03
+  size:
+  - 5.0
+  - 1.96
+  - 1.58
+  yaw_deg: 144.8
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: parked_93
+  kind: car
+  position:
+  - -156.53
+  - -15.38
+  - 0.03
+  size:
+  - 4.41
+  - 1.82
+  - 1.63
+  yaw_deg: 324.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_94
+  kind: car
+  position:
+  - -153.42
+  - -10.97
+  - 0.03
+  size:
+  - 4.73
+  - 1.88
+  - 1.66
+  yaw_deg: 324.8
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: parked_95
+  kind: car
+  position:
+  - -203.05
+  - -61.86
+  - 0.03
+  size:
+  - 4.75
+  - 1.98
+  - 1.55
+  yaw_deg: 324.8
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: parked_96
+  kind: car
+  position:
+  - -199.94
+  - -57.45
+  - 0.03
+  size:
+  - 4.77
+  - 1.81
+  - 1.84
+  yaw_deg: 324.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_97
+  kind: car
+  position:
+  - -198.38
+  - -55.24
+  - 0.03
+  size:
+  - 4.86
+  - 2.0
+  - 1.84
+  yaw_deg: 144.8
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: parked_98
+  kind: car
+  position:
+  - -196.82
+  - -53.03
+  - 0.03
+  size:
+  - 4.98
+  - 1.86
+  - 1.5
+  yaw_deg: 144.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_99
+  kind: car
+  position:
+  - -195.27
+  - -50.83
+  - 0.03
+  size:
+  - 4.6
+  - 1.93
+  - 1.76
+  yaw_deg: 324.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_100
+  kind: car
+  position:
+  - -192.15
+  - -46.42
+  - 0.03
+  size:
+  - 4.42
+  - 1.98
+  - 1.65
+  yaw_deg: 324.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_101
+  kind: car
+  position:
+  - -190.6
+  - -44.21
+  - 0.03
+  size:
+  - 4.96
+  - 1.96
+  - 1.65
+  yaw_deg: 144.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_102
+  kind: car
+  position:
+  - -189.04
+  - -42.01
+  - 0.03
+  size:
+  - 4.65
+  - 1.85
+  - 1.49
+  yaw_deg: 324.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_103
+  kind: car
+  position:
+  - -184.37
+  - -35.39
+  - 0.03
+  size:
+  - 4.57
+  - 1.82
+  - 1.84
+  yaw_deg: 144.8
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: parked_104
+  kind: car
+  position:
+  - -181.25
+  - -30.98
+  - 0.03
+  size:
+  - 4.35
+  - 1.94
+  - 1.75
+  yaw_deg: 144.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_105
+  kind: car
+  position:
+  - -179.7
+  - -28.77
+  - 0.03
+  size:
+  - 4.93
+  - 1.84
+  - 1.57
+  yaw_deg: 324.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_106
+  kind: car
+  position:
+  - -178.14
+  - -26.56
+  - 0.03
+  size:
+  - 4.56
+  - 1.8
+  - 1.48
+  yaw_deg: 144.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_107
+  kind: car
+  position:
+  - -175.02
+  - -22.15
+  - 0.03
+  size:
+  - 5.13
+  - 1.89
+  - 1.6
+  yaw_deg: 144.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_108
+  kind: car
+  position:
+  - -173.47
+  - -19.95
+  - 0.03
+  size:
+  - 4.59
+  - 1.91
+  - 1.85
+  yaw_deg: 324.8
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: parked_109
+  kind: car
+  position:
+  - -171.91
+  - -17.74
+  - 0.03
+  size:
+  - 4.63
+  - 1.84
+  - 1.69
+  yaw_deg: 144.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_110
+  kind: car
+  position:
+  - -170.35
+  - -15.54
+  - 0.03
+  size:
+  - 4.96
+  - 1.86
+  - 1.68
+  yaw_deg: 324.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_111
+  kind: car
+  position:
+  - -168.8
+  - -13.33
+  - 0.03
+  size:
+  - 4.94
+  - 1.81
+  - 1.87
+  yaw_deg: 324.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_112
+  kind: car
+  position:
+  - -167.24
+  - -11.12
+  - 0.03
+  size:
+  - 4.69
+  - 1.98
+  - 1.64
+  yaw_deg: 324.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_113
+  kind: car
+  position:
+  - -165.68
+  - -8.92
+  - 0.03
+  size:
+  - 4.37
+  - 1.82
+  - 1.79
+  yaw_deg: 144.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_114
+  kind: car
+  position:
+  - -164.13
+  - -6.71
+  - 0.03
+  size:
+  - 4.85
+  - 1.96
+  - 1.7
+  yaw_deg: 324.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_115
+  kind: car
+  position:
+  - -162.57
+  - -4.51
+  - 0.03
+  size:
+  - 4.74
+  - 1.83
+  - 1.84
+  yaw_deg: 324.8
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: parked_116
+  kind: car
+  position:
+  - -207.63
+  - -58.63
+  - 0.03
+  size:
+  - 4.79
+  - 1.84
+  - 1.58
+  yaw_deg: 144.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_117
+  kind: car
+  position:
+  - -206.07
+  - -56.42
+  - 0.03
+  size:
+  - 4.87
+  - 1.85
+  - 1.46
+  yaw_deg: 324.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_118
+  kind: car
+  position:
+  - -204.51
+  - -54.22
+  - 0.03
+  size:
+  - 4.5
+  - 1.98
+  - 1.9
+  yaw_deg: 144.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_119
+  kind: car
+  position:
+  - -202.96
+  - -52.01
+  - 0.03
+  size:
+  - 5.07
+  - 1.82
+  - 1.74
+  yaw_deg: 144.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_120
+  kind: car
+  position:
+  - -201.4
+  - -49.8
+  - 0.03
+  size:
+  - 4.51
+  - 1.94
+  - 1.7
+  yaw_deg: 324.8
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: parked_121
+  kind: car
+  position:
+  - -198.28
+  - -45.39
+  - 0.03
+  size:
+  - 4.77
+  - 1.93
+  - 1.56
+  yaw_deg: 324.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_122
+  kind: car
+  position:
+  - -196.73
+  - -43.19
+  - 0.03
+  size:
+  - 5.03
+  - 1.91
+  - 1.6
+  yaw_deg: 144.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_123
+  kind: car
+  position:
+  - -193.61
+  - -38.78
+  - 0.03
+  size:
+  - 4.46
+  - 2.0
+  - 1.51
+  yaw_deg: 144.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_124
+  kind: car
+  position:
+  - -190.5
+  - -34.36
+  - 0.03
+  size:
+  - 4.93
+  - 1.84
+  - 1.78
+  yaw_deg: 144.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_125
+  kind: car
+  position:
+  - -188.94
+  - -32.16
+  - 0.03
+  size:
+  - 4.83
+  - 1.93
+  - 1.86
+  yaw_deg: 144.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_126
+  kind: car
+  position:
+  - -187.39
+  - -29.95
+  - 0.03
+  size:
+  - 4.84
+  - 1.9
+  - 1.59
+  yaw_deg: 144.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_127
+  kind: car
+  position:
+  - -185.83
+  - -27.75
+  - 0.03
+  size:
+  - 5.09
+  - 1.96
+  - 1.78
+  yaw_deg: 144.8
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: parked_128
+  kind: car
+  position:
+  - -184.27
+  - -25.54
+  - 0.03
+  size:
+  - 4.42
+  - 1.88
+  - 1.54
+  yaw_deg: 144.8
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: parked_129
+  kind: car
+  position:
+  - -182.71
+  - -23.34
+  - 0.03
+  size:
+  - 4.35
+  - 1.81
+  - 1.78
+  yaw_deg: 324.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_130
+  kind: car
+  position:
+  - -181.16
+  - -21.13
+  - 0.03
+  size:
+  - 4.95
+  - 1.93
+  - 1.57
+  yaw_deg: 324.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_131
+  kind: car
+  position:
+  - -179.6
+  - -18.92
+  - 0.03
+  size:
+  - 4.79
+  - 1.95
+  - 1.52
+  yaw_deg: 324.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_132
+  kind: car
+  position:
+  - -178.04
+  - -16.72
+  - 0.03
+  size:
+  - 4.52
+  - 1.8
+  - 1.88
+  yaw_deg: 324.8
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: parked_133
+  kind: car
+  position:
+  - -176.49
+  - -14.51
+  - 0.03
+  size:
+  - 5.17
+  - 1.88
+  - 1.85
+  yaw_deg: 324.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_134
+  kind: car
+  position:
+  - -174.93
+  - -12.31
+  - 0.03
+  size:
+  - 4.58
+  - 1.93
+  - 1.78
+  yaw_deg: 324.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_135
+  kind: car
+  position:
+  - -173.37
+  - -10.1
+  - 0.03
+  size:
+  - 4.54
+  - 1.91
+  - 1.78
+  yaw_deg: 144.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: parked_136
+  kind: car
+  position:
+  - -171.81
+  - -7.89
+  - 0.03
+  size:
+  - 4.41
+  - 1.99
+  - 1.53
+  yaw_deg: 144.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_137
+  kind: car
+  position:
+  - -215.22
+  - -49.96
+  - 0.03
+  size:
+  - 5.15
+  - 1.99
+  - 1.85
+  yaw_deg: 144.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_138
+  kind: car
+  position:
+  - -213.66
+  - -47.76
+  - 0.03
+  size:
+  - 5.08
+  - 1.82
+  - 1.73
+  yaw_deg: 144.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_139
+  kind: car
+  position:
+  - -212.11
+  - -45.55
+  - 0.03
+  size:
+  - 4.61
+  - 1.95
+  - 1.62
+  yaw_deg: 324.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_140
+  kind: car
+  position:
+  - -210.55
+  - -43.35
+  - 0.03
+  size:
+  - 4.9
+  - 1.89
+  - 1.68
+  yaw_deg: 144.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_141
+  kind: car
+  position:
+  - -208.99
+  - -41.14
+  - 0.03
+  size:
+  - 4.54
+  - 1.9
+  - 1.63
+  yaw_deg: 144.8
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: parked_142
+  kind: car
+  position:
+  - -207.43
+  - -38.93
+  - 0.03
+  size:
+  - 4.72
+  - 1.81
+  - 1.69
+  yaw_deg: 144.8
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: parked_143
+  kind: car
+  position:
+  - -205.88
+  - -36.73
+  - 0.03
+  size:
+  - 4.66
+  - 1.82
+  - 1.61
+  yaw_deg: 324.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_144
+  kind: car
+  position:
+  - -202.76
+  - -32.32
+  - 0.03
+  size:
+  - 4.91
+  - 1.92
+  - 1.8
+  yaw_deg: 144.8
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: parked_145
+  kind: car
+  position:
+  - -198.09
+  - -25.7
+  - 0.03
+  size:
+  - 4.65
+  - 1.97
+  - 1.56
+  yaw_deg: 144.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_146
+  kind: car
+  position:
+  - -196.54
+  - -23.49
+  - 0.03
+  size:
+  - 5.17
+  - 1.98
+  - 1.71
+  yaw_deg: 324.8
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: parked_147
+  kind: car
+  position:
+  - -193.42
+  - -19.08
+  - 0.03
+  size:
+  - 5.06
+  - 1.96
+  - 1.71
+  yaw_deg: 144.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_148
+  kind: car
+  position:
+  - -190.31
+  - -14.67
+  - 0.03
+  size:
+  - 4.86
+  - 1.86
+  - 1.8
+  yaw_deg: 144.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_149
+  kind: car
+  position:
+  - -188.75
+  - -12.46
+  - 0.03
+  size:
+  - 4.43
+  - 1.81
+  - 1.51
+  yaw_deg: 144.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_150
+  kind: car
+  position:
+  - -187.19
+  - -10.26
+  - 0.03
+  size:
+  - 5.15
+  - 1.96
+  - 1.8
+  yaw_deg: 324.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_151
+  kind: car
+  position:
+  - -184.08
+  - -5.85
+  - 0.03
+  size:
+  - 5.05
+  - 1.91
+  - 1.48
+  yaw_deg: 144.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_152
+  kind: car
+  position:
+  - -179.41
+  - 0.77
+  - 0.03
+  size:
+  - 4.65
+  - 1.89
+  - 1.59
+  yaw_deg: 324.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_153
+  kind: car
+  position:
+  - -221.35
+  - -48.94
+  - 0.03
+  size:
+  - 5.19
+  - 1.84
+  - 1.8
+  yaw_deg: 144.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_154
+  kind: car
+  position:
+  - -218.24
+  - -44.53
+  - 0.03
+  size:
+  - 4.9
+  - 1.98
+  - 1.7
+  yaw_deg: 324.8
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: parked_155
+  kind: car
+  position:
+  - -216.68
+  - -42.32
+  - 0.03
+  size:
+  - 5.12
+  - 1.93
+  - 1.81
+  yaw_deg: 144.8
+  color:
+  - 0.62
+  - 0.2
+  - 0.16
+- id: parked_156
+  kind: car
+  position:
+  - -215.12
+  - -40.12
+  - 0.03
+  size:
+  - 5.18
+  - 1.83
+  - 1.54
+  yaw_deg: 144.8
+  color:
+  - 0.06
+  - 0.06
+  - 0.07
+- id: parked_157
+  kind: car
+  position:
+  - -213.57
+  - -37.91
+  - 0.03
+  size:
+  - 4.96
+  - 1.85
+  - 1.85
+  yaw_deg: 324.8
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: parked_158
+  kind: car
+  position:
+  - -210.45
+  - -33.5
+  - 0.03
+  size:
+  - 4.82
+  - 1.85
+  - 1.77
+  yaw_deg: 144.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_159
+  kind: car
+  position:
+  - -208.9
+  - -31.29
+  - 0.03
+  size:
+  - 5.13
+  - 1.99
+  - 1.74
+  yaw_deg: 324.8
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: parked_160
+  kind: car
+  position:
+  - -202.67
+  - -22.47
+  - 0.03
+  size:
+  - 4.33
+  - 1.8
+  - 1.56
+  yaw_deg: 324.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_161
+  kind: car
+  position:
+  - -198.0
+  - -15.85
+  - 0.03
+  size:
+  - 5.09
+  - 1.81
+  - 1.66
+  yaw_deg: 144.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_162
+  kind: car
+  position:
+  - -196.44
+  - -13.65
+  - 0.03
+  size:
+  - 5.04
+  - 1.88
+  - 1.86
+  yaw_deg: 324.8
+  color:
+  - 0.2
+  - 0.21
+  - 0.23
+- id: parked_163
+  kind: car
+  position:
+  - -194.88
+  - -11.44
+  - 0.03
+  size:
+  - 4.61
+  - 1.8
+  - 1.54
+  yaw_deg: 144.8
+  color:
+  - 0.72
+  - 0.74
+  - 0.77
+- id: parked_164
+  kind: car
+  position:
+  - -193.32
+  - -9.24
+  - 0.03
+  size:
+  - 4.58
+  - 1.97
+  - 1.88
+  yaw_deg: 324.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_165
+  kind: car
+  position:
+  - -187.1
+  - -0.41
+  - 0.03
+  size:
+  - 4.9
+  - 1.92
+  - 1.63
+  yaw_deg: 144.8
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: parked_166
+  kind: car
+  position:
+  - -185.54
+  - 1.79
+  - 0.03
+  size:
+  - 5.1
+  - 1.98
+  - 1.77
+  yaw_deg: 144.8
+  color:
+  - 0.85
+  - 0.85
+  - 0.86
+- id: parked_167
+  kind: car
+  position:
+  - -183.98
+  - 4.0
+  - 0.03
+  size:
+  - 5.04
+  - 1.94
+  - 1.76
+  yaw_deg: 144.8
+  color:
+  - 0.5
+  - 0.5
+  - 0.52
+- id: parked_168
+  kind: car
+  position:
+  - -182.43
+  - 6.21
+  - 0.03
+  size:
+  - 4.83
+  - 1.82
+  - 1.7
+  yaw_deg: 324.8
+  color:
+  - 0.25
+  - 0.4
+  - 0.65
+- id: parked_169
+  kind: car
+  position:
+  - -180.87
+  - 8.41
+  - 0.03
+  size:
+  - 4.93
+  - 1.85
+  - 1.57
+  yaw_deg: 144.8
+  color:
+  - 0.75
+  - 0.72
+  - 0.2
+- id: street_1
+  kind: path
+  position:
+  - -46.9
+  - -188.42
+  - 0.0
+  size:
+  - 200.02
+  - 141.53
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -160.97
+    - -109.67
+  - - -153.15
+    - -115.06
+  - - -127.76
+    - -132.58
+  - - -86.66
+    - -160.95
+  - - -78.06
+    - -166.88
+  - - -71.1
+    - -171.69
+  - - -38.06
+    - -194.5
+  - - -7.16
+    - -215.88
+  - - -3.12
+    - -218.68
+  - - 3.58
+    - -223.32
+  - - 9.0
+    - -227.07
+  - - 12.75
+    - -229.57
+  - - 16.29
+    - -232.02
+  - - 27.85
+    - -240.0
+  width: 11.2
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: walk_1
+  kind: path
+  position:
+  - 38.8
+  - -163.57
+  - 0.0
+  size:
+  - 62.41
+  - 77.56
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 58.16
+    - -140.03
+  - - 53.43
+    - -147.22
+  - - 47.18
+    - -149.83
+  - - 33.5
+    - -169.16
+  - - 1.75
+    - -211.6
+  width: 6.0
+  surface: paving
+  smooth: false
+  grade: false
+  trees: 14.0
+- id: street_2
+  kind: path
+  position:
+  - 198.87
+  - 132.55
+  - 0.0
+  size:
+  - 94.72
+  - 69.97
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 151.41
+    - 165.35
+  - - 159.13
+    - 160.02
+  - - 224.0
+    - 115.18
+  - - 228.25
+    - 112.24
+  - - 231.54
+    - 109.98
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_3
+  kind: path
+  position:
+  - 87.95
+  - -97.19
+  - 0.0
+  size:
+  - 64.14
+  - 89.55
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 116.3
+    - -56.49
+  - - 112.95
+    - -61.22
+  - - 110.76
+    - -64.38
+  - - 66.73
+    - -127.71
+  - - 62.83
+    - -133.31
+  - - 58.16
+    - -140.03
+  width: 6.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_4
+  kind: path
+  position:
+  - 197.68
+  - 61.27
+  - 0.0
+  size:
+  - 64.16
+  - 90.05
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 231.54
+    - 109.98
+  - - 224.65
+    - 100.12
+  - - 181.3
+    - 38.08
+  - - 177.52
+    - 32.27
+  - - 173.38
+    - 25.92
+  width: 6.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_5
+  kind: path
+  position:
+  - 208.14
+  - 52.46
+  - 0.0
+  size:
+  - 61.5
+  - 86.28
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 184.5
+    - 18.27
+  - - 188.96
+    - 24.72
+  - - 190.99
+    - 27.66
+  - - 236.26
+    - 93.12
+  - - 240.0
+    - 98.55
+  width: 6.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_6
+  kind: path
+  position:
+  - 45.33
+  - -182.3
+  - 0.0
+  size:
+  - 62.48
+  - 87.91
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 12.75
+    - -229.57
+  - - 17.47
+    - -222.7
+  - - 62.65
+    - -157.19
+  - - 64.56
+    - -154.4
+  - - 69.22
+    - -147.66
+  width: 6.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_7
+  kind: path
+  position:
+  - 103.15
+  - -98.7
+  - 0.0
+  size:
+  - 64.04
+  - 89.59
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 69.22
+    - -147.66
+  - - 74.08
+    - -140.63
+  - - 121.24
+    - -72.39
+  - - 123.96
+    - -68.76
+  - - 127.26
+    - -64.07
+  width: 6.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_8
+  kind: path
+  position:
+  - 198.39
+  - 8.72
+  - 0.0
+  size:
+  - 68.87
+  - 51.92
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 238.78
+    - -19.05
+  - - 192.52
+    - 12.76
+  - - 189.71
+    - 14.69
+  - - 186.46
+    - 16.92
+  - - 184.5
+    - 18.27
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 2.5
+  trees: 10.0
+  lamps: 36.0
+  cars: 0.2
+- id: street_9
+  kind: path
+  position:
+  - -150.86
+  - -95.19
+  - 0.0
+  size:
+  - 205.12
+  - 291.14
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -46.08
+    - 55.86
+  - - -49.78
+    - 51.03
+  - - -52.94
+    - 46.47
+  - - -98.76
+    - -19.61
+  - - -104.79
+    - -28.31
+  - - -110.26
+    - -36.22
+  - - -126.74
+    - -61.36
+  - - -155.58
+    - -101.85
+  - - -160.97
+    - -109.67
+  - - -167.16
+    - -118.62
+  - - -212.21
+    - -183.84
+  - - -218.3
+    - -192.66
+  - - -222.24
+    - -198.36
+  - - -223.11
+    - -199.62
+  - - -224.82
+    - -202.11
+  - - -240.0
+    - -224.09
+  width: 11.2
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_10
+  kind: path
+  position:
+  - -12.39
+  - 104.23
+  - 0.0
+  size:
+  - 74.89
+  - 99.84
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 10.81
+    - 137.7
+  - - 8.39
+    - 134.0
+  - - 6.06
+    - 130.66
+  - - -41.15
+    - 62.93
+  - - -46.08
+    - 55.86
+  width: 18.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_11
+  kind: path
+  position:
+  - 175.9
+  - -163.45
+  - 0.0
+  size:
+  - 135.06
+  - 187.4
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 240.0
+    - -70.6
+  - - 212.16
+    - -111.31
+  - - 206.83
+    - -119.12
+  - - 203.58
+    - -123.73
+  - - 201.25
+    - -127.07
+  - - 178.32
+    - -159.94
+  - - 153.96
+    - -194.87
+  - - 148.67
+    - -202.45
+  - - 142.62
+    - -211.28
+  - - 124.62
+    - -237.56
+  - - 122.94
+    - -240.0
+  width: 18.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.5
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.3
+- id: street_12
+  kind: path
+  position:
+  - -86.33
+  - 174.6
+  - 0.0
+  size:
+  - 67.19
+  - 87.18
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -121.22
+    - 125.5
+  - - -76.76
+    - 187.93
+  - - -75.3
+    - 190.32
+  - - -72.03
+    - 194.67
+  width: 18.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_13
+  kind: path
+  position:
+  - 64.11
+  - 38.96
+  - 0.0
+  size:
+  - 184.16
+  - 261.62
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -21.55
+    - -85.07
+  - - -15.62
+    - -76.44
+  - - 30.62
+    - -9.13
+  - - 32.79
+    - -5.97
+  - - 36.39
+    - -1.2
+  - - 41.35
+    - 5.95
+  - - 87.56
+    - 72.59
+  - - 89.69
+    - 75.65
+  - - 93.19
+    - 81.05
+  - - 99.14
+    - 89.66
+  - - 144.31
+    - 155.05
+  - - 151.41
+    - 165.35
+  width: 11.2
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_14
+  kind: path
+  position:
+  - -33.01
+  - -101.27
+  - 0.0
+  size:
+  - 43.19
+  - 55.41
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -50.14
+    - -125.88
+  - - -27.33
+    - -92.85
+  - - -21.55
+    - -85.07
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_15
+  kind: path
+  position:
+  - -196.68
+  - 13.59
+  - 0.0
+  size:
+  - 40.37
+  - 51.92
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -211.61
+    - -8.03
+  - - -192.59
+    - 19.51
+  - - -185.84
+    - 29.29
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_16
+  kind: path
+  position:
+  - -153.17
+  - 78.44
+  - 0.0
+  size:
+  - 70.82
+  - 98.96
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -185.84
+    - 29.29
+  - - -180.87
+    - 36.78
+  - - -136.44
+    - 103.72
+  - - -133.1
+    - 108.74
+  - - -129.61
+    - 113.66
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_17
+  kind: path
+  position:
+  - 88.85
+  - -161.21
+  - 0.0
+  size:
+  - 105.11
+  - 77.02
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 148.67
+    - -202.45
+  - - 140.06
+    - -196.52
+  - - 110.28
+    - -175.98
+  - - 90.55
+    - -162.37
+  - - 74.84
+    - -151.54
+  - - 71.1
+    - -148.95
+  - - 69.22
+    - -147.66
+  - - 65.43
+    - -145.08
+  - - 60.18
+    - -141.47
+  - - 58.16
+    - -140.03
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_18
+  kind: path
+  position:
+  - -223.87
+  - 178.91
+  - 0.0
+  size:
+  - 43.56
+  - 34.74
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -240.0
+    - 190.13
+  - - -220.58
+    - 176.62
+  - - -211.04
+    - 169.99
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 2.5
+  trees: 10.0
+  lamps: 36.0
+  cars: 0.2
+- id: street_19
+  kind: path
+  position:
+  - 90.79
+  - 207.78
+  - 0.0
+  size:
+  - 121.63
+  - 89.25
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 44.38
+    - 240.0
+  - - 59.54
+    - 229.5
+  - - 69.72
+    - 222.45
+  - - 78.69
+    - 216.36
+  - - 89.33
+    - 209.14
+  - - 142.44
+    - 171.68
+  - - 151.41
+    - 165.35
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_20
+  kind: path
+  position:
+  - 174.55
+  - 198.85
+  - 0.0
+  size:
+  - 66.17
+  - 89.25
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 151.41
+    - 165.35
+  - - 157.18
+    - 173.7
+  - - 186.64
+    - 216.34
+  - - 202.98
+    - 240.0
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_21
+  kind: path
+  position:
+  - -97.66
+  - 212.29
+  - 0.0
+  size:
+  - 77.13
+  - 56.53
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -72.03
+    - 194.67
+  - - -82.98
+    - 202.2
+  - - -137.96
+    - 240.0
+  width: 11.2
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 2.5
+  trees: 10.0
+  lamps: 36.0
+  cars: 0.2
+- id: street_22
+  kind: path
+  position:
+  - -186.79
+  - 205.25
+  - 0.0
+  size:
+  - 66.15
+  - 88.01
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -162.89
+    - 240.0
+  - - -167.14
+    - 233.81
+  - - -206.09
+    - 177.18
+  - - -211.04
+    - 169.99
+  width: 18.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_23
+  kind: path
+  position:
+  - -59.13
+  - 212.94
+  - 0.0
+  size:
+  - 46.64
+  - 59.93
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -72.03
+    - 194.67
+  - - -65.35
+    - 204.13
+  - - -40.0
+    - 240.0
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_24
+  kind: path
+  position:
+  - -170.63
+  - 142.03
+  - 0.0
+  size:
+  - 96.03
+  - 70.93
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -211.04
+    - 169.99
+  - - -202.8
+    - 164.28
+  - - -139.07
+    - 120.2
+  - - -129.61
+    - 113.66
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 2.5
+  trees: 10.0
+  lamps: 36.0
+  cars: 0.2
+- id: street_25
+  kind: path
+  position:
+  - -125.0
+  - 120.17
+  - 0.0
+  size:
+  - 26.39
+  - 29.84
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -129.61
+    - 113.66
+  - - -124.16
+    - 121.35
+  - - -121.22
+    - 125.5
+  width: 18.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_26
+  kind: path
+  position:
+  - -113.57
+  - -21.58
+  - 0.0
+  size:
+  - 175.49
+  - 125.56
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -21.55
+    - -85.07
+  - - -29.76
+    - -79.48
+  - - -96.43
+    - -34.01
+  - - -104.79
+    - -28.31
+  - - -112.82
+    - -22.68
+  - - -124.97
+    - -14.17
+  - - -166.85
+    - 15.73
+  - - -179.09
+    - 24.47
+  - - -185.84
+    - 29.29
+  width: 11.2
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_27
+  kind: path
+  position:
+  - 18.72
+  - -112.84
+  - 0.0
+  size:
+  - 90.91
+  - 66.16
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 58.16
+    - -140.03
+  - - 52.53
+    - -136.15
+  - - -14.25
+    - -90.1
+  - - -21.55
+    - -85.07
+  width: 11.2
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_28
+  kind: path
+  position:
+  - -83.76
+  - -174.98
+  - 0.0
+  size:
+  - 93.03
+  - 128.72
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -128.56
+    - -240.0
+  - - -116.36
+    - -222.34
+  - - -83.86
+    - -175.28
+  - - -78.06
+    - -166.88
+  - - -72.88
+    - -159.28
+  - - -56.47
+    - -135.18
+  - - -50.14
+    - -125.88
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_29
+  kind: path
+  position:
+  - -208.81
+  - -199.2
+  - 0.0
+  size:
+  - 101.51
+  - 73.53
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -149.69
+    - -240.0
+  - - -209.27
+    - -198.88
+  - - -218.3
+    - -192.66
+  - - -226.81
+    - -186.78
+  - - -240.0
+    - -177.67
+  width: 11.2
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 2.5
+  trees: 10.0
+  lamps: 36.0
+  cars: 0.2
+- id: street_30
+  kind: path
+  position:
+  - -202.55
+  - -80.96
+  - 0.0
+  size:
+  - 90.23
+  - 65.77
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -240.0
+    - -55.1
+  - - -236.92
+    - -57.23
+  - - -205.45
+    - -78.96
+  - - -169.42
+    - -103.84
+  - - -160.97
+    - -109.67
+  width: 11.2
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_31
+  kind: path
+  position:
+  - -189.92
+  - -63.91
+  - 0.0
+  size:
+  - 51.03
+  - 36.86
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -212.88
+    - -47.95
+  - - -190.53
+    - -63.47
+  - - -166.35
+    - -80.31
+  width: 4.5
+  surface: asphalt
+  smooth: false
+  grade: false
+- id: street_32
+  kind: path
+  position:
+  - -151.43
+  - -57.92
+  - 0.0
+  size:
+  - 34.68
+  - 49.79
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -166.35
+    - -80.31
+  - - -156.84
+    - -66.03
+  - - -146.37
+    - -50.33
+  - - -136.16
+    - -35.02
+  width: 4.5
+  surface: asphalt
+  smooth: false
+  grade: false
+- id: street_33
+  kind: path
+  position:
+  - -159.27
+  - -19.13
+  - 0.0
+  size:
+  - 50.71
+  - 36.28
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -182.38
+    - -3.24
+  - - -136.16
+    - -35.02
+  width: 4.5
+  surface: asphalt
+  smooth: false
+  grade: false
+- id: street_34
+  kind: path
+  position:
+  - 172.03
+  - -218.57
+  - 0.0
+  size:
+  - 72.27
+  - 55.55
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 202.94
+    - -240.0
+  - - 183.69
+    - -226.58
+  - - 166.82
+    - -214.91
+  - - 158.04
+    - -208.89
+  - - 148.67
+    - -202.45
+  width: 18.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_35
+  kind: path
+  position:
+  - -226.25
+  - -29.12
+  - 0.0
+  size:
+  - 42.99
+  - 55.7
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -240.0
+    - -49.12
+  - - -238.03
+    - -46.27
+  - - -215.35
+    - -13.08
+  - - -211.61
+    - -8.03
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_36
+  kind: path
+  position:
+  - 145.45
+  - -14.28
+  - 0.0
+  size:
+  - 63.08
+  - 88.41
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 173.38
+    - 25.92
+  - - 169.56
+    - 20.49
+  - - 166.97
+    - 16.77
+  - - 124.13
+    - -44.88
+  - - 122.35
+    - -47.51
+  - - 116.3
+    - -56.49
+  width: 6.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_37
+  kind: path
+  position:
+  - 51.51
+  - 109.72
+  - 0.0
+  size:
+  - 260.02
+  - 183.35
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 173.38
+    - 25.92
+  - - 167.54
+    - 29.93
+  - - 101.18
+    - 75.55
+  - - 93.19
+    - 81.05
+  - - 84.04
+    - 87.35
+  - - 19.41
+    - 131.79
+  - - 10.81
+    - 137.7
+  - - 1.33
+    - 144.22
+  - - -63.78
+    - 189.0
+  - - -72.03
+    - 194.67
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 2.5
+  trees: 10.0
+  lamps: 36.0
+  cars: 0.2
+- id: street_38
+  kind: path
+  position:
+  - 178.48
+  - 22.39
+  - 0.0
+  size:
+  - 25.72
+  - 22.25
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 184.5
+    - 18.27
+  - - 180.82
+    - 20.75
+  - - 175.22
+    - 24.61
+  - - 173.38
+    - 25.92
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 2.5
+  trees: 10.0
+  lamps: 36.0
+  cars: 0.2
+- id: street_39
+  kind: path
+  position:
+  - -220.73
+  - 156.31
+  - 0.0
+  size:
+  - 46.96
+  - 58.87
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -211.04
+    - 169.99
+  - - -214.69
+    - 164.84
+  - - -217.2
+    - 161.31
+  - - -240.0
+    - 129.12
+  width: 18.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_40
+  kind: path
+  position:
+  - -207.12
+  - 44.09
+  - 0.0
+  size:
+  - 72.16
+  - 55.63
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -185.84
+    - 29.29
+  - - -195.53
+    - 36.04
+  - - -240.0
+    - 66.93
+  width: 18.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_41
+  kind: path
+  position:
+  - -87.67
+  - 84.63
+  - 0.0
+  size:
+  - 98.13
+  - 72.4
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -129.61
+    - 113.66
+  - - -120.07
+    - 107.06
+  - - -54.91
+    - 61.97
+  - - -46.08
+    - 55.86
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 2.5
+  trees: 10.0
+  lamps: 36.0
+  cars: 0.2
+- id: street_42
+  kind: path
+  position:
+  - 236.02
+  - 116.27
+  - 0.0
+  size:
+  - 14.46
+  - 17.88
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 240.0
+    - 121.86
+  - - 236.53
+    - 116.98
+  - - 231.54
+    - 109.98
+  width: 6.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_43
+  kind: path
+  position:
+  - -160.87
+  - -40.13
+  - 0.0
+  size:
+  - 53.08
+  - 38.67
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -143.83
+    - -52.11
+  - - -146.37
+    - -50.33
+  - - -192.41
+    - -17.94
+  width: 4.5
+  surface: asphalt
+  smooth: false
+  grade: false
+- id: street_44
+  kind: path
+  position:
+  - -180.01
+  - -49.88
+  - 0.0
+  size:
+  - 50.84
+  - 36.79
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -203.17
+    - -33.74
+  - - -156.84
+    - -66.03
+  width: 4.5
+  surface: asphalt
+  smooth: false
+  grade: false
+- id: walk_2
+  kind: path
+  position:
+  - -64.42
+  - 224.89
+  - 0.0
+  size:
+  - 23.52
+  - 32.25
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -74.98
+    - 210.25
+  - - -73.72
+    - 211.07
+  - - -62.23
+    - 227.89
+  - - -57.21
+    - 235.23
+  - - -53.96
+    - 240.0
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: street_45
+  kind: path
+  position:
+  - 220.33
+  - -128.45
+  - 0.0
+  size:
+  - 47.77
+  - 37.55
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 206.83
+    - -119.12
+  - - 214.15
+    - -124.18
+  - - 240.0
+    - -142.07
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 2.5
+  trees: 10.0
+  lamps: 36.0
+  cars: 0.2
+- id: street_46
+  kind: path
+  position:
+  - 160.68
+  - -87.2
+  - 0.0
+  size:
+  - 94.16
+  - 69.65
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 127.26
+    - -64.07
+  - - 130.57
+    - -66.35
+  - - 143.0
+    - -74.94
+  - - 195.73
+    - -111.51
+  - - 206.83
+    - -119.12
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 2.5
+  trees: 10.0
+  lamps: 36.0
+  cars: 0.2
+- id: street_47
+  kind: path
+  position:
+  - 121.28
+  - -59.94
+  - 0.0
+  size:
+  - 19.97
+  - 16.58
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 116.3
+    - -56.49
+  - - 118.2
+    - -57.82
+  - - 123.37
+    - -61.39
+  - - 127.26
+    - -64.07
+  width: 9.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 2.5
+  trees: 10.0
+  lamps: 36.0
+  cars: 0.2
+- id: street_48
+  kind: path
+  position:
+  - 82.22
+  - -32.91
+  - 0.0
+  size:
+  - 94.5
+  - 69.88
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 36.39
+    - -1.2
+  - - 43.95
+    - -6.43
+  - - 73.44
+    - -26.84
+  - - 109.63
+    - -51.88
+  - - 113.6
+    - -54.62
+  - - 116.3
+    - -56.49
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 2.5
+  trees: 10.0
+  lamps: 36.0
+  cars: 0.2
+- id: street_49
+  kind: path
+  position:
+  - -4.8
+  - 27.3
+  - 0.0
+  size:
+  - 97.07
+  - 71.66
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -46.08
+    - 55.86
+  - - -37.88
+    - 50.19
+  - - 28.36
+    - 4.36
+  - - 36.39
+    - -1.2
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 2.5
+  trees: 10.0
+  lamps: 36.0
+  cars: 0.2
+- id: street_50
+  kind: path
+  position:
+  - 160.65
+  - -15.92
+  - 0.0
+  size:
+  - 63.24
+  - 88.34
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 127.26
+    - -64.07
+  - - 133.5
+    - -55.04
+  - - 177.48
+    - 8.43
+  - - 180.51
+    - 12.81
+  - - 184.5
+    - 18.27
+  width: 6.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: walk_3
+  kind: path
+  position:
+  - -196.28
+  - 211.62
+  - 0.0
+  size:
+  - 41.59
+  - 59.26
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -176.73
+    - 240.0
+  - - -215.82
+    - 183.24
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_4
+  kind: path
+  position:
+  - -227.91
+  - 191.55
+  - 0.0
+  size:
+  - 26.68
+  - 19.11
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -240.0
+    - 199.85
+  - - -215.82
+    - 183.24
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_5
+  kind: path
+  position:
+  - -129.8
+  - 222.56
+  - 0.0
+  size:
+  - 66.44
+  - 45.27
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -88.35
+    - 194.75
+  - - -148.77
+    - 235.42
+  - - -152.28
+    - 237.52
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_6
+  kind: path
+  position:
+  - -224.51
+  - 133.76
+  - 0.0
+  size:
+  - 33.48
+  - 46.02
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -209.02
+    - 155.52
+  - - -240.0
+    - 112.0
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_7
+  kind: path
+  position:
+  - -166.75
+  - 215.72
+  - 0.0
+  size:
+  - 49.67
+  - 68.37
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -150.4
+    - 237.75
+  - - -152.28
+    - 237.52
+  - - -197.57
+    - 171.88
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_8
+  kind: path
+  position:
+  - -150.38
+  - 64.68
+  - 0.0
+  size:
+  - 49.39
+  - 67.83
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -173.82
+    - 32.01
+  - - -126.94
+    - 97.34
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_9
+  kind: path
+  position:
+  - -202.87
+  - -9.0
+  - 0.0
+  size:
+  - 50.21
+  - 69.65
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -232.16
+    - -50.21
+  - - -209.03
+    - -17.71
+  - - -185.86
+    - 14.97
+  - - -184.45
+    - 16.95
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_10
+  kind: path
+  position:
+  - -215.26
+  - 60.29
+  - 0.0
+  size:
+  - 51.98
+  - 36.59
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -190.52
+    - 43.24
+  - - -240.0
+    - 77.34
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_11
+  kind: path
+  position:
+  - -166.52
+  - 106.13
+  - 0.0
+  size:
+  - 67.99
+  - 114.78
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -190.52
+    - 43.24
+  - - -144.65
+    - 109.25
+  - - -143.53
+    - 110.86
+  - - -144.87
+    - 111.78
+  - - -209.02
+    - 155.52
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_12
+  kind: path
+  position:
+  - -222.3
+  - 34.63
+  - 0.0
+  size:
+  - 37.9
+  - 25.55
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -204.6
+    - 23.1
+  - - -240.0
+    - 46.15
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_13
+  kind: path
+  position:
+  - -215.66
+  - 7.11
+  - 0.0
+  size:
+  - 40.12
+  - 56.63
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -240.0
+    - -27.96
+  - - -204.6
+    - 23.1
+  - - -202.38
+    - 26.18
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_14
+  kind: path
+  position:
+  - -48.38
+  - 211.49
+  - 0.0
+  size:
+  - 32.88
+  - 46.89
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -59.25
+    - 195.61
+  - - -57.03
+    - 198.86
+  - - -28.87
+    - 240.0
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_15
+  kind: path
+  position:
+  - -99.51
+  - 136.79
+  - 0.0
+  size:
+  - 50.45
+  - 72.18
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -116.02
+    - 112.82
+  - - -114.45
+    - 115.04
+  - - -68.06
+    - 182.5
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_16
+  kind: path
+  position:
+  - -127.51
+  - 162.36
+  - 0.0
+  size:
+  - 115.66
+  - 71.22
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -198.55
+    - 170.46
+  - - -133.9
+    - 127.7
+  - - -131.38
+    - 126.03
+  - - -85.38
+    - 192.88
+  - - -88.35
+    - 194.75
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_17
+  kind: path
+  position:
+  - -211.52
+  - -135.53
+  - 0.0
+  size:
+  - 68.06
+  - 116.27
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -240.0
+    - -65.39
+  - - -174.62
+    - -111.46
+  - - -174.44
+    - -113.71
+  - - -219.21
+    - -179.15
+  - - -220.87
+    - -178.12
+  - - -240.0
+    - -165.33
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_18
+  kind: path
+  position:
+  - -161.22
+  - -43.0
+  - 0.0
+  size:
+  - 118.57
+  - 117.11
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -184.45
+    - 16.95
+  - - -172.12
+    - 8.3
+  - - -129.49
+    - -21.63
+  - - -117.75
+    - -29.88
+  - - -116.08
+    - -31.05
+  - - -133.51
+    - -56.74
+  - - -161.85
+    - -97.66
+  - - -164.2
+    - -96.18
+  - - -200.63
+    - -71.9
+  - - -232.16
+    - -50.21
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_19
+  kind: path
+  position:
+  - -105.43
+  - 34.43
+  - 0.0
+  size:
+  - 116.93
+  - 115.85
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -126.36
+    - 98.15
+  - - -60.7
+    - 53.3
+  - - -59.39
+    - 52.42
+  - - -105.41
+    - -15.2
+  - - -106.86
+    - -14.13
+  - - -173.82
+    - 32.01
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_20
+  kind: path
+  position:
+  - -59.48
+  - 125.34
+  - 0.0
+  size:
+  - 115.11
+  - 116.36
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -68.06
+    - 182.5
+  - - -3.4
+    - 137.41
+  - - -50.45
+    - 68.65
+  - - -116.02
+    - 112.82
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_21
+  kind: path
+  position:
+  - 20.18
+  - 199.17
+  - 0.0
+  size:
+  - 116.77
+  - 92.23
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 24.61
+    - 240.0
+  - - 53.04
+    - 220.39
+  - - 55.02
+    - 219.02
+  - - 54.08
+    - 217.66
+  - - 7.58
+    - 150.27
+  - - 6.18
+    - 151.21
+  - - -59.25
+    - 195.61
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_22
+  kind: path
+  position:
+  - -33.93
+  - -14.64
+  - 0.0
+  size:
+  - 116.43
+  - 115.58
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 23.2
+    - -4.43
+  - - -44.68
+    - 41.94
+  - - -90.72
+    - -24.94
+  - - -23.52
+    - -71.14
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_23
+  kind: path
+  position:
+  - -91.82
+  - -97.52
+  - 0.0
+  size:
+  - 115.05
+  - 113.84
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -81.68
+    - -153.18
+  - - -148.1
+    - -107.83
+  - - -101.94
+    - -41.84
+  - - -35.55
+    - -87.22
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_24
+  kind: path
+  position:
+  - -155.95
+  - -167.8
+  - 0.0
+  size:
+  - 115.01
+  - 116.53
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -138.87
+    - -236.67
+  - - -204.81
+    - -192.15
+  - - -204.29
+    - -189.17
+  - - -159.4
+    - -123.83
+  - - -158.44
+    - -122.63
+  - - -133.56
+    - -140.6
+  - - -92.3
+    - -169.54
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_25
+  kind: path
+  position:
+  - -210.77
+  - -219.67
+  - 0.0
+  size:
+  - 76.78
+  - 37.16
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -240.0
+    - -239.54
+  - - -217.36
+    - -206.82
+  - - -216.34
+    - -205.34
+  - - -214.42
+    - -206.64
+  - - -165.72
+    - -240.0
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_26
+  kind: path
+  position:
+  - 101.36
+  - 217.59
+  - 0.0
+  size:
+  - 69.13
+  - 62.29
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 148.31
+    - 180.21
+  - - 84.0
+    - 224.23
+  - - 81.68
+    - 225.9
+  - - 91.44
+    - 240.0
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_27
+  kind: path
+  position:
+  - 78.58
+  - 162.02
+  - 0.0
+  size:
+  - 113.25
+  - 113.46
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 90.19
+    - 96.06
+  - - 24.42
+    - 139.3
+  - - 70.72
+    - 206.57
+  - - 72.4
+    - 207.02
+  - - 135.17
+    - 161.13
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_28
+  kind: path
+  position:
+  - 55.7
+  - 45.17
+  - 0.0
+  size:
+  - 47.57
+  - 70.46
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 78.24
+    - 79.15
+  - - 33.17
+    - 11.19
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_29
+  kind: path
+  position:
+  - 23.35
+  - 67.87
+  - 0.0
+  size:
+  - 113.34
+  - 115.88
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 33.17
+    - 11.19
+  - - -32.6
+    - 56.6
+  - - 14.6
+    - 124.57
+  - - 78.24
+    - 79.15
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_30
+  kind: path
+  position:
+  - 112.68
+  - 128.6
+  - 0.0
+  size:
+  - 47.48
+  - 67.57
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 135.17
+    - 161.13
+  - - 90.19
+    - 96.06
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_31
+  kind: path
+  position:
+  - 174.84
+  - 109.98
+  - 0.0
+  size:
+  - 116.81
+  - 68.56
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 221.45
+    - 102.05
+  - - 218.74
+    - 103.91
+  - - 152.02
+    - 150.0
+  - - 107.13
+    - 83.94
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_32
+  kind: path
+  position:
+  - 204.18
+  - 175.81
+  - 0.0
+  size:
+  - 70.65
+  - 123.15
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 214.69
+    - 240.0
+  - - 164.85
+    - 168.09
+  - - 233.0
+    - 119.35
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_33
+  kind: path
+  position:
+  - 169.4
+  - 210.11
+  - 0.0
+  size:
+  - 44.68
+  - 62.29
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 190.49
+    - 240.0
+  - - 148.31
+    - 180.21
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_34
+  kind: path
+  position:
+  - -101.43
+  - -215.79
+  - 0.0
+  size:
+  - 44.0
+  - 62.28
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -76.62
+    - -180.22
+  - - -109.56
+    - -227.16
+  - - -118.11
+    - -240.0
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_35
+  kind: path
+  position:
+  - -118.75
+  - -207.66
+  - 0.0
+  size:
+  - 49.07
+  - 69.63
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -92.3
+    - -169.54
+  - - -125.07
+    - -216.77
+  - - -138.87
+    - -236.67
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_36
+  kind: path
+  position:
+  - -44.98
+  - -134.02
+  - 0.0
+  size:
+  - 48.97
+  - 68.44
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -19.63
+    - -98.04
+  - - -49.22
+    - -140.04
+  - - -66.1
+    - -163.98
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_37
+  kind: path
+  position:
+  - -58.56
+  - -120.12
+  - 0.0
+  size:
+  - 48.63
+  - 68.46
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -35.55
+    - -87.22
+  - - -58.46
+    - -119.97
+  - - -81.68
+    - -153.18
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_38
+  kind: path
+  position:
+  - -0.52
+  - -37.57
+  - 0.0
+  size:
+  - 48.51
+  - 69.65
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -23.52
+    - -71.14
+  - - 22.49
+    - -3.99
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_39
+  kind: path
+  position:
+  - 24.96
+  - -33.54
+  - 0.0
+  size:
+  - 29.62
+  - 41.33
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 38.52
+    - -14.13
+  - - 11.4
+    - -52.96
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_40
+  kind: path
+  position:
+  - 72.25
+  - 34.03
+  - 0.0
+  size:
+  - 48.66
+  - 68.7
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 95.33
+    - 67.13
+  - - 49.17
+    - 0.93
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_41
+  kind: path
+  position:
+  - 67.95
+  - -59.27
+  - 0.0
+  size:
+  - 69.15
+  - 116.02
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 60.02
+    - -127.65
+  - - 105.17
+    - -60.74
+  - - 68.07
+    - -34.54
+  - - 38.52
+    - -14.13
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_42
+  kind: path
+  position:
+  - 27.06
+  - -129.59
+  - 0.0
+  size:
+  - 75.56
+  - 51.68
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -19.63
+    - -98.04
+  - - 47.38
+    - -143.53
+  - - 53.43
+    - -147.22
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_43
+  kind: path
+  position:
+  - -32.45
+  - -187.59
+  - 0.0
+  size:
+  - 70.35
+  - 50.12
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -66.1
+    - -163.98
+  - - -33.0
+    - -187.2
+  - - 1.75
+    - -211.6
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_44
+  kind: path
+  position:
+  - 166.63
+  - 75.73
+  - 0.0
+  size:
+  - 114.11
+  - 67.06
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 107.13
+    - 83.94
+  - - 174.0
+    - 39.35
+  - - 218.74
+    - 103.91
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_45
+  kind: path
+  position:
+  - 117.87
+  - 12.33
+  - 0.0
+  size:
+  - 117.14
+  - 115.46
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 49.17
+    - 0.93
+  - - 119.88
+    - -45.83
+  - - 163.81
+    - 18.78
+  - - 161.17
+    - 20.65
+  - - 95.33
+    - 67.13
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_46
+  kind: path
+  position:
+  - 150.97
+  - -36.31
+  - 0.0
+  size:
+  - 47.7
+  - 70.18
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 180.57
+    - 8.07
+  - - 136.97
+    - -57.39
+  - - 135.37
+    - -59.61
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_47
+  kind: path
+  position:
+  - 223.14
+  - 34.64
+  - 0.0
+  size:
+  - 51.69
+  - 105.36
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 238.6
+    - 91.65
+  - - 190.81
+    - 23.5
+  - - 240.0
+    - -11.22
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_48
+  kind: path
+  position:
+  - 100.41
+  - -107.86
+  - 0.0
+  size:
+  - 52.08
+  - 70.47
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 125.2
+    - -73.87
+  - - 75.62
+    - -141.84
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_49
+  kind: path
+  position:
+  - 229.56
+  - -101.68
+  - 0.0
+  size:
+  - 23.38
+  - 32.13
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 240.0
+    - -86.87
+  - - 219.12
+    - -116.5
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_50
+  kind: path
+  position:
+  - 194.71
+  - -79.6
+  - 0.0
+  size:
+  - 107.13
+  - 57.53
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 135.37
+    - -59.61
+  - - 201.01
+    - -103.95
+  - - 202.45
+    - -104.92
+  - - 240.0
+    - -49.9
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_51
+  kind: path
+  position:
+  - 210.29
+  - -13.44
+  - 0.0
+  size:
+  - 61.93
+  - 45.52
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 240.0
+    - -34.95
+  - - 180.57
+    - 8.07
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_52
+  kind: path
+  position:
+  - 141.78
+  - -136.24
+  - 0.0
+  size:
+  - 118.64
+  - 118.48
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 75.62
+    - -141.84
+  - - 95.46
+    - -155.21
+  - - 144.58
+    - -189.85
+  - - 169.5
+    - -153.29
+  - - 191.76
+    - -120.27
+  - - 190.35
+    - -119.32
+  - - 125.2
+    - -73.87
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_53
+  kind: path
+  position:
+  - 111.06
+  - -202.84
+  - 0.0
+  size:
+  - 71.54
+  - 86.79
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 109.06
+    - -240.0
+  - - 115.32
+    - -230.76
+  - - 133.61
+    - -205.38
+  - - 135.61
+    - -202.61
+  - - 106.15
+    - -182.58
+  - - 66.57
+    - -155.71
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_54
+  kind: path
+  position:
+  - 157.61
+  - -232.53
+  - 0.0
+  size:
+  - 49.17
+  - 24.91
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 183.62
+    - -240.0
+  - - 152.26
+    - -217.59
+  - - 136.95
+    - -240.0
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_55
+  kind: path
+  position:
+  - 149.98
+  - -208.8
+  - 0.0
+  size:
+  - 32.25
+  - 19.22
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 163.36
+    - -200.86
+  - - 158.04
+    - -208.89
+  - - 152.26
+    - -217.59
+  - - 142.62
+    - -211.28
+  - - 133.61
+    - -205.38
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_56
+  kind: path
+  position:
+  - 186.27
+  - -166.34
+  - 0.0
+  size:
+  - 48.05
+  - 71.15
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 208.9
+    - -132.22
+  - - 186.54
+    - -165.93
+  - - 163.36
+    - -200.86
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_57
+  kind: path
+  position:
+  - 192.37
+  - -220.43
+  - 0.0
+  size:
+  - 60.53
+  - 41.64
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 221.39
+    - -240.0
+  - - 163.36
+    - -200.86
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_58
+  kind: path
+  position:
+  - 229.56
+  - -123.92
+  - 0.0
+  size:
+  - 23.38
+  - 17.35
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 240.0
+    - -131.35
+  - - 219.12
+    - -116.5
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_59
+  kind: path
+  position:
+  - 224.18
+  - -143.75
+  - 0.0
+  size:
+  - 34.15
+  - 23.91
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 240.0
+    - -154.46
+  - - 208.35
+    - -133.05
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_60
+  kind: path
+  position:
+  - 31.62
+  - -232.61
+  - 0.0
+  size:
+  - 23.73
+  - 17.27
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 42.23
+    - -240.0
+  - - 21.0
+    - -225.23
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_61
+  kind: path
+  position:
+  - 25.27
+  - -104.1
+  - 0.0
+  size:
+  - 69.82
+  - 48.12
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -8.39
+    - -81.29
+  - - 58.93
+    - -126.91
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_62
+  kind: path
+  position:
+  - 1.51
+  - -67.13
+  - 0.0
+  size:
+  - 22.29
+  - 30.83
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - 11.4
+    - -52.96
+  - - -8.39
+    - -81.29
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: walk_63
+  kind: path
+  position:
+  - -43.07
+  - -203.34
+  - 0.0
+  size:
+  - 70.29
+  - 49.26
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -8.82
+    - -226.98
+  - - -43.77
+    - -202.82
+  - - -76.62
+    - -180.22
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: street_51
+  kind: path
+  position:
+  - -197.12
+  - -24.86
+  - 0.0
+  size:
+  - 35.0
+  - 49.21
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - -212.88
+    - -47.95
+  - - -203.17
+    - -33.74
+  - - -194.79
+    - -21.43
+  - - -192.41
+    - -17.94
+  - - -182.38
+    - -3.24
+  width: 4.5
+  surface: asphalt
+  smooth: false
+  grade: false
+- id: street_52
+  kind: path
+  position:
+  - 39.71
+  - 179.28
+  - 0.0
+  size:
+  - 76.9
+  - 102.75
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 69.72
+    - 222.45
+  - - 62.49
+    - 212.06
+  - - 15.82
+    - 144.91
+  - - 10.81
+    - 137.7
+  width: 18.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: street_53
+  kind: path
+  position:
+  - 75.83
+  - 231.24
+  - 0.0
+  size:
+  - 30.2
+  - 35.55
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 81.92
+    - 240.0
+  - - 75.85
+    - 231.27
+  - - 69.72
+    - 222.45
+  width: 18.0
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: walk_64
+  kind: path
+  position:
+  - -213.31
+  - -204.2
+  - 0.0
+  size:
+  - 81.71
+  - 56.65
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.6
+  - 0.56
+  points:
+  - - -240.0
+    - -185.85
+  - - -230.65
+    - -192.52
+  - - -222.24
+    - -198.36
+  - - -212.85
+    - -204.28
+  - - -160.79
+    - -240.0
+  width: 2.5
+  surface: paving
+  smooth: false
+  grade: false
+- id: street_54
+  kind: path
+  position:
+  - 235.93
+  - 106.96
+  - 0.0
+  size:
+  - 23.06
+  - 20.43
+  - 0.1
+  yaw_deg: 0.0
+  color:
+  - 0.27
+  - 0.28
+  - 0.28
+  points:
+  - - 231.54
+    - 109.98
+  - - 233.49
+    - 108.65
+  - - 238.68
+    - 105.07
+  - - 240.0
+    - 104.14
+  width: 14.6
+  surface: asphalt
+  smooth: false
+  grade: false
+  oneway: true
+  sidewalk: 3.0
+  trees: 10.0
+  lamps: 32.0
+  cars: 0.25
+- id: block_1
+  kind: building
+  position:
+  - 216.74
+  - 168.95
+  - 0.0
+  size:
+  - 87.28
+  - 72.87
+  - 55.0
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.62
+  - 0.63
+  style: masonry
+  footprint:
+  - - 189.78
+    - 199.9
+  - - 205.25
+    - 189.53
+  - - 204.36
+    - 188.22
+  - - 215.81
+    - 180.54
+  - - 222.72
+    - 191.11
+  - - 228.44
+    - 187.34
+  - - 234.53
+    - 183.26
+  - - 232.18
+    - 179.41
+  - - 226.98
+    - 171.94
+  - - 241.15
+    - 162.44
+  - - 244.38
+    - 167.17
+  - - 256.5
+    - 159.29
+  - - 234.08
+    - 127.03
+  - - 222.45
+    - 134.83
+  - - 234.56
+    - 152.63
+  - - 220.04
+    - 162.37
+  - - 207.83
+    - 144.44
+  - - 195.87
+    - 152.47
+  - - 208.24
+    - 170.66
+  - - 193.26
+    - 180.71
+  - - 180.56
+    - 162.04
+  - - 169.22
+    - 169.66
+- id: block_2
+  kind: building
+  position:
+  - 96.67
+  - 154.75
+  - 0.0
+  size:
+  - 52.75
+  - 63.59
+  - 305.0
+  yaw_deg: 0.0
+  color:
+  - 0.36
+  - 0.44
+  - 0.52
+  style: tower
+  footprint:
+  - - 89.46
+    - 185.75
+  - - 124.07
+    - 162.15
+  - - 125.39
+    - 157.54
+  - - 101.12
+    - 123.4
+  - - 96.7
+    - 122.16
+  - - 79.06
+    - 134.38
+  - - 72.64
+    - 167.64
+  - - 84.89
+    - 185.01
+- id: block_3
+  kind: building
+  position:
+  - 163.63
+  - 93.02
+  - 0.0
+  size:
+  - 76.21
+  - 77.02
+  - 73.0
+  yaw_deg: 55.6
+  color:
+  - 0.44
+  - 0.3
+  - 0.26
+  style: office
+- id: block_4
+  kind: building
+  position:
+  - 53.77
+  - -207.44
+  - 0.0
+  size:
+  - 30.96
+  - 31.03
+  - 41.0
+  yaw_deg: 55.6
+  color:
+  - 0.74
+  - 0.7
+  - 0.64
+  style: office
+- id: block_5
+  kind: building
+  position:
+  - 11.26
+  - 51.32
+  - 0.0
+  size:
+  - 35.67
+  - 76.16
+  - 42.0
+  yaw_deg: 55.2
+  color:
+  - 0.56
+  - 0.36
+  - 0.3
+  style: masonry
+- id: block_6
+  kind: building
+  position:
+  - -37.29
+  - -9.35
+  - 0.0
+  size:
+  - 66.99
+  - 76.64
+  - 20.0
+  yaw_deg: 0.0
+  color:
+  - 0.5
+  - 0.45
+  - 0.4
+  style: masonry
+  footprint:
+  - - -75.3
+    - -9.67
+  - - -43.51
+    - 36.25
+  - - -21.27
+    - 21.16
+  - - -31.21
+    - 6.9
+  - - -8.31
+    - -8.85
+  - - -26.57
+    - -35.04
+  - - -30.3
+    - -40.39
+  - - -41.89
+    - -32.52
+  - - -57.23
+    - -21.96
+- id: block_7
+  kind: building
+  position:
+  - -145.69
+  - -178.97
+  - 0.0
+  size:
+  - 73.52
+  - 75.53
+  - 26.19
+  yaw_deg: 55.4
+  color:
+  - 0.44
+  - 0.3
+  - 0.26
+  style: office
+- id: block_8
+  kind: building
+  position:
+  - -140.98
+  - 181.78
+  - 0.0
+  size:
+  - 77.32
+  - 77.3
+  - 40.0
+  yaw_deg: 55.2
+  color:
+  - 0.44
+  - 0.3
+  - 0.26
+  style: masonry
+- id: block_9
+  kind: building
+  position:
+  - -2.75
+  - 207.0
+  - 0.0
+  size:
+  - 79.33
+  - 78.26
+  - 27.0
+  yaw_deg: 55.3
+  color:
+  - 0.62
+  - 0.62
+  - 0.63
+  style: masonry
+- id: block_10
+  kind: building
+  position:
+  - -19.43
+  - -171.3
+  - 0.0
+  size:
+  - 37.47
+  - 76.89
+  - 47.8
+  yaw_deg: 55.1
+  color:
+  - 0.56
+  - 0.36
+  - 0.3
+  style: hall
+- id: block_11
+  kind: building
+  position:
+  - 164.92
+  - -59.11
+  - 0.0
+  size:
+  - 48.7
+  - 50.25
+  - 37.0
+  yaw_deg: 0.0
+  color:
+  - 0.74
+  - 0.7
+  - 0.64
+  style: masonry
+  footprint:
+  - - 155.62
+    - -35.23
+  - - 169.45
+    - -45.48
+  - - 161.63
+    - -56.21
+  - - 186.7
+    - -73.32
+  - - 178.12
+    - -85.48
+  - - 138.0
+    - -58.95
+- id: block_12
+  kind: building
+  position:
+  - 141.04
+  - -160.8
+  - 0.0
+  size:
+  - 51.77
+  - 49.12
+  - 40.0
+  yaw_deg: 0.0
+  color:
+  - 0.56
+  - 0.36
+  - 0.3
+  style: masonry
+  footprint:
+  - - 132.97
+    - -140.0
+  - - 152.76
+    - -153.41
+  - - 152.59
+    - -154.18
+  - - 159.34
+    - -158.89
+  - - 160.56
+    - -157.18
+  - - 164.39
+    - -159.91
+  - - 144.23
+    - -189.12
+  - - 112.62
+    - -167.05
+  - - 114.91
+    - -163.75
+  - - 116.03
+    - -164.53
+- id: block_13
+  kind: building
+  position:
+  - 112.44
+  - -135.58
+  - 0.0
+  size:
+  - 82.01
+  - 61.34
+  - 37.0
+  yaw_deg: 0.0
+  color:
+  - 0.62
+  - 0.62
+  - 0.63
+  style: masonry
+  footprint:
+  - - 108.33
+    - -102.87
+  - - 84.93
+    - -135.12
+  - - 88.02
+    - -138.12
+  - - 86.86
+    - -138.93
+  - - 85.36
+    - -138.76
+  - - 87.97
+    - -142.24
+  - - 91.62
+    - -145.93
+  - - 97.85
+    - -152.16
+  - - 105.93
+    - -158.56
+  - - 113.9
+    - -164.21
+  - - 114.89
+    - -162.89
+  - - 115.39
+    - -163.34
+  - - 133.57
+    - -137.35
+  - - 162.69
+    - -157.72
+  - - 166.73
+    - -151.94
+  - - 166.93
+    - -149.83
+  - - 129.25
+    - -129.79
+  - - 106.12
+    - -109.06
+  - - 105.97
+    - -108.3
+  - - 106.78
+    - -108.24
+  - - 106.88
+    - -108.69
+  - - 108.46
+    - -108.62
+  - - 111.78
+    - -105.8
+- id: block_14
+  kind: building
+  position:
+  - 203.41
+  - -179.5
+  - 0.0
+  size:
+  - 77.01
+  - 38.93
+  - 42.0
+  yaw_deg: 55.2
+  color:
+  - 0.5
+  - 0.45
+  - 0.4
+  style: masonry
+- id: block_15
+  kind: building
+  position:
+  - 219.88
+  - -223.3
+  - 0.0
+  size:
+  - 23.09
+  - 41.45
+  - 83.8
+  yaw_deg: 55.2
+  color:
+  - 0.42
+  - 0.46
+  - 0.5
+  style: glass
+- id: block_16
+  kind: building
+  position:
+  - 79.45
+  - 10.56
+  - 0.0
+  size:
+  - 41.35
+  - 54.6
+  - 44.2
+  yaw_deg: 0.0
+  color:
+  - 0.44
+  - 0.3
+  - 0.26
+  style: office
+  footprint:
+  - - 53.09
+    - 2.28
+  - - 81.23
+    - -17.41
+  - - 94.45
+    - 1.24
+  - - 79.21
+    - 11.89
+  - - 90.75
+    - 28.18
+  - - 77.98
+    - 37.19
+- id: block_17
+  kind: building
+  position:
+  - 102.49
+  - 30.81
+  - 0.0
+  size:
+  - 54.95
+  - 49.06
+  - 23.56
+  yaw_deg: 0.0
+  color:
+  - 0.56
+  - 0.36
+  - 0.3
+  style: masonry
+  footprint:
+  - - 95.88
+    - 62.2
+  - - 132.93
+    - 36.05
+  - - 116.59
+    - 13.14
+  - - 106.31
+    - 20.34
+  - - 108.77
+    - 23.77
+  - - 98.56
+    - 30.96
+  - - 94.62
+    - 25.45
+  - - 90.75
+    - 28.18
+  - - 77.98
+    - 37.19
+- id: block_18
+  kind: building
+  position:
+  - 214.82
+  - 207.88
+  - 0.0
+  size:
+  - 44.29
+  - 32.41
+  - 23.79
+  yaw_deg: 55.7
+  color:
+  - 0.56
+  - 0.36
+  - 0.3
+  style: masonry
+- id: block_19
+  kind: building
+  position:
+  - 236.23
+  - 205.58
+  - 0.0
+  size:
+  - 22.51
+  - 7.45
+  - 12.85
+  yaw_deg: 55.6
+  color:
+  - 0.62
+  - 0.62
+  - 0.63
+  style: masonry
+- id: block_20
+  kind: building
+  position:
+  - 109.58
+  - -8.72
+  - 0.0
+  size:
+  - 57.04
+  - 50.73
+  - 130.0
+  yaw_deg: 0.0
+  color:
+  - 0.44
+  - 0.3
+  - 0.26
+  style: office
+  footprint:
+  - - 111.08
+    - 9.75
+  - - 125.17
+    - -0.17
+  - - 138.26
+    - -9.37
+  - - 115.72
+    - -40.98
+  - - 81.23
+    - -17.41
+  - - 94.45
+    - 1.24
+  - - 101.19
+    - -4.11
+- id: block_21
+  kind: building
+  position:
+  - 240.05
+  - 197.92
+  - 0.0
+  size:
+  - 30.56
+  - 7.52
+  - 6.0
+  yaw_deg: 55.7
+  color:
+  - 0.66
+  - 0.6
+  - 0.52
+  style: masonry
+- id: block_22
+  kind: building
+  position:
+  - 64.49
+  - -81.99
+  - 0.0
+  size:
+  - 17.17
+  - 40.84
+  - 37.0
+  yaw_deg: 56.5
+  color:
+  - 0.74
+  - 0.7
+  - 0.64
+  style: masonry
+- id: block_23
+  kind: building
+  position:
+  - 66.54
+  - -97.31
+  - 0.0
+  size:
+  - 20.46
+  - 15.83
+  - 9.31
+  yaw_deg: 0.0
+  color:
+  - 0.56
+  - 0.36
+  - 0.3
+  style: masonry
+  footprint:
+  - - 77.1
+    - -99.95
+  - - 72.2
+    - -105.29
+  - - 56.64
+    - -94.54
+  - - 60.22
+    - -89.46
+- id: block_24
+  kind: building
+  position:
+  - 77.81
+  - -61.66
+  - 0.0
+  size:
+  - 39.77
+  - 43.56
+  - 83.8
+  yaw_deg: 0.0
+  color:
+  - 0.2
+  - 0.22
+  - 0.25
+  style: glass
+  footprint:
+  - - 103.28
+    - -61.46
+  - - 86.15
+    - -86.25
+  - - 74.84
+    - -78.54
+  - - 78.66
+    - -73.0
+  - - 73.78
+    - -69.67
+  - - 78.35
+    - -63.06
+  - - 63.51
+    - -52.97
+  - - 70.19
+    - -43.31
+  - - 73.65
+    - -45.66
+  - - 75.71
+    - -42.69
+- id: block_25
+  kind: building
+  position:
+  - 35.76
+  - -90.3
+  - 0.0
+  size:
+  - 29.64
+  - 77.0
+  - 44.2
+  yaw_deg: 55.4
+  color:
+  - 0.62
+  - 0.62
+  - 0.63
+  style: masonry
+- id: block_26
+  kind: building
+  position:
+  - 38.25
+  - 87.95
+  - 0.0
+  size:
+  - 85.18
+  - 69.75
+  - 176.0
+  yaw_deg: 0.0
+  color:
+  - 0.56
+  - 0.36
+  - 0.3
+  style: office
+  footprint:
+  - - 4.9
+    - 109.36
+  - - 9.39
+    - 106.35
+  - - 14.51
+    - 114.01
+  - - 22.35
+    - 108.54
+  - - 24.36
+    - 111.5
+  - - 31.1
+    - 107.19
+  - - 75.22
+    - 76.69
+  - - 71.3
+    - 70.94
+  - - 68.42
+    - 72.96
+  - - 65.18
+    - 68.0
+  - - 67.72
+    - 66.2
+  - - 52.72
+    - 44.26
+  - - -9.95
+    - 87.29
+- id: block_27
+  kind: building
+  position:
+  - 40.76
+  - -48.12
+  - 0.0
+  size:
+  - 45.97
+  - 37.01
+  - 76.6
+  yaw_deg: 55.4
+  color:
+  - 0.32
+  - 0.26
+  - 0.2
+  style: glass
+- id: block_28
+  kind: building
+  position:
+  - -6.31
+  - -15.9
+  - 0.0
+  size:
+  - 49.18
+  - 67.39
+  - 124.0
+  yaw_deg: 0.0
+  color:
+  - 0.44
+  - 0.3
+  - 0.26
+  style: office
+  footprint:
+  - - 17.97
+    - -5.81
+  - - 9.63
+    - -17.76
+  - - 6.96
+    - -15.93
+  - - -1.33
+    - -27.82
+  - - 1.29
+    - -29.62
+  - - -10.29
+    - -46.23
+  - - -26.57
+    - -35.04
+  - - -8.31
+    - -8.85
+  - - -31.21
+    - 6.9
+  - - -21.27
+    - 21.16
+- id: block_29
+  kind: building
+  position:
+  - -44.55
+  - -34.35
+  - 0.0
+  size:
+  - 77.37
+  - 56.55
+  - 82.0
+  yaw_deg: 0.0
+  color:
+  - 0.56
+  - 0.36
+  - 0.3
+  style: masonry
+  footprint:
+  - - -24.89
+    - -67.16
+  - - -10.29
+    - -46.23
+  - - -26.57
+    - -35.04
+  - - -30.3
+    - -40.39
+  - - -31.33
+    - -41.87
+  - - -42.88
+    - -33.94
+  - - -41.89
+    - -32.52
+  - - -57.23
+    - -21.96
+  - - -58.71
+    - -24.09
+  - - -78.32
+    - -10.61
+  - - -87.66
+    - -24.01
+- id: block_30
+  kind: building
+  position:
+  - -81.04
+  - 54.02
+  - 0.0
+  size:
+  - 14.6
+  - 29.85
+  - 13.0
+  yaw_deg: 55.9
+  color:
+  - 0.62
+  - 0.62
+  - 0.63
+  style: masonry
+- id: block_31
+  kind: building
+  position:
+  - -104.02
+  - 60.68
+  - 0.0
+  size:
+  - 29.2
+  - 15.69
+  - 8.0
+  yaw_deg: 55.8
+  color:
+  - 0.74
+  - 0.7
+  - 0.64
+  style: masonry
+- id: block_32
+  kind: building
+  position:
+  - -125.37
+  - 70.01
+  - 0.0
+  size:
+  - 37.78
+  - 30.28
+  - 33.0
+  yaw_deg: 55.4
+  color:
+  - 0.62
+  - 0.62
+  - 0.63
+  style: masonry
+- id: block_33
+  kind: building
+  position:
+  - -128.72
+  - 26.56
+  - 0.0
+  size:
+  - 37.88
+  - 74.84
+  - 94.6
+  yaw_deg: 55.2
+  color:
+  - 0.2
+  - 0.22
+  - 0.25
+  style: glass
+- id: block_34
+  kind: building
+  position:
+  - -54.24
+  - -220.85
+  - 0.0
+  size:
+  - 35.49
+  - 71.12
+  - 158.0
+  yaw_deg: 56.0
+  color:
+  - 0.2
+  - 0.22
+  - 0.25
+  style: tower
+- id: block_35
+  kind: building
+  position:
+  - -90.95
+  - -96.5
+  - 0.0
+  size:
+  - 73.87
+  - 75.25
+  - 26.0
+  yaw_deg: 55.0
+  color:
+  - 0.56
+  - 0.36
+  - 0.3
+  style: office
+- id: block_36
+  kind: building
+  position:
+  - -60.11
+  - 123.97
+  - 0.0
+  size:
+  - 76.11
+  - 76.65
+  - 145.0
+  yaw_deg: 55.6
+  color:
+  - 0.32
+  - 0.26
+  - 0.2
+  style: tower
+- id: block_37
+  kind: building
+  position:
+  - -195.62
+  - 106.81
+  - 0.0
+  size:
+  - 94.7
+  - 87.81
+  - 17.71
+  yaw_deg: 0.0
+  color:
+  - 0.5
+  - 0.45
+  - 0.4
+  style: office
+  footprint:
+  - - -240.96
+    - 93.91
+  - - -223.34
+    - 119.2
+  - - -211.18
+    - 110.83
+  - - -202.6
+    - 122.77
+  - - -220.38
+    - 135.54
+  - - -208.46
+    - 152.04
+  - - -146.26
+    - 107.74
+  - - -158.18
+    - 91.25
+  - - -174.94
+    - 103.2
+  - - -183.27
+    - 91.59
+  - - -180.16
+    - 89.46
+  - - -197.75
+    - 64.22
+- id: block_38
+  kind: building
+  position:
+  - 204.34
+  - -76.33
+  - 0.0
+  size:
+  - 43.2
+  - 52.98
+  - 58.6
+  yaw_deg: 0.0
+  color:
+  - 0.32
+  - 0.26
+  - 0.2
+  style: glass
+  footprint:
+  - - 200.66
+    - -49.28
+  - - 193.09
+    - -60.1
+  - - 200.48
+    - -65.2
+  - - 183.49
+    - -89.5
+  - - 202.0
+    - -102.26
+  - - 210.31
+    - -90.38
+  - - 201.34
+    - -84.2
+  - - 208.15
+    - -74.46
+  - - 217.24
+    - -80.73
+  - - 226.69
+    - -67.21
+- id: block_39
+  kind: building
+  position:
+  - 177.28
+  - -40.53
+  - 0.0
+  size:
+  - 17.14
+  - 42.56
+  - 28.0
+  yaw_deg: 54.5
+  color:
+  - 0.66
+  - 0.6
+  - 0.52
+  style: masonry
+- id: block_40
+  kind: building
+  position:
+  - 192.31
+  - -22.28
+  - 0.0
+  size:
+  - 30.76
+  - 46.95
+  - 28.0
+  yaw_deg: 55.6
+  color:
+  - 0.66
+  - 0.6
+  - 0.52
+  style: masonry
+- id: block_41
+  kind: building
+  position:
+  - 223.95
+  - -43.92
+  - 0.0
+  size:
+  - 31.24
+  - 31.59
+  - 16.0
+  yaw_deg: 54.3
+  color:
+  - 0.66
+  - 0.6
+  - 0.52
+  style: masonry
+- id: block_42
+  kind: building
+  position:
+  - 2.35
+  - -139.45
+  - 0.0
+  size:
+  - 40.64
+  - 77.12
+  - 76.0
+  yaw_deg: 55.8
+  color:
+  - 0.62
+  - 0.62
+  - 0.63
+  style: masonry
+- id: block_43
+  kind: building
+  position:
+  - 101.36
+  - -209.21
+  - 0.0
+  size:
+  - 45.82
+  - 43.21
+  - 36.0
+  yaw_deg: 55.1
+  color:
+  - 0.56
+  - 0.36
+  - 0.3
+  style: masonry
+- id: block_44
+  kind: building
+  position:
+  - 67.01
+  - -188.38
+  - 0.0
+  size:
+  - 15.71
+  - 31.07
+  - 18.0
+  yaw_deg: 55.1
+  color:
+  - 0.44
+  - 0.3
+  - 0.26
+  style: office
+- id: block_45
+  kind: building
+  position:
+  - 76.58
+  - -174.82
+  - 0.0
+  size:
+  - 17.5
+  - 31.13
+  - 8.52
+  yaw_deg: 55.1
+  color:
+  - 0.66
+  - 0.6
+  - 0.52
+  style: masonry
+- id: block_46
+  kind: building
+  position:
+  - 141.64
+  - -112.13
+  - 0.0
+  size:
+  - 77.21
+  - 64.95
+  - 192.0
+  yaw_deg: 0.0
+  color:
+  - 0.74
+  - 0.7
+  - 0.64
+  style: office
+  footprint:
+  - - 166.93
+    - -149.83
+  - - 166.13
+    - -148.19
+  - - 167.51
+    - -144.86
+  - - 170.86
+    - -147.07
+  - - 181.41
+    - -130.48
+  - - 177.94
+    - -128.18
+  - - 181.18
+    - -124.78
+  - - 183.18
+    - -124.4
+  - - 178.6
+    - -119.94
+  - - 164.14
+    - -106.89
+  - - 161.68
+    - -105.09
+  - - 156.02
+    - -101.0
+  - - 139.96
+    - -91.74
+  - - 132.05
+    - -87.7
+  - - 123.96
+    - -84.87
+  - - 123.72
+    - -85.67
+  - - 124.2
+    - -86.88
+  - - 122.41
+    - -90.43
+  - - 118.76
+    - -88.18
+  - - 108.33
+    - -102.87
+  - - 111.78
+    - -105.8
+  - - 108.46
+    - -108.62
+  - - 106.88
+    - -108.69
+  - - 106.78
+    - -108.24
+  - - 105.97
+    - -108.3
+  - - 106.12
+    - -109.06
+  - - 129.25
+    - -129.79
+- id: block_47
+  kind: building
+  position:
+  - 133.27
+  - 10.45
+  - 0.0
+  size:
+  - 41.47
+  - 45.42
+  - 37.0
+  yaw_deg: 0.0
+  color:
+  - 0.5
+  - 0.45
+  - 0.4
+  style: masonry
+  footprint:
+  - - 158.05
+    - 18.37
+  - - 132.93
+    - 36.05
+  - - 116.59
+    - 13.14
+  - - 128.62
+    - 4.68
+  - - 125.17
+    - -0.17
+  - - 138.26
+    - -9.37
+- id: infill_1
+  kind: building
+  position:
+  - -220.81
+  - -104.69
+  - 0.0
+  size:
+  - 19.81
+  - 9.69
+  - 21.25
+  yaw_deg: 55.3
+  color:
+  - 0.8
+  - 0.76
+  - 0.7
+  style: masonry
+- id: infill_2
+  kind: building
+  position:
+  - -220.12
+  - 215.9
+  - 0.0
+  size:
+  - 16.71
+  - 10.38
+  - 15.62
+  yaw_deg: 55.3
+  color:
+  - 0.7
+  - 0.72
+  - 0.74
+  style: masonry
+- id: infill_3
+  kind: building
+  position:
+  - -215.21
+  - -142.36
+  - 0.0
+  size:
+  - 16.92
+  - 18.09
+  - 17.01
+  yaw_deg: 145.3
+  color:
+  - 0.74
+  - 0.7
+  - 0.64
+  style: masonry
+- id: infill_4
+  kind: building
+  position:
+  - 137.34
+  - 224.55
+  - 0.0
+  size:
+  - 15.13
+  - 18.43
+  - 11.27
+  yaw_deg: 55.3
+  color:
+  - 0.66
+  - 0.6
+  - 0.52
+  style: office
+- id: trees_1
+  kind: forest
+  position:
+  - 0.0
+  - 0.0
+  - 0.0
+  size:
+  - 474.0
+  - 474.0
+  - 9.0
+  yaw_deg: 0.0
+  color:
+  - 0.28
+  - 0.4
+  - 0.22
+  count: 1044
+  style: broadleaf
+  patchy: 0.6
+  margin: 2.0
+backdrop:
+  style: cbd
+  seed: 3
+  water: []
+budget:
+  wall: 4000000
+  lo: 3600000
+  hd: 800000
+title: 休斯敦 · 市中心
+about: 休斯敦市中心一带 480 米见方：路网、建筑轮廓、水系和绿地取自 OpenStreetMap（© OpenStreetMap contributors），51
+  栋楼，其中 4 栋是补的，立面和没标高度的楼的高度是按规则补的。

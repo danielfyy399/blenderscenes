@@ -1,0 +1,39 @@
+dataset: osm
+item: us_austin
+kind: scene
+home: https://www.openstreetmap.org
+licence: ODbL 1.0：可以商用，要注明“© OpenStreetMap contributors”，改过的数据再分发要同样开放
+access: 公开；通过 Overpass API 按范围取（不用账号）
+imported_at: '2026-12-24 00:50:30'
+frame:
+  up: z
+  axes: x 东，y 北，原点在地块中心的地面
+  origin:
+    lat: 30.266
+    lon: -97.7445
+    datum: WGS-84
+  scale: 1.0
+  scale_verified: true
+  scale_from: 地图坐标按当地的经纬度长度换成米
+  heights: 6 栋有 height，26 栋按层数算，59 栋是猜的
+found:
+  water_share: 0.0
+  green_share: 0.034
+  car_parks: 4
+  street_km: 13.08
+  buildings: 93
+  height_from_map: 6
+  height_from_levels: 26
+  height_guessed: 59
+  built_share: 0.497
+  infill: 2
+  tallest: 195.1
+  landmarks: []
+  named:
+  - Frost Bank Tower
+  - 415 Colorado
+  - The Austonian
+  - JW Marriott Austin
+  - 301 Congress
+  - 300 Colorado
+splats: 13601827

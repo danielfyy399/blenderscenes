@@ -1,0 +1,39 @@
+dataset: osm
+item: us_charlotte
+kind: scene
+home: https://www.openstreetmap.org
+licence: ODbL 1.0：可以商用，要注明“© OpenStreetMap contributors”，改过的数据再分发要同样开放
+access: 公开；通过 Overpass API 按范围取（不用账号）
+imported_at: '2026-12-24 00:53:53'
+frame:
+  up: z
+  axes: x 东，y 北，原点在地块中心的地面
+  origin:
+    lat: 35.2265
+    lon: -80.8435
+    datum: WGS-84
+  scale: 1.0
+  scale_verified: true
+  scale_from: 地图坐标按当地的经纬度长度换成米
+  heights: 41 栋有 height，1 栋按层数算，18 栋是猜的
+found:
+  water_share: 0.002
+  green_share: 0.034
+  car_parks: 2
+  street_km: 10.66
+  buildings: 60
+  height_from_map: 41
+  height_from_levels: 1
+  height_guessed: 18
+  built_share: 0.503
+  infill: 0
+  tallest: 265.0
+  landmarks: []
+  named:
+  - Bank of America
+  - Fifth Third Center
+  - South Tryon Square
+  - First Citizens Bank Plaza
+  - Founders Hall
+  - Charlotte Plaza
+splats: 11879795

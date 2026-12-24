@@ -1,0 +1,39 @@
+dataset: osm
+item: us_jacksonville
+kind: scene
+home: https://www.openstreetmap.org
+licence: ODbL 1.0：可以商用，要注明“© OpenStreetMap contributors”，改过的数据再分发要同样开放
+access: 公开；通过 Overpass API 按范围取（不用账号）
+imported_at: '2026-12-24 00:49:36'
+frame:
+  up: z
+  axes: x 东，y 北，原点在地块中心的地面
+  origin:
+    lat: 30.327
+    lon: -81.659
+    datum: WGS-84
+  scale: 1.0
+  scale_verified: true
+  scale_from: 地图坐标按当地的经纬度长度换成米
+  heights: 0 栋有 height，8 栋按层数算，48 栋是猜的
+found:
+  water_share: 0.0
+  green_share: 0.127
+  car_parks: 6
+  street_km: 13.33
+  buildings: 59
+  height_from_map: 0
+  height_from_levels: 8
+  height_guessed: 48
+  built_share: 0.414
+  infill: 3
+  tallest: 149.0
+  landmarks: []
+  named:
+  - Wells Fargo Tower
+  - Annex Garage
+  - VyStar Tower
+  - Jacksonville Center Garage
+  - Jacksonville Public Library Main Branch
+  - Edward Ball Building
+splats: 12318002
