@@ -1,0 +1,41 @@
+dataset: osm
+item: beijing_guomao
+kind: scene
+home: https://www.openstreetmap.org
+licence: ODbL 1.0：可以商用，要注明“© OpenStreetMap contributors”，改过的数据再分发要同样开放
+access: 公开；通过 Overpass API 按范围取（不用账号）
+imported_at: '2026-12-24 00:23:04'
+frame:
+  up: z
+  axes: x 东，y 北，原点在地块中心的地面
+  origin:
+    lat: 39.91263
+    lon: 116.45971
+    datum: WGS-84
+  scale: 1.0
+  scale_verified: true
+  scale_from: 地图坐标按当地的经纬度长度换成米
+  heights: 6 栋有 height，15 栋按层数算，1 栋是猜的
+found:
+  water_share: 0.0
+  green_share: 0.0
+  car_parks: 0
+  street_km: 1.62
+  buildings: 49
+  height_from_map: 6
+  height_from_levels: 15
+  height_guessed: 1
+  built_share: 0.29
+  infill: 27
+  tallest: 528.0
+  landmarks:
+  - 中国尊
+  - 中央电视台总部大楼
+  named:
+  - 中央电视台总部大楼
+  - 中国尊
+  - 三星大厦
+  - 众秀大厦
+  - 正大集团总部
+  - 世界华商中心
+splats: 11073968

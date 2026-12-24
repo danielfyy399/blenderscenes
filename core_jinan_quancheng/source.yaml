@@ -1,0 +1,39 @@
+dataset: osm
+item: jinan_quancheng
+kind: scene
+home: https://www.openstreetmap.org
+licence: ODbL 1.0：可以商用，要注明“© OpenStreetMap contributors”，改过的数据再分发要同样开放
+access: 公开；通过 Overpass API 按范围取（不用账号）
+imported_at: '2026-12-24 00:38:19'
+frame:
+  up: z
+  axes: x 东，y 北，原点在地块中心的地面
+  origin:
+    lat: 36.661
+    lon: 117.021
+    datum: WGS-84
+  scale: 1.0
+  scale_verified: true
+  scale_from: 地图坐标按当地的经纬度长度换成米
+  heights: 0 栋有 height，0 栋按层数算，39 栋是猜的
+found:
+  water_share: 0.058
+  green_share: 0.118
+  car_parks: 0
+  street_km: 9.33
+  buildings: 43
+  height_from_map: 0
+  height_from_levels: 0
+  height_guessed: 39
+  built_share: 0.284
+  infill: 4
+  tallest: 127.6
+  landmarks: []
+  named:
+  - 泉城大酒店
+  - 济南韩美林艺术馆
+  - 水涌若轮
+  - 玉泉森信大酒店
+  - 文化长廊
+  - 3#
+splats: 12497526

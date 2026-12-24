@@ -1,0 +1,38 @@
+dataset: osm
+item: foshan_qiandenghu
+kind: scene
+home: https://www.openstreetmap.org
+licence: ODbL 1.0：可以商用，要注明“© OpenStreetMap contributors”，改过的数据再分发要同样开放
+access: 公开；通过 Overpass API 按范围取（不用账号）
+imported_at: '2026-12-24 00:35:47'
+frame:
+  up: z
+  axes: x 东，y 北，原点在地块中心的地面
+  origin:
+    lat: 23.0458
+    lon: 113.14995
+    datum: WGS-84
+  scale: 1.0
+  scale_verified: true
+  scale_from: 地图坐标按当地的经纬度长度换成米
+  heights: 0 栋有 height，6 栋按层数算，7 栋是猜的
+found:
+  water_share: 0.037
+  green_share: 0.042
+  car_parks: 0
+  street_km: 7.56
+  buildings: 141
+  height_from_map: 0
+  height_from_levels: 6
+  height_guessed: 7
+  built_share: 0.075
+  infill: 128
+  tallest: 181.0
+  landmarks: []
+  named:
+  - 千灯湖环宇城
+  - 3栋
+  - 4栋
+  - 南海市农科所综合楼
+  - 中国石化
+splats: 16286362

@@ -1,0 +1,39 @@
+dataset: osm
+item: nanjing_xinjiekou
+kind: scene
+home: https://www.openstreetmap.org
+licence: ODbL 1.0：可以商用，要注明“© OpenStreetMap contributors”，改过的数据再分发要同样开放
+access: 公开；通过 Overpass API 按范围取（不用账号）
+imported_at: '2026-12-24 00:29:39'
+frame:
+  up: z
+  axes: x 东，y 北，原点在地块中心的地面
+  origin:
+    lat: 32.04272
+    lon: 118.78337
+    datum: WGS-84
+  scale: 1.0
+  scale_verified: true
+  scale_from: 地图坐标按当地的经纬度长度换成米
+  heights: 17 栋有 height，2 栋按层数算，48 栋是猜的
+found:
+  water_share: 0.0
+  green_share: 0.005
+  car_parks: 0
+  street_km: 6.81
+  buildings: 72
+  height_from_map: 17
+  height_from_levels: 2
+  height_guessed: 48
+  built_share: 0.29
+  infill: 5
+  tallest: 180.0
+  landmarks: []
+  named:
+  - 新华书店
+  - 金贸大厦
+  - 隆盛大厦
+  - 天丰大厦
+  - 正洪大厦
+  - 正洪大厦
+splats: 12746491

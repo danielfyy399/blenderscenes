@@ -1,0 +1,36 @@
+dataset: osm
+item: changsha_wuyi
+kind: scene
+home: https://www.openstreetmap.org
+licence: ODbL 1.0：可以商用，要注明“© OpenStreetMap contributors”，改过的数据再分发要同样开放
+access: 公开；通过 Overpass API 按范围取（不用账号）
+imported_at: '2026-12-24 00:33:41'
+frame:
+  up: z
+  axes: x 东，y 北，原点在地块中心的地面
+  origin:
+    lat: 28.19659
+    lon: 112.97668
+    datum: WGS-84
+  scale: 1.0
+  scale_verified: true
+  scale_from: 地图坐标按当地的经纬度长度换成米
+  heights: 3 栋有 height，1 栋按层数算，116 栋是猜的
+found:
+  water_share: 0.0
+  green_share: 0.0
+  car_parks: 0
+  street_km: 4.91
+  buildings: 121
+  height_from_map: 3
+  height_from_levels: 1
+  height_guessed: 116
+  built_share: 0.243
+  infill: 1
+  tallest: 420.0
+  landmarks: []
+  named:
+  - Changsha IFS Tower T2
+  - 永峰大厦
+  - 联合商厦
+splats: 13170468
