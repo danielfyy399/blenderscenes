@@ -1,0 +1,39 @@
+dataset: osm
+item: us_phoenix
+kind: scene
+home: https://www.openstreetmap.org
+licence: ODbL 1.0：可以商用，要注明“© OpenStreetMap contributors”，改过的数据再分发要同样开放
+access: 公开；通过 Overpass API 按范围取（不用账号）
+imported_at: '2026-12-24 00:44:53'
+frame:
+  up: z
+  axes: x 东，y 北，原点在地块中心的地面
+  origin:
+    lat: 33.4486
+    lon: -112.0738
+    datum: WGS-84
+  scale: 1.0
+  scale_verified: true
+  scale_from: 地图坐标按当地的经纬度长度换成米
+  heights: 5 栋有 height，29 栋按层数算，30 栋是猜的
+found:
+  water_share: 0.0
+  green_share: 0.054
+  car_parks: 3
+  street_km: 13.25
+  buildings: 65
+  height_from_map: 5
+  height_from_levels: 29
+  height_guessed: 30
+  built_share: 0.425
+  infill: 1
+  tallest: 116.0
+  landmarks: []
+  named:
+  - Alliance Bank Tower
+  - 44 Monroe
+  - The Ryan
+  - Luhrs Tower
+  - One North Central
+  - Renaissance Phoenix Downtown Hotel
+splats: 11762566

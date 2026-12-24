@@ -1,0 +1,39 @@
+dataset: osm
+item: us_san_antonio
+kind: scene
+home: https://www.openstreetmap.org
+licence: ODbL 1.0：可以商用，要注明“© OpenStreetMap contributors”，改过的数据再分发要同样开放
+access: 公开；通过 Overpass API 按范围取（不用账号）
+imported_at: '2026-12-24 00:47:03'
+frame:
+  up: z
+  axes: x 东，y 北，原点在地块中心的地面
+  origin:
+    lat: 29.4245
+    lon: -98.488
+    datum: WGS-84
+  scale: 1.0
+  scale_verified: true
+  scale_from: 地图坐标按当地的经纬度长度换成米
+  heights: 2 栋有 height，4 栋按层数算，80 栋是猜的
+found:
+  water_share: 0.153
+  green_share: 0.43
+  car_parks: 5
+  street_km: 14.72
+  buildings: 87
+  height_from_map: 2
+  height_from_levels: 4
+  height_guessed: 80
+  built_share: 0.678
+  infill: 1
+  tallest: 85.0
+  landmarks: []
+  named:
+  - Hotel Contessa
+  - Riverbend Parking Garage
+  - Houston Street Garage
+  - Menger Hotel
+  - Hyatt Regency San Antonio Riverwalk
+  - Alamo Vistor Center and Museum (coming Spring 2028)
+splats: 11204341

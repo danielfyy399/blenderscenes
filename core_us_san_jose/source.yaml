@@ -1,0 +1,39 @@
+dataset: osm
+item: us_san_jose
+kind: scene
+home: https://www.openstreetmap.org
+licence: ODbL 1.0：可以商用，要注明“© OpenStreetMap contributors”，改过的数据再分发要同样开放
+access: 公开；通过 Overpass API 按范围取（不用账号）
+imported_at: '2026-12-24 00:52:13'
+frame:
+  up: z
+  axes: x 东，y 北，原点在地块中心的地面
+  origin:
+    lat: 37.333
+    lon: -121.89
+    datum: WGS-84
+  scale: 1.0
+  scale_verified: true
+  scale_from: 地图坐标按当地的经纬度长度换成米
+  heights: 34 栋有 height，18 栋按层数算，21 栋是猜的
+found:
+  water_share: 0.0
+  green_share: 0.141
+  car_parks: 7
+  street_km: 12.18
+  buildings: 75
+  height_from_map: 34
+  height_from_levels: 18
+  height_guessed: 21
+  built_share: 0.431
+  infill: 2
+  tallest: 80.0
+  landmarks: []
+  named:
+  - One South Market
+  - Signia
+  - Tower 55
+  - 50 West
+  - Spartan Village on the Paseo
+  - 60 SOMA
+splats: 12267316
